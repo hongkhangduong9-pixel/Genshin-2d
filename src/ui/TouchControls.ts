@@ -135,7 +135,8 @@ export class TouchControls {
     this.controlObjects.push(this.thumb);
     this.bindPosition(this.thumb, () => this.joystickCenter.clone());
     if (this.hasFrame('ui_touch_joystick', joystickLayout?.baseNormalFrame ?? 'ui_joystick_base_normal')) {
-      this.base.setAlpha(0);
+      // Phaser excludes alpha-zero objects from hit testing via willRender().
+      this.base.setAlpha(0.001);
       this.baseArt = scene.add.image(0, 0, 'ui_touch_joystick', joystickLayout?.baseNormalFrame ?? 'ui_joystick_base_normal')
         .setDisplaySize(joystickLayout?.baseSize ?? 128, joystickLayout?.baseSize ?? 128).setDepth(902).setScrollFactor(0);
       this.controlObjects.push(this.baseArt);
@@ -290,7 +291,8 @@ export class TouchControls {
       }
       this.controlObjects.push(panel);
       if (activePanel) this.controlObjects.push(activePanel);
-      const hitArea = this.scene.add.rectangle(0, 0, width, height, 0xffffff, 0).setOrigin(0).setDepth(914).setScrollFactor(0).setInteractive();
+      // Keep transparent hit targets render-eligible so Phaser's input manager can test them.
+      const hitArea = this.scene.add.rectangle(0, 0, width, height, 0xffffff, 0.001).setOrigin(0).setDepth(914).setScrollFactor(0).setInteractive();
       const characterId = this.actions.partyState(index).characterId;
       const avatarKey = this.scene.textures.exists(characterId) ? characterId : `actor_${characterId}`;
       const avatar = this.scene.add.image(0, 0, this.scene.textures.exists(avatarKey) ? avatarKey : 'actor_traveler')
@@ -394,7 +396,8 @@ export class TouchControls {
     if (this.hasFrame('ui_buttons_mobile', frameKey)) {
       art = this.scene.add.image(0, 0, 'ui_buttons_mobile', frameKey)
         .setDisplaySize(displaySize, displaySize).setDepth(911).setScrollFactor(0);
-      circle.setAlpha(0);
+      // Phaser ignores alpha-zero objects when it builds the input hit-test candidates.
+      circle.setAlpha(0.001);
       group.push(art);
       if (group !== this.controlObjects) this.controlObjects.push(art);
     } else {
