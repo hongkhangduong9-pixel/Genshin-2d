@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "frames": {
-    "ui_panel_bar_fill_boss_armor": {
+    "ui_panel_action_cluster_bg": {
       "frame": {
         "x": 2,
         "y": 2,
@@ -21,7 +21,7 @@
         "h": 32
       }
     },
-    "ui_panel_bar_fill_boss_hp": {
+    "ui_panel_bar_fill_boss_armor": {
       "frame": {
         "x": 37,
         "y": 2,
@@ -41,7 +41,7 @@
         "h": 32
       }
     },
-    "ui_panel_bar_fill_burst": {
+    "ui_panel_bar_fill_boss_hp": {
       "frame": {
         "x": 72,
         "y": 2,
@@ -61,9 +61,29 @@
         "h": 32
       }
     },
-    "ui_panel_bar_fill_exp": {
+    "ui_panel_bar_fill_burst": {
       "frame": {
         "x": 107,
+        "y": 2,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      }
+    },
+    "ui_panel_bar_fill_exp": {
+      "frame": {
+        "x": 142,
         "y": 2,
         "w": 32,
         "h": 32
@@ -163,6 +183,26 @@
     },
     "ui_panel_bar_fill_stealth": {
       "frame": {
+        "x": 142,
+        "y": 37,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      }
+    },
+    "ui_panel_bar_fill_timer": {
+      "frame": {
         "x": 2,
         "y": 72,
         "w": 32,
@@ -181,7 +221,7 @@
         "h": 32
       }
     },
-    "ui_panel_bar_fill_timer": {
+    "ui_panel_bar_frame": {
       "frame": {
         "x": 37,
         "y": 72,
@@ -201,7 +241,7 @@
         "h": 32
       }
     },
-    "ui_panel_bar_frame": {
+    "ui_panel_bar_frame_slim": {
       "frame": {
         "x": 72,
         "y": 72,
@@ -243,8 +283,8 @@
     },
     "ui_panel_button_rect": {
       "frame": {
-        "x": 2,
-        "y": 107,
+        "x": 142,
+        "y": 72,
         "w": 32,
         "h": 32
       },
@@ -263,7 +303,7 @@
     },
     "ui_panel_button_rect_pressed": {
       "frame": {
-        "x": 37,
+        "x": 2,
         "y": 107,
         "w": 32,
         "h": 32
@@ -283,7 +323,7 @@
     },
     "ui_panel_clock_frame": {
       "frame": {
-        "x": 72,
+        "x": 37,
         "y": 107,
         "w": 32,
         "h": 32
@@ -303,7 +343,7 @@
     },
     "ui_panel_cutin_banner": {
       "frame": {
-        "x": 107,
+        "x": 72,
         "y": 107,
         "w": 32,
         "h": 32
@@ -323,6 +363,46 @@
     },
     "ui_panel_dialogue_liyue": {
       "frame": {
+        "x": 107,
+        "y": 107,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      }
+    },
+    "ui_panel_dialogue_mondstadt": {
+      "frame": {
+        "x": 142,
+        "y": 107,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      }
+    },
+    "ui_panel_drawer_bg": {
+      "frame": {
         "x": 2,
         "y": 142,
         "w": 32,
@@ -341,7 +421,7 @@
         "h": 32
       }
     },
-    "ui_panel_dialogue_mondstadt": {
+    "ui_panel_hud_parchment": {
       "frame": {
         "x": 37,
         "y": 142,
@@ -361,7 +441,7 @@
         "h": 32
       }
     },
-    "ui_panel_hud_parchment": {
+    "ui_panel_hud_pill": {
       "frame": {
         "x": 72,
         "y": 142,
@@ -403,8 +483,8 @@
     },
     "ui_panel_inventory_slot": {
       "frame": {
-        "x": 2,
-        "y": 177,
+        "x": 142,
+        "y": 142,
         "w": 32,
         "h": 32
       },
@@ -423,7 +503,7 @@
     },
     "ui_panel_inventory_slot_rarity_1": {
       "frame": {
-        "x": 37,
+        "x": 2,
         "y": 177,
         "w": 32,
         "h": 32
@@ -443,7 +523,7 @@
     },
     "ui_panel_inventory_slot_rarity_2": {
       "frame": {
-        "x": 72,
+        "x": 37,
         "y": 177,
         "w": 32,
         "h": 32
@@ -463,7 +543,7 @@
     },
     "ui_panel_inventory_slot_rarity_3": {
       "frame": {
-        "x": 107,
+        "x": 72,
         "y": 177,
         "w": 32,
         "h": 32
@@ -483,8 +563,8 @@
     },
     "ui_panel_inventory_slot_rarity_4": {
       "frame": {
-        "x": 2,
-        "y": 212,
+        "x": 107,
+        "y": 177,
         "w": 32,
         "h": 32
       },
@@ -503,8 +583,8 @@
     },
     "ui_panel_inventory_slot_rarity_5": {
       "frame": {
-        "x": 37,
-        "y": 212,
+        "x": 142,
+        "y": 177,
         "w": 32,
         "h": 32
       },
@@ -523,7 +603,7 @@
     },
     "ui_panel_inventory_slot_selected": {
       "frame": {
-        "x": 72,
+        "x": 2,
         "y": 212,
         "w": 32,
         "h": 32
@@ -543,7 +623,7 @@
     },
     "ui_panel_map_parchment": {
       "frame": {
-        "x": 107,
+        "x": 37,
         "y": 212,
         "w": 32,
         "h": 32
@@ -563,6 +643,66 @@
     },
     "ui_panel_menu_base": {
       "frame": {
+        "x": 72,
+        "y": 212,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      }
+    },
+    "ui_panel_minimap_frame": {
+      "frame": {
+        "x": 107,
+        "y": 212,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      }
+    },
+    "ui_panel_party_card": {
+      "frame": {
+        "x": 142,
+        "y": 212,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      }
+    },
+    "ui_panel_party_card_active": {
+      "frame": {
         "x": 2,
         "y": 247,
         "w": 32,
@@ -581,7 +721,7 @@
         "h": 32
       }
     },
-    "ui_panel_minimap_frame": {
+    "ui_panel_portrait_frame": {
       "frame": {
         "x": 37,
         "y": 247,
@@ -621,7 +761,7 @@
         "h": 32
       }
     },
-    "ui_panel_tooltip": {
+    "ui_panel_toast_banner": {
       "frame": {
         "x": 107,
         "y": 247,
@@ -640,17 +780,26 @@
         "w": 32,
         "h": 32
       }
-    }
-  },
-  "meta": {
-    "app": "agent_d_pixel_pipeline",
-    "version": "1.0",
-    "image": "ui_panels_core.png",
-    "format": "RGBA8888",
-    "size": {
-      "w": 144,
-      "h": 288
     },
-    "scale": "1"
+    "ui_panel_tooltip": {
+      "frame": {
+        "x": 142,
+        "y": 247,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      }
+    }
   }
 }

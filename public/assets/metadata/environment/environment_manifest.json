@@ -16,7 +16,7 @@
         "w": 96,
         "h": 240
       },
-      "pngBytes": 4535,
+      "pngBytes": 5652,
       "frameCount": 59,
       "frames": [
         "cathedral_carpet_red",
@@ -202,7 +202,7 @@
         "w": 160,
         "h": 176
       },
-      "pngBytes": 3760,
+      "pngBytes": 4045,
       "frameCount": 66,
       "frames": [
         "dihua_marsh_water_00",
@@ -282,7 +282,7 @@
         "w": 272,
         "h": 336
       },
-      "pngBytes": 7090,
+      "pngBytes": 10491,
       "frameCount": 28,
       "frames": [
         "mond_boulder_large",
@@ -437,7 +437,7 @@
         "w": 416,
         "h": 448
       },
-      "pngBytes": 14645,
+      "pngBytes": 16759,
       "frameCount": 80,
       "frames": [
         "glow_adeptal_gold",

@@ -145,6 +145,102 @@ export interface AssetManifestEntry {
   role?: 'actor' | 'enemy' | 'portrait' | 'ui' | 'item' | 'environment' | 'audio';
 }
 
+export interface UiLayoutButtonDefinition {
+  id: string;
+  icon: string;
+  action?: string;
+  label?: string;
+  offsetX?: number;
+  offsetY?: number;
+  displaySize?: number;
+  hitRadius?: number;
+  role?: string;
+  holdRingAtlas?: string;
+  holdRingPrefix?: string;
+}
+
+export interface UiLayoutPanelDefinition {
+  anchor?: string;
+  offsetX?: number;
+  offsetY?: number;
+  offsetYWithoutBoss?: number;
+  width?: number;
+  widthCompact16x9?: number;
+  height?: number;
+  frameKey?: string;
+  fillKey?: string;
+  iconFrame?: string;
+  playerMarkerFrame?: string;
+  collapseButtonFrame?: string;
+  collapseButtonSize?: number;
+  hideDefaultKeyboardHintOnTouch?: boolean;
+  maxLines?: number;
+  mapInnerInsetPx?: number;
+}
+
+export interface UiLayoutDefinition {
+  version?: string;
+  referenceHeightPx?: number;
+  safeMargins?: { x: number; y: number };
+  hud?: {
+    minimap?: UiLayoutPanelDefinition;
+    zoneStatusPill?: UiLayoutPanelDefinition;
+    questTracker?: UiLayoutPanelDefinition;
+    bossBar?: UiLayoutPanelDefinition;
+    toastBanner?: UiLayoutPanelDefinition;
+    vitalsBar?: UiLayoutPanelDefinition;
+    contextPrompt?: UiLayoutPanelDefinition;
+  };
+  topUtilityStrip?: {
+    offsetY?: number;
+    buttonSize?: number;
+    hitRadius?: number;
+    buttons?: UiLayoutButtonDefinition[];
+  };
+  partyColumn?: {
+    offsetX?: number;
+    startOffsetY?: number;
+    cardWidth?: number;
+    cardHeight?: number;
+    gap?: number;
+    slots?: number;
+    cardFrame?: string;
+    activeCardFrame?: string;
+    activeRingFrame?: string;
+    avatarSize?: number;
+    miniHpBar?: { width?: number; height?: number };
+    holdToPickMs?: number;
+  };
+  joystick?: {
+    offsetX?: number;
+    offsetY?: number;
+    baseSize?: number;
+    knobSize?: number;
+    radius?: number;
+    captureHitRadius?: number;
+    deadzoneRatio?: number;
+    baseNormalFrame?: string;
+    baseActiveFrame?: string;
+    knobNormalFrame?: string;
+    knobPressedFrame?: string;
+  };
+  actionCluster?: { buttons?: UiLayoutButtonDefinition[] };
+  toolsDrawer?: {
+    defaultOpen?: boolean;
+    panelOffsetX?: number;
+    panelOffsetY?: number;
+    panelWidth?: number;
+    panelHeight?: number;
+    panelFrameKey?: string;
+    buttonSize?: number;
+    hitRadius?: number;
+    gap?: number;
+    padding?: number;
+    columns?: number;
+    buttons?: UiLayoutButtonDefinition[];
+  };
+}
+
 export interface AnimationRecord {
   entityId: string;
   state: string;
@@ -181,6 +277,7 @@ export interface ContentBundle {
   assets: AssetManifestEntry[];
   animations: AnimationRecord[];
   audio: AudioRecord[];
+  uiLayout?: UiLayoutDefinition;
 }
 
 export interface SaveData {

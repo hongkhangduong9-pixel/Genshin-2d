@@ -321,16 +321,5 @@
         "h": 32
       }
     }
-  },
-  "meta": {
-    "app": "agent_d_pixel_pipeline",
-    "version": "1.0",
-    "image": "ui_touch_joystick.png",
-    "format": "RGBA8888",
-    "size": {
-      "w": 272,
-      "h": 256
-    },
-    "scale": "1"
   }
 }

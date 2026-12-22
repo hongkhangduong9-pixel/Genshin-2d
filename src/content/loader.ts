@@ -1,5 +1,5 @@
 import { fallbackContent } from './campaign';
-import type { AnimationRecord, AssetManifestEntry, AudioRecord, ContentBundle, DialogueDefinition, EnemyDefinition, ItemDefinition, NpcDefinition, PropDefinition, QuestDefinition, RecipeDefinition, TileDefinition, WorldMapDefinition, ZoneDefinition } from '../core/model';
+import type { AnimationRecord, AssetManifestEntry, AudioRecord, ContentBundle, DialogueDefinition, EnemyDefinition, ItemDefinition, NpcDefinition, PropDefinition, QuestDefinition, RecipeDefinition, TileDefinition, UiLayoutDefinition, WorldMapDefinition, ZoneDefinition } from '../core/model';
 
 interface DataManifest {
   schemaVersion: number;
@@ -137,13 +137,15 @@ export class ContentLoader {
       audio: [],
     };
 
-    const [uiCatalog, itemCatalog, portraitCatalog, environmentCatalog, vfxCatalog] = await Promise.all([
+    const [uiCatalog, itemCatalog, portraitCatalog, environmentCatalog, vfxCatalog, uiLayoutValue] = await Promise.all([
       fetchJson('assets/metadata/ui/ui_manifest.json'),
       fetchJson('assets/metadata/items/items_manifest.json'),
       fetchJson('assets/metadata/portraits/portraits_manifest.json'),
       fetchJson('assets/metadata/environment/environment_manifest.json'),
       fetchJson('assets/metadata/vfx/vfx_manifest.json'),
+      fetchJson('assets/metadata/ui/ui_layout.json'),
     ]);
+    if (uiLayoutValue && typeof uiLayoutValue === 'object') bundle.uiLayout = uiLayoutValue as UiLayoutDefinition;
     const animationFiles = [...(manifest?.animationFiles ?? [])];
     const portraitAnimationFiles = new Set<string>();
     const addCatalogAtlases = (value: unknown, role: AssetManifestEntry['role'], field: 'atlases' | 'portraits', namespace = ''): void => {

@@ -12,7 +12,7 @@
         "Starfell shore",
         "Paimon’s landing cove"
       ],
-      "widthTiles": 40,
+      "widthTiles": 50,
       "heightTiles": 20,
       "spawnPoints": [
         {
@@ -36,7 +36,7 @@
         "islet",
         "shoreline"
       ],
-      "widthTiles": 40,
+      "widthTiles": 50,
       "heightTiles": 20,
       "spawnPoints": [
         {

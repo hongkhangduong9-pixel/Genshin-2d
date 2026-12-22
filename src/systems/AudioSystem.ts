@@ -10,10 +10,13 @@ const elementRoot: Record<Element, number> = { Pyro: 240, Hydro: 350, Cryo: 470,
 export class AudioSystem {
   private context?: AudioContext;
   private music?: Phaser.Sound.BaseSound;
+  private currentRegion?: string;
+  private muted = false;
 
   public constructor(private readonly scene: Phaser.Scene, private readonly content: ContentBundle) {}
 
   public play(effect: keyof typeof tones, element?: Element, assetId?: string): void {
+    if (this.muted) return;
     if (assetId && this.playAsset(assetId)) return;
     const root = element ? elementRoot[element] : undefined;
     const sequence = root ? [root, root * 1.22] : tones[effect];
@@ -21,11 +24,21 @@ export class AudioSystem {
   }
 
   public startRegion(regionId: string): void {
+    this.currentRegion = regionId;
+    if (this.muted) return;
     const record = this.content.audio.find((audio) => audio.kind === 'music' && audio.assetId.includes(regionId));
     if (!record || !this.scene.cache.audio.exists(record.assetId)) return;
     this.music?.stop();
     this.music = this.scene.sound.add(record.assetId, { loop: record.loop, volume: Phaser.Math.Clamp(record.volume, 0, 1) });
     this.music.play();
+  }
+
+  public toggleMute(): boolean {
+    this.muted = !this.muted;
+    this.scene.sound.mute = this.muted;
+    if (this.muted) this.music?.stop();
+    else if (this.currentRegion) this.startRegion(this.currentRegion);
+    return this.muted;
   }
 
   public stop(): void {
@@ -34,6 +47,7 @@ export class AudioSystem {
   }
 
   private playAsset(assetId: string): boolean {
+    if (this.muted) return false;
     const record: AudioRecord | undefined = this.content.audio.find((audio) => audio.assetId === assetId);
     if (!this.scene.cache.audio.exists(assetId)) return false;
     this.scene.sound.play(assetId, { volume: Phaser.Math.Clamp(record?.volume ?? 0.72, 0, 1), loop: false });

@@ -59,6 +59,9 @@ const PROP_COLORS: Record<RuntimeProp['definition']['kind'], number> = {
   shop: 0xd6ad54, lyre: 0x83b88f, exit: 0xa7c585, collectible: 0xb9d88a, ballista: 0xd3a45e, generic: 0x90b882,
 };
 
+const TILE_SIZE = 32;
+const DESIGN_HEIGHT = 720;
+
 export class GameScene extends Phaser.Scene {
   private content!: ContentBundle;
   private save!: SaveData;
@@ -119,6 +122,14 @@ export class GameScene extends Phaser.Scene {
   private rankText!: Phaser.GameObjects.Text;
   private enemyHudText!: Phaser.GameObjects.Text;
   private sightTint!: Phaser.GameObjects.Rectangle;
+  private minimapMarker?: Phaser.GameObjects.Image;
+  private minimapZoneId?: string;
+  private questCollapsed = false;
+  private bossHudGraphics?: Phaser.GameObjects.Graphics;
+  private bossHudPanel?: Phaser.GameObjects.GameObject;
+  private vitalsHudPanel?: Phaser.GameObjects.GameObject;
+  private contextHudPanel?: Phaser.GameObjects.GameObject;
+  private questCollapseButton?: Phaser.GameObjects.Image;
   private eventLog: string[] = [];
   private guardSensors: GuardSensor[] = [];
   private guardGraphics?: Phaser.GameObjects.Graphics;
@@ -141,7 +152,7 @@ export class GameScene extends Phaser.Scene {
   }
 
   public create(): void {
-    this.cameras.main.setBounds(0, 0, 1280, 720);
+    this.cameras.main.setBounds(0, 0, this.mapPixelWidth(), this.viewHeight());
     this.registerAuthoredAnimations();
     this.createActorTextures();
     this.createHud();
@@ -150,8 +161,8 @@ export class GameScene extends Phaser.Scene {
     this.renderZone(true);
     this.audio.startRegion(this.currentZone.regionId);
     this.syncUnlockedPartyMembers();
-    this.sightTint = this.add.rectangle(640, 360, 1280, 720, 0x5ac282, 0.12).setDepth(800).setScrollFactor(0).setVisible(false);
-    this.toast = this.add.text(640, 127, '', {
+    this.sightTint = this.add.rectangle(this.viewWidth() / 2, this.viewHeight() / 2, this.viewWidth(), this.viewHeight(), 0x5ac282, 0.12).setDepth(800).setScrollFactor(0).setVisible(false);
+    this.toast = this.add.text(this.viewWidth() / 2, 127, '', {
       fontFamily: 'monospace', fontSize: '18px', color: '#fff2c9', backgroundColor: '#172b32dd',
       padding: { x: 12, y: 7 }, align: 'center',
     }).setOrigin(0.5).setDepth(850).setScrollFactor(0).setVisible(false);
@@ -159,10 +170,12 @@ export class GameScene extends Phaser.Scene {
     if (initial) this.showToast(initial.message);
     if (this.usingFallback) this.eventLog.unshift('Procedural world active · waiting for shared data manifest');
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
+      this.scale.off(Phaser.Scale.Events.RESIZE, this.onViewportResize, this);
       this.touch?.destroy();
       this.audio?.stop();
       void this.saveNow();
     });
+    this.scale.on(Phaser.Scale.Events.RESIZE, this.onViewportResize, this);
   }
 
   public update(_time: number, deltaMs: number): void {
@@ -228,7 +241,7 @@ export class GameScene extends Phaser.Scene {
     const frame = animation?.frames[0] ?? `${entityId}_00`;
     const textureKey = this.atlasKeyForFrame(frame);
     if (!textureKey) return undefined;
-    const sprite = this.add.sprite(x, y, textureKey, frame).setDisplaySize(width, height).setDepth(depth).setScrollFactor(0);
+    const sprite = this.add.sprite(x, y, textureKey, frame).setDisplaySize(width, height).setDepth(depth);
     this.worldObjects.push(sprite);
     const animationKey = animation ? `${animation.entityId}_${animation.state}_${animation.direction}` : undefined;
     if (animationKey && this.anims.exists(animationKey)) sprite.play(animationKey);
@@ -238,7 +251,7 @@ export class GameScene extends Phaser.Scene {
   private addAtlasImage(frameKey: string, x: number, y: number, width: number, height: number, depth: number): Phaser.GameObjects.Image | undefined {
     const textureKey = this.atlasKeyForFrame(frameKey);
     if (!textureKey) return undefined;
-    const image = this.add.image(x, y, textureKey, frameKey).setDisplaySize(width, height).setDepth(depth).setScrollFactor(0);
+    const image = this.add.image(x, y, textureKey, frameKey).setDisplaySize(width, height).setDepth(depth);
     this.worldObjects.push(image);
     return image;
   }
@@ -248,7 +261,7 @@ export class GameScene extends Phaser.Scene {
     const frame = animation?.frames[0] ?? `${entityId}_00`;
     const textureKey = this.atlasKeyForFrame(frame);
     if (!textureKey) return;
-    const sprite = this.add.sprite(x, y, textureKey, frame).setScale(scale).setDepth(depth).setScrollFactor(0);
+    const sprite = this.add.sprite(x, y, textureKey, frame).setScale(scale).setDepth(depth);
     this.worldObjects.push(sprite);
     const animationKey = animation ? `${animation.entityId}_${animation.state}_${animation.direction}` : undefined;
     if (animation && animationKey && this.anims.exists(animationKey)) {
@@ -350,45 +363,95 @@ export class GameScene extends Phaser.Scene {
   }
 
   private createHud(): void {
+    const layout = this.content.uiLayout?.hud;
+    const safeX = this.content.uiLayout?.safeMargins?.x ?? 20;
+    const width = this.viewWidth();
+    const height = this.viewHeight();
+    const statusPill = layout?.zoneStatusPill;
+    const questTracker = layout?.questTracker;
+    const vitalsBar = layout?.vitalsBar;
+    const contextPrompt = layout?.contextPrompt;
     const label = (x: number, y: number, text: string, size = 14): Phaser.GameObjects.Text => this.add.text(x, y, text, {
       fontFamily: 'monospace', fontSize: `${size}px`, color: '#f5e9c8', stroke: '#172b32', strokeThickness: 3,
     }).setDepth(700).setScrollFactor(0);
-    this.zoneTitle = label(24, 18, '', 20);
-    this.questTitle = label(24, 54, '', 15);
-    this.questDescription = label(24, 77, '', 13);
-    this.statusText = label(24, 111, '', 12);
-    this.promptText = label(472, 680, '', 14).setOrigin(0.5, 0.5);
-    this.hpText = label(460, 624, '', 13);
-    this.staminaText = label(460, 646, '', 12);
-    this.energyText = label(460, 666, '', 12);
-    this.timeText = label(1080, 20, '', 15).setOrigin(1, 0);
-    this.rankText = label(1080, 42, '', 13).setOrigin(1, 0);
-    this.enemyHudText = label(640, 103, '', 15).setOrigin(0.5, 0).setColor('#f5b9a5');
+    this.zoneTitle = label((statusPill?.offsetX ?? 142) + 9, (statusPill?.offsetY ?? 14) + 8, '', 10);
+    this.questTitle = label((questTracker?.offsetX ?? safeX) + 12, (questTracker?.offsetY ?? 138) + 9, '', 12);
+    this.questDescription = label((questTracker?.offsetX ?? safeX) + 12, (questTracker?.offsetY ?? 138) + 32, '', 10);
+    this.questTitle.setWordWrapWidth((questTracker?.width ?? 236) - 48);
+    this.questDescription.setWordWrapWidth((questTracker?.width ?? 236) - 24);
+    this.statusText = label((statusPill?.offsetX ?? 142) + 9, (statusPill?.offsetY ?? 14) + 23, '', 9);
+    this.promptText = label(width / 2, height + (contextPrompt?.offsetY ?? -66) - (contextPrompt?.height ?? 28) / 2, '', 12).setOrigin(0.5, 0.5);
+    this.hpText = label(width / 2 - (vitalsBar?.width ?? 280) / 2 + 12, height - 44, '', 10);
+    this.staminaText = label(width / 2 - (vitalsBar?.width ?? 280) / 2 + 12, height - 32, '', 9);
+    this.energyText = label(width / 2 + 64, height - 32, '', 9);
+    this.timeText = label((statusPill?.offsetX ?? 142) + (statusPill?.width ?? 232) - 10, (statusPill?.offsetY ?? 14) + 7, '', 10).setOrigin(1, 0);
+    this.rankText = label((statusPill?.offsetX ?? 142) + (statusPill?.width ?? 232) - 10, (statusPill?.offsetY ?? 14) + 21, '', 9).setOrigin(1, 0);
+    this.enemyHudText = label(width / 2, (layout?.bossBar?.offsetY ?? 16) + 14, '', 12).setOrigin(0.5, 0).setColor('#f5b9a5');
     this.createHudPanels();
   }
 
   private createHudPanels(): void {
+    const layout = this.content.uiLayout?.hud;
+    const width = this.viewWidth();
+    const height = this.viewHeight();
     const hasPanel = this.textures.exists('ui_panels_core') && this.textures.get('ui_panels_core').has('ui_panel_hud_parchment');
-    if (hasPanel) {
-      this.add.nineslice(12, 12, 'ui_panels_core', 'ui_panel_hud_parchment', 630, 91, 8, 8, 8, 8).setOrigin(0).setDepth(690).setScrollFactor(0);
-      this.add.nineslice(913, 12, 'ui_panels_core', 'ui_panel_hud_slate', 188, 58, 8, 8, 8, 8).setOrigin(0).setDepth(690).setScrollFactor(0);
-      this.add.nineslice(444, 612, 'ui_panels_core', 'ui_panel_hud_slate', 266, 75, 8, 8, 8, 8).setOrigin(0).setDepth(690).setScrollFactor(0);
-      if (this.textures.get('ui_panels_core').has('ui_panel_minimap_frame')) {
-        this.add.nineslice(1120, 10, 'ui_panels_core', 'ui_panel_minimap_frame', 144, 144, 8, 8, 8, 8).setOrigin(0).setDepth(690).setScrollFactor(0);
+    const addPanel = (frameKey: string | undefined, x: number, y: number, panelWidth: number, panelHeight: number): Phaser.GameObjects.GameObject => {
+      if (hasPanel && frameKey && this.textures.get('ui_panels_core').has(frameKey)) {
+        return this.add.nineslice(x, y, 'ui_panels_core', frameKey, panelWidth, panelHeight, 8, 8, 8, 8).setOrigin(0).setDepth(690).setScrollFactor(0);
+      } else {
+        return this.add.rectangle(x, y, panelWidth, panelHeight, 0x102128, 0.76).setOrigin(0)
+          .setStrokeStyle(1, 0xc4d6b2, 0.28).setDepth(690).setScrollFactor(0);
       }
-      this.add.graphics().setName('minimap').setDepth(691).setScrollFactor(0);
-      return;
+    };
+
+    const minimap = layout?.minimap;
+    const minimapX = minimap?.offsetX ?? 20;
+    const minimapY = minimap?.offsetY ?? 14;
+    addPanel(minimap?.frameKey ?? 'ui_panel_minimap_frame', minimapX, minimapY, minimap?.width ?? 112, minimap?.height ?? 112);
+
+    const status = layout?.zoneStatusPill;
+    addPanel(status?.frameKey ?? 'ui_panel_hud_pill', status?.offsetX ?? 142, status?.offsetY ?? 14, status?.width ?? 232, status?.height ?? 34);
+
+    const quest = layout?.questTracker;
+    const questX = quest?.offsetX ?? 20;
+    const questY = quest?.offsetY ?? 138;
+    const questWidth = quest?.width ?? 236;
+    const questHeight = quest?.height ?? 62;
+    addPanel(quest?.frameKey ?? 'ui_panel_quest_tracker', questX, questY, questWidth, questHeight);
+    const collapseFrame = quest?.collapseButtonFrame ?? 'ui_button_expand_normal';
+    if (this.textures.exists('ui_buttons_mobile') && this.textures.get('ui_buttons_mobile').has(collapseFrame)) {
+      this.questCollapseButton = this.add.image(questX + questWidth - 17, questY + 17, 'ui_buttons_mobile', collapseFrame)
+        .setDisplaySize(quest?.collapseButtonSize ?? 26, quest?.collapseButtonSize ?? 26).setDepth(704).setScrollFactor(0);
+      this.questCollapseButton.setInteractive(new Phaser.Geom.Circle(this.questCollapseButton.displayOriginX, this.questCollapseButton.displayOriginY, 16), Phaser.Geom.Circle.Contains);
+      this.questCollapseButton.on('pointerdown', () => {
+        this.questCollapsed = !this.questCollapsed;
+        this.questDescription.setVisible(!this.questCollapsed);
+        this.questCollapseButton?.setFlipY(this.questCollapsed);
+      });
     }
-    const graphics = this.add.graphics().setDepth(690).setScrollFactor(0);
-    graphics.fillStyle(0x102128, 0.72);
-    graphics.fillRoundedRect(12, 12, 630, 91, 7);
-    graphics.fillRoundedRect(913, 12, 188, 58, 7);
-    graphics.fillRoundedRect(444, 612, 266, 75, 7);
-    graphics.lineStyle(1, 0xc4d6b2, 0.28);
-    graphics.strokeRoundedRect(12, 12, 630, 91, 7);
-    graphics.strokeRoundedRect(913, 12, 188, 58, 7);
-    graphics.strokeRoundedRect(444, 612, 266, 75, 7);
-    this.add.graphics().setName('minimap').setDepth(690).setScrollFactor(0);
+
+    const vitals = layout?.vitalsBar;
+    const vitalsWidth = vitals?.width ?? 280;
+    const vitalsHeight = vitals?.height ?? 42;
+    this.vitalsHudPanel = addPanel(vitals?.frameKey ?? 'ui_panel_hud_pill', (width - vitalsWidth) / 2, height - 14 - vitalsHeight, vitalsWidth, vitalsHeight);
+
+    const context = layout?.contextPrompt;
+    const contextHeight = context?.height ?? 28;
+    this.contextHudPanel = addPanel(context?.frameKey ?? 'ui_panel_toast_banner', width / 2 - 210, height + (context?.offsetY ?? -66) - contextHeight, 420, contextHeight);
+
+    const boss = layout?.bossBar;
+    const bossWidth = width <= 1280 ? boss?.widthCompact16x9 ?? 380 : boss?.width ?? 420;
+    const bossHeight = boss?.height ?? 42;
+    this.bossHudPanel = addPanel(boss?.frameKey ?? 'ui_panel_boss_frame', (width - bossWidth) / 2, boss?.offsetY ?? 16, bossWidth, bossHeight);
+    this.setVisible(this.bossHudPanel, false);
+    this.bossHudGraphics = this.add.graphics().setDepth(692).setScrollFactor(0).setVisible(false);
+
+    this.add.graphics().setName('minimap').setDepth(691).setScrollFactor(0);
+    this.add.graphics().setName('minimap-player').setDepth(693).setScrollFactor(0);
+    if (this.textures.exists('ui_touch_joystick') && this.textures.get('ui_touch_joystick').has(minimap?.playerMarkerFrame ?? 'ui_hud_minimap_player')) {
+      this.minimapMarker = this.add.image(0, 0, 'ui_touch_joystick', minimap?.playerMarkerFrame ?? 'ui_hud_minimap_player')
+        .setDisplaySize(12, 12).setDepth(694).setScrollFactor(0);
+    }
   }
 
   private createTouchControls(): void {
@@ -409,9 +472,17 @@ export class GameScene extends Phaser.Scene {
       map: () => this.openMap(),
       inventory: () => this.openInventory(),
       quest: () => this.openQuestMenu(),
+      menu: () => this.openGameMenu(),
+      audio: () => this.toggleAudio(),
       switchParty: (index) => this.switchParty(index),
       choosePartySlot: (index) => this.openPartyPicker(index),
-    });
+      partyState: (index) => ({
+        characterId: this.save.party[index] ?? 'traveler',
+        element: ELEMENT_BY_CHARACTER[this.save.party[index] ?? 'traveler'] ?? this.save.travelerElement,
+        active: index === this.save.partyIndex,
+        hpRatio: this.save.hp / Math.max(1, this.save.maxHp),
+      }),
+    }, this.content.uiLayout);
   }
 
   private bindKeys(): void {
@@ -478,7 +549,7 @@ export class GameScene extends Phaser.Scene {
     else this.save.stamina = Math.min(100, this.save.stamina + delta * 18);
     if (this.save.stamina <= 0) {
       this.isGliding = false;
-      if (this.isClimbing) { this.isClimbing = false; this.save.y = Math.min(652, this.save.y + 28); this.showToast('Out of stamina · dropped back to the ledge.'); }
+      if (this.isClimbing) { this.isClimbing = false; this.save.y = this.clampWorldY(this.save.y + 28); this.showToast('Out of stamina · dropped back to the ledge.'); }
     }
     if (swimming && this.save.stamina <= 0) {
       this.drownTimer += delta;
@@ -488,14 +559,14 @@ export class GameScene extends Phaser.Scene {
     const speed = this.isCrouching ? 82 : this.isClimbing ? 92 : this.isGliding ? 220 : sprint ? 275 : swimming ? 105 : 172;
     if (moving) {
       this.facing.copy(this.moveInput).normalize();
-      const nextX = Phaser.Math.Clamp(this.save.x + this.moveInput.x * speed * delta, 42, 1238);
-      const nextY = Phaser.Math.Clamp(this.save.y + this.moveInput.y * speed * delta, 120, 652);
+      const nextX = this.clampWorldX(this.save.x + this.moveInput.x * speed * delta);
+      const nextY = this.clampWorldY(this.save.y + this.moveInput.y * speed * delta);
       if (!this.isSolidAt(nextX, this.save.y)) this.save.x = nextX;
       if (!this.isSolidAt(this.save.x, nextY)) this.save.y = nextY;
       this.moveAnimationTime += deltaMs;
     }
-    this.save.x = Phaser.Math.Clamp(this.save.x, 42, 1238);
-    this.save.y = Phaser.Math.Clamp(this.save.y, 120, 652);
+    this.save.x = this.clampWorldX(this.save.x);
+    this.save.y = this.clampWorldY(this.save.y);
     this.player.setPosition(this.save.x, this.save.y).setDepth(this.save.y + 20);
     if (Date.now() >= this.actionAnimationUntil) {
       const externalAsset = this.getPartyAsset(this.activeCharacter);
@@ -533,21 +604,24 @@ export class GameScene extends Phaser.Scene {
     this.drawLandmarks(current.landmarks);
     this.drawZoneEnvironment(current.zoneId, current.regionId);
     if (!firstLoad && (!Number.isFinite(this.save.x) || !Number.isFinite(this.save.y))) {
-      this.save.x = 640;
-      this.save.y = 380;
+      this.save.x = this.mapPixelWidth() / 2;
+      this.save.y = this.worldMapTop() + this.mapPixelHeight() / 2;
     }
-    if (this.save.x < 60 || this.save.x > 1220) this.save.x = 640;
-    if (this.save.y < 120 || this.save.y > 650) this.save.y = 380;
+    if (this.save.x < 60 || this.save.x > this.mapPixelWidth() - 60) this.save.x = this.mapPixelWidth() / 2;
+    this.save.x = this.clampWorldX(this.save.x);
+    if (this.save.y < 120 || this.save.y > this.viewHeight() - 70) this.save.y = this.worldMapTop() + this.mapPixelHeight() / 2;
+    this.save.y = this.clampWorldY(this.save.y);
     this.createPropsForZone();
     this.createPlayerSprite();
+    this.configureWorldCamera();
     this.spawnEnemiesForZone();
     this.guardSensors = this.currentStep?.objectiveType === 'STEALTH_ZONE'
       ? [{ x: 600, y: 340, facingX: 1, facingY: 0, range: 240, halfAngleRadians: 0.42 }, { x: 830, y: 430, facingX: -1, facingY: 0, range: 210, halfAngleRadians: 0.48 }]
       : [];
-    this.guardGraphics = this.add.graphics().setDepth(10).setScrollFactor(0);
+    this.guardGraphics = this.add.graphics().setDepth(10);
     this.worldObjects.push(this.guardGraphics);
     if (this.player) this.player.setPosition(this.save.x, this.save.y).setDepth(this.save.y + 20);
-    this.zoneTitle.setText(`${current.regionId.toUpperCase()}  ·  ${current.displayName}`);
+    this.zoneTitle.setText(`${current.regionId.toUpperCase()} · ${current.displayName}`);
     this.questTitle.setText(this.quest.toSummary());
   }
 
@@ -558,18 +632,28 @@ export class GameScene extends Phaser.Scene {
   }
 
   private drawProceduralFloor(zoneId: string, regionId: 'mondstadt' | 'liyue'): void {
-    const graphics = this.add.graphics().setDepth(-30).setScrollFactor(0);
+    const graphics = this.add.graphics().setDepth(-30);
     this.worldObjects.push(graphics);
     const base = regionId === 'mondstadt' ? 0x648c62 : 0x957b56;
     const dark = regionId === 'mondstadt' ? 0x557a59 : 0x81684c;
     const hasAuthoredTiles = this.getTileLayers().length > 0 && this.content.tiles.length > 0;
-    graphics.fillStyle(regionId === 'mondstadt' ? 0x203b40 : 0x392f38, 1).fillRect(0, 0, 1280, 720);
-    graphics.fillStyle(base, 1).fillRect(0, 88, 1280, 575);
+    const worldWidth = this.mapPixelWidth();
+    const viewWidth = this.viewWidth();
+    const margin = Math.max(0, (viewWidth - worldWidth) / 2);
+    const floorX = -margin;
+    const floorWidth = Math.max(worldWidth, viewWidth);
+    const top = this.worldMapTop();
+    const mapBottom = top + this.mapPixelHeight();
+    const xScale = floorWidth / 1280;
+    const worldX = (x: number): number => floorX + x * xScale;
+    const worldY = (y: number): number => top + y - 96;
+    graphics.fillStyle(regionId === 'mondstadt' ? 0x203b40 : 0x392f38, 1).fillRect(floorX, 0, floorWidth, this.viewHeight());
+    graphics.fillStyle(base, 1).fillRect(floorX, top, floorWidth, this.mapPixelHeight());
     if (!hasAuthoredTiles) {
-      for (let y = 96; y < 660; y += 32) {
-        for (let x = 0; x < 1280; x += 32) {
+      for (let y = top; y < mapBottom; y += TILE_SIZE) {
+        for (let x = floorX; x < floorX + floorWidth; x += TILE_SIZE) {
           const hash = this.hash(`${zoneId}_${x}_${y}`);
-          graphics.fillStyle(hash % 5 === 0 ? dark : base, hash % 9 === 0 ? 0.84 : 1).fillRect(x, y, 32, 32);
+          graphics.fillStyle(hash % 5 === 0 ? dark : base, hash % 9 === 0 ? 0.84 : 1).fillRect(x, y, TILE_SIZE, TILE_SIZE);
           if (hash % 4 === 0) {
             graphics.fillStyle(regionId === 'mondstadt' ? 0x9bb97a : 0xd0b77e, 0.6);
             graphics.fillRect(x + (hash % 20), y + ((hash >> 4) % 22), 2, 3);
@@ -578,35 +662,114 @@ export class GameScene extends Phaser.Scene {
       }
       graphics.fillStyle(regionId === 'mondstadt' ? 0x957c57 : 0xb88c55, 1);
       graphics.fillPoints([
-        new Phaser.Geom.Point(0, 500), new Phaser.Geom.Point(220, 460), new Phaser.Geom.Point(560, 500),
-        new Phaser.Geom.Point(850, 450), new Phaser.Geom.Point(1280, 488), new Phaser.Geom.Point(1280, 550),
-        new Phaser.Geom.Point(850, 512), new Phaser.Geom.Point(560, 558), new Phaser.Geom.Point(220, 520), new Phaser.Geom.Point(0, 560),
+        new Phaser.Geom.Point(worldX(0), worldY(500)), new Phaser.Geom.Point(worldX(220), worldY(460)), new Phaser.Geom.Point(worldX(560), worldY(500)),
+        new Phaser.Geom.Point(worldX(850), worldY(450)), new Phaser.Geom.Point(worldX(1280), worldY(488)), new Phaser.Geom.Point(worldX(1280), worldY(550)),
+        new Phaser.Geom.Point(worldX(850), worldY(512)), new Phaser.Geom.Point(worldX(560), worldY(558)), new Phaser.Geom.Point(worldX(220), worldY(520)), new Phaser.Geom.Point(worldX(0), worldY(560)),
       ], true, true);
       graphics.lineStyle(3, regionId === 'mondstadt' ? 0xc5a76c : 0xddbd7a, 0.48);
       graphics.strokePoints([
-        new Phaser.Geom.Point(0, 531), new Phaser.Geom.Point(240, 490), new Phaser.Geom.Point(520, 528),
-        new Phaser.Geom.Point(842, 480), new Phaser.Geom.Point(1280, 520),
+        new Phaser.Geom.Point(worldX(0), worldY(531)), new Phaser.Geom.Point(worldX(240), worldY(490)), new Phaser.Geom.Point(worldX(520), worldY(528)),
+        new Phaser.Geom.Point(worldX(842), worldY(480)), new Phaser.Geom.Point(worldX(1280), worldY(520)),
       ], false);
     }
     if (!hasAuthoredTiles && zoneId === 'starfell_lake') {
-      graphics.fillStyle(0x397d92, 0.92).fillEllipse(640, 348, 360, 235);
-      graphics.lineStyle(5, 0x9ed6ce, 0.38).strokeEllipse(640, 348, 360, 235);
-      graphics.fillStyle(0x477444, 1).fillEllipse(640, 348, 130, 85);
+      const centerX = floorX + floorWidth / 2;
+      graphics.fillStyle(0x397d92, 0.92).fillEllipse(centerX, top + 252, 360 * xScale, 235);
+      graphics.lineStyle(5, 0x9ed6ce, 0.38).strokeEllipse(centerX, top + 252, 360 * xScale, 235);
+      graphics.fillStyle(0x477444, 1).fillEllipse(centerX, top + 252, 130 * xScale, 85);
     }
     if (!hasAuthoredTiles && (zoneId === 'golden_house' || zoneId === 'jade_chamber')) {
-      graphics.fillStyle(0xc8aa72, 1).fillRoundedRect(320, 210, 640, 355, 16);
-      graphics.lineStyle(6, 0x6f6a59, 0.85).strokeRoundedRect(320, 210, 640, 355, 16);
+      graphics.fillStyle(0xc8aa72, 1).fillRoundedRect(floorX + floorWidth * 0.25, top + 114, floorWidth * 0.5, 355, 16);
+      graphics.lineStyle(6, 0x6f6a59, 0.85).strokeRoundedRect(floorX + floorWidth * 0.25, top + 114, floorWidth * 0.5, 355, 16);
     }
     if (hasAuthoredTiles) this.drawAuthoredTiles();
     else this.drawTreeClusters(graphics, zoneId, regionId);
   }
 
+  private get worldMap(): ContentBundle['worldMaps'][number] | undefined {
+    return this.content.worldMaps.find((map) => map.zoneId === this.save.zoneId);
+  }
+
+  private get worldWidthTiles(): number {
+    return this.worldMap?.widthTiles ?? this.currentZone.widthTiles ?? 40;
+  }
+
+  private get worldHeightTiles(): number {
+    return this.worldMap?.heightTiles ?? this.currentZone.heightTiles ?? 18;
+  }
+
+  private worldMapTop(): number {
+    return Math.max(0, Math.floor((this.viewHeight() - this.worldHeightTiles * TILE_SIZE) / 2));
+  }
+
+  private mapPixelWidth(): number {
+    return this.worldWidthTiles * TILE_SIZE;
+  }
+
+  private mapPixelHeight(): number {
+    return this.worldHeightTiles * TILE_SIZE;
+  }
+
   private getTileLayers(): ContentBundle['worldMaps'][number]['tileLayers'] {
-    return this.content.worldMaps.find((map) => map.zoneId === this.save.zoneId)?.tileLayers ?? this.currentZone.tileLayers ?? [];
+    return this.worldMap?.tileLayers ?? this.currentZone.tileLayers ?? [];
+  }
+
+  private viewWidth(): number {
+    return Phaser.Math.Clamp(this.scale.width, 1280, 1680);
+  }
+
+  private viewHeight(): number {
+    return this.scale.height || DESIGN_HEIGHT;
+  }
+
+  private clampWorldX(x: number): number {
+    return Phaser.Math.Clamp(x, 42, Math.max(42, this.mapPixelWidth() - 42));
+  }
+
+  private clampWorldY(y: number): number {
+    const top = this.worldMapTop();
+    return Phaser.Math.Clamp(y, Math.max(120, top + 24), Math.min(this.viewHeight() - 20, top + this.mapPixelHeight() - 16));
+  }
+
+  private configureWorldCamera(): void {
+    const camera = this.cameras.main;
+    const viewWidth = this.viewWidth();
+    const worldWidth = this.mapPixelWidth();
+    const horizontalMargin = Math.max(0, (viewWidth - worldWidth) / 2);
+    camera.stopFollow();
+    camera.setBounds(-horizontalMargin, 0, Math.max(viewWidth, worldWidth), this.viewHeight());
+    if (worldWidth > viewWidth && this.player) camera.startFollow(this.player, true, 1, 1, 0, 0);
+    else camera.centerOn(worldWidth / 2, this.viewHeight() / 2);
+  }
+
+  private onViewportResize(): void {
+    const width = this.viewWidth();
+    const height = this.viewHeight();
+    const vitals = this.content.uiLayout?.hud?.vitalsBar;
+    const context = this.content.uiLayout?.hud?.contextPrompt;
+    const boss = this.content.uiLayout?.hud?.bossBar;
+    const vitalsWidth = vitals?.width ?? 280;
+    const vitalsHeight = vitals?.height ?? 42;
+    const contextHeight = context?.height ?? 28;
+    const bossWidth = width <= 1280 ? boss?.widthCompact16x9 ?? 380 : boss?.width ?? 420;
+    const bossY = boss?.offsetY ?? 16;
+    this.sightTint?.setPosition(width / 2, height / 2).setSize(width, height);
+    this.toast?.setPosition(width / 2, 127);
+    this.promptText?.setPosition(width / 2, height + (context?.offsetY ?? -66) - contextHeight / 2);
+    this.hpText?.setPosition(width / 2 - vitalsWidth / 2 + 12, height - 44);
+    this.staminaText?.setPosition(width / 2 - vitalsWidth / 2 + 12, height - 32);
+    this.energyText?.setPosition(width / 2 + 64, height - 32);
+    this.enemyHudText?.setPosition(width / 2, bossY + 14);
+    this.positionObject(this.vitalsHudPanel, (width - vitalsWidth) / 2, height - 14 - vitalsHeight);
+    this.positionObject(this.contextHudPanel, width / 2 - 210, height + (context?.offsetY ?? -66) - contextHeight);
+    this.positionObject(this.bossHudPanel, (width - bossWidth) / 2, bossY);
+    if (this.modalKind) this.closeModal();
+    if (this.player?.active) this.configureWorldCamera();
   }
 
   private drawAuthoredTiles(): void {
-    const width = this.currentZone.widthTiles ?? this.content.worldMaps.find((map) => map.zoneId === this.save.zoneId)?.widthTiles ?? 40;
+    const width = this.worldWidthTiles;
+    const top = this.worldMapTop();
     for (const layer of this.getTileLayers()) {
       if (layer.visible === false) continue;
       layer.tileIds.forEach((tileId, index) => {
@@ -614,13 +777,13 @@ export class GameScene extends Phaser.Scene {
         if (!tile) return;
         const tileX = index % width;
         const tileY = Math.floor(index / width);
-        const x = tileX * 32;
-        const y = 96 + tileY * 32;
+        const x = tileX * TILE_SIZE;
+        const y = top + tileY * TILE_SIZE;
         if (this.textures.exists(tile.tilesetId)) {
           try {
             const frame = this.textures.get(tile.tilesetId).get(tile.frameKey);
             if (frame) {
-              const image = this.add.image(x + 16, y + 16, tile.tilesetId, tile.frameKey).setDisplaySize(32, 32).setDepth(-25).setScrollFactor(0);
+              const image = this.add.image(x + 16, y + 16, tile.tilesetId, tile.frameKey).setDisplaySize(TILE_SIZE, TILE_SIZE).setDepth(-25);
               this.worldObjects.push(image);
               return;
             }
@@ -629,8 +792,8 @@ export class GameScene extends Phaser.Scene {
           }
         }
         if (tile.color) {
-          const graphics = this.add.graphics().setDepth(-24).setScrollFactor(0);
-          graphics.fillStyle(Number.parseInt(tile.color.replace('#', ''), 16), 1).fillRect(x, y, 32, 32);
+          const graphics = this.add.graphics().setDepth(-24);
+          graphics.fillStyle(Number.parseInt(tile.color.replace('#', ''), 16), 1).fillRect(x, y, TILE_SIZE, TILE_SIZE);
           this.worldObjects.push(graphics);
         }
       });
@@ -638,16 +801,21 @@ export class GameScene extends Phaser.Scene {
   }
 
   private isSolidAt(x: number, y: number): boolean {
-    if (!this.content.tiles.length || !this.getTileLayers().length) return false;
-    const width = this.currentZone.widthTiles ?? this.content.worldMaps.find((map) => map.zoneId === this.save.zoneId)?.widthTiles ?? 40;
-    const column = Math.floor(x / 32);
-    const row = Math.floor((y - 96) / 32);
-    if (column < 0 || row < 0 || column >= width) return false;
-    const index = row * width + column;
-    return this.getTileLayers().some((layer) => {
+    return this.tileAtWorld(x, y)?.solid === true;
+  }
+
+  private tileAtWorld(x: number, y: number): ContentBundle['tiles'][number] | undefined {
+    if (!this.content.tiles.length || !this.getTileLayers().length) return undefined;
+    const column = Math.floor(x / TILE_SIZE);
+    const row = Math.floor((y - this.worldMapTop()) / TILE_SIZE);
+    if (column < 0 || row < 0 || column >= this.worldWidthTiles || row >= this.worldHeightTiles) return undefined;
+    const index = row * this.worldWidthTiles + column;
+    for (const layer of this.getTileLayers()) {
       const tileId = layer.tileIds[index];
-      return tileId ? this.content.tiles.find((tile) => tile.tileId === tileId)?.solid === true : false;
-    });
+      const tile = tileId ? this.content.tiles.find((item) => item.tileId === tileId) : undefined;
+      if (tile) return tile;
+    }
+    return undefined;
   }
 
   private drawTreeClusters(graphics: Phaser.GameObjects.Graphics, zoneId: string, region: 'mondstadt' | 'liyue'): void {
@@ -666,9 +834,9 @@ export class GameScene extends Phaser.Scene {
 
   private drawLandmarks(landmarks: string[]): void {
     if (!landmarks.length) return;
-    const text = this.add.text(640, 124, landmarks.slice(0, 3).join('  ·  '), {
+    const text = this.add.text(this.mapPixelWidth() / 2, this.worldMapTop() + 28, landmarks.slice(0, 3).join('  ·  '), {
       fontFamily: 'monospace', fontSize: '12px', color: '#f1d99f', stroke: '#293c36', strokeThickness: 3,
-    }).setOrigin(0.5).setDepth(5).setScrollFactor(0);
+    }).setOrigin(0.5).setDepth(5);
     this.worldObjects.push(text);
   }
 
@@ -694,8 +862,8 @@ export class GameScene extends Phaser.Scene {
     if (currentZone.zoneId === 'jade_chamber' && step?.targetEnemyId === 'osial') {
       const ballistas = [
         { propId: 'guizhong_ballista_west', displayName: 'Guizhong Ballista · West', x: 5 },
-        { propId: 'guizhong_ballista_center', displayName: 'Guizhong Ballista · Center', x: 20 },
-        { propId: 'guizhong_ballista_east', displayName: 'Guizhong Ballista · East', x: 35 },
+        { propId: 'guizhong_ballista_center', displayName: 'Guizhong Ballista · Center', x: Math.floor(this.worldWidthTiles / 2) },
+        { propId: 'guizhong_ballista_east', displayName: 'Guizhong Ballista · East', x: this.worldWidthTiles - 6 },
       ];
       for (const ballista of ballistas) {
         if (!definitions.some((item) => item.propId === ballista.propId)) {
@@ -710,23 +878,29 @@ export class GameScene extends Phaser.Scene {
     if (step?.objectiveType === 'COLLECT_ITEM' && step.targetItemId && (!step.targetZoneId || step.targetZoneId === currentZone.zoneId)) {
       definitions.push({ propId: `collect_${step.targetItemId}`, zoneId: currentZone.zoneId, displayName: this.prettyId(step.targetItemId), kind: 'collectible', itemId: step.targetItemId });
     }
+    const mapTop = this.worldMapTop();
+    const mapMiddleY = mapTop + this.mapPixelHeight() / 2;
     for (const [index, zoneId] of currentZone.neighbors.entries()) {
       definitions.push({ propId: `exit_${zoneId}`, zoneId: currentZone.zoneId, displayName: `Road → ${this.zone(zoneId).displayName}`, kind: 'exit', targetZoneId: zoneId });
-      const x = index === 0 ? 80 : 1200;
-      const y = index === 0 ? 438 : 400;
+      const x = index === 0 ? 80 : this.mapPixelWidth() - 80;
+      const y = mapMiddleY + (index === 0 ? 38 : 0);
       this.addProp(definitions[definitions.length - 1]!, x, y, index);
     }
     const placed = definitions.filter((item) => item.kind !== 'exit');
     placed.forEach((definition, index) => {
-      const x = definition.x === undefined ? 300 + ((index * 193) % 690) : Phaser.Math.Clamp(definition.x * 32 + 16, 88, 1192);
-      const y = definition.y === undefined ? 246 + (Math.floor(index / 4) % 3) * 82 + (index % 2) * 16 : Phaser.Math.Clamp(96 + definition.y * 32, 144, 624);
+      const x = definition.x === undefined
+        ? 300 + ((index * 193) % Math.max(220, this.mapPixelWidth() - 420))
+        : Phaser.Math.Clamp(definition.x * TILE_SIZE + 16, 88, this.mapPixelWidth() - 88);
+      const y = definition.y === undefined
+        ? mapTop + 150 + (Math.floor(index / 4) % 3) * 82 + (index % 2) * 16
+        : Phaser.Math.Clamp(mapTop + definition.y * TILE_SIZE, mapTop + 48, mapTop + this.mapPixelHeight() - 48);
       this.addProp(definition, x, y, index + 2);
     });
   }
 
   private addProp(definition: PropDefinition, x: number, y: number, index: number): void {
     const color = PROP_COLORS[definition.kind] ?? 0x90b882;
-    const container = this.add.container(x, y).setDepth(y + 3).setScrollFactor(0);
+    const container = this.add.container(x, y).setDepth(y + 3);
     container.add(this.add.circle(0, 0, definition.kind === 'exit' ? 20 : 21, 0x172b32, 0.86).setStrokeStyle(2, color, 0.9));
     const propArt = this.propArt(definition);
     const artAnimation = propArt ? this.content.animations.find((entry) => entry.entityId === propArt.entityId && entry.state === 'idle') : undefined;
@@ -815,11 +989,11 @@ export class GameScene extends Phaser.Scene {
     const assetKey = this.content.assets.find((asset) => asset.assetKey === definition.enemyId && this.textures.exists(asset.assetKey))?.assetKey;
     const textureKey = assetKey ?? `actor_${definition.enemyId}`;
     const sprite = this.add.sprite(x, y, textureKey).setDepth(y + 8).setScale(definition.bossPhases ? 2.2 : 1.45).setOrigin(0.5, 0.78);
-    const telegraph = this.add.graphics().setDepth(y - 2).setScrollFactor(0);
-    const hpBar = this.add.graphics().setDepth(y + 12).setScrollFactor(0);
+    const telegraph = this.add.graphics().setDepth(y - 2);
+    const hpBar = this.add.graphics().setDepth(y + 12);
     const name = this.add.text(x, y - 51, definition.displayName, {
       fontFamily: 'monospace', fontSize: definition.bossPhases ? '13px' : '10px', color: '#ffe4ce', stroke: '#422f3b', strokeThickness: 3,
-    }).setOrigin(0.5).setDepth(y + 14).setScrollFactor(0);
+    }).setOrigin(0.5).setDepth(y + 14);
     const view = { sprite, telegraph, hpBar, name };
     this.enemyViews.set(enemy.actorId, view);
     this.worldObjects.push(sprite, telegraph, hpBar, name);
@@ -958,7 +1132,7 @@ export class GameScene extends Phaser.Scene {
   }
 
   private createDvalinHazard(x: number, y: number, phase: number): void {
-    const graphic = this.add.graphics().setDepth(1).setScrollFactor(0);
+    const graphic = this.add.graphics().setDepth(1);
     const hazard: BossHazard = {
       x: Phaser.Math.Clamp(x, 115, 1165), y: Phaser.Math.Clamp(y, 165, 625), radius: phase === 1 ? 90 : 112,
       warningSeconds: 1.2, lifetimeSeconds: 2.7, damage: phase === 1 ? 14 : 19, triggered: false, graphic,
@@ -1427,8 +1601,8 @@ export class GameScene extends Phaser.Scene {
     this.cameras.main.shake(120, 0.005);
     if (this.save.hp <= 0) {
       this.save.hp = 60;
-      this.save.x = 640;
-      this.save.y = 430;
+      this.save.x = this.mapPixelWidth() / 2;
+      this.save.y = this.worldMapTop() + this.mapPixelHeight() * 0.6;
       this.showToast('Traveler recovered at the last safe point · HP 60.');
     }
     this.scheduleSave();
@@ -1461,8 +1635,8 @@ export class GameScene extends Phaser.Scene {
     this.drawGuardVision();
     this.detected = this.stealth.detected;
     if (result === 'caught') {
-      this.save.x = 420;
-      this.save.y = 430;
+      this.save.x = this.mapPixelWidth() * 0.33;
+      this.save.y = this.worldMapTop() + this.mapPixelHeight() * 0.58;
       this.isCrouching = false;
       this.stealth.clear();
       this.showToast(`Guard spotted you · returned to checkpoint ${this.stealth.savedCheckpoint}. Crouch or throw a distraction.`);
@@ -1516,12 +1690,12 @@ export class GameScene extends Phaser.Scene {
     const distance = this.isGliding ? 115 : 78;
     for (let index = 1; index <= 3; index += 1) {
       const afterimage = this.add.sprite(oldX + this.facing.x * distance * index / 4, oldY + this.facing.y * distance * index / 4, this.player.texture.key)
-        .setDepth(oldY + 10 + index).setScale(1.45).setAlpha(0.33 - index * 0.06).setTint(this.elementColor(this.activeElement)).setScrollFactor(0);
+        .setDepth(oldY + 10 + index).setScale(1.45).setAlpha(0.33 - index * 0.06).setTint(this.elementColor(this.activeElement));
       this.tweens.add({ targets: afterimage, alpha: 0, duration: 230, onComplete: () => afterimage.destroy() });
     }
     this.playActorState('dash');
-    this.save.x = Phaser.Math.Clamp(this.save.x + this.facing.x * distance, 42, 1238);
-    this.save.y = Phaser.Math.Clamp(this.save.y + this.facing.y * distance, 120, 652);
+    this.save.x = this.clampWorldX(this.save.x + this.facing.x * distance);
+    this.save.y = this.clampWorldY(this.save.y + this.facing.y * distance);
     this.invulnerableUntil = Date.now() + 420;
     this.spawnPulse(oldX, oldY, this.elementColor(this.activeElement), 36);
     this.player.setPosition(this.save.x, this.save.y);
@@ -1541,7 +1715,7 @@ export class GameScene extends Phaser.Scene {
 
   private toggleClimb(): void {
     if (this.isGliding) this.isGliding = false;
-    const nearCliff = this.save.x < 112 || this.save.x > 1168 || this.save.y < 156 || this.save.y > 632;
+    const nearCliff = this.save.x < 112 || this.save.x > this.mapPixelWidth() - 112 || this.save.y < this.worldMapTop() + 60 || this.save.y > this.worldMapTop() + this.mapPixelHeight() - 60;
     if (!this.isClimbing && !nearCliff) { this.showToast('Move to a cliff edge before climbing.'); return; }
     this.isClimbing = !this.isClimbing;
     if (this.isClimbing) this.playActorState('climb');
@@ -1549,9 +1723,13 @@ export class GameScene extends Phaser.Scene {
   }
 
   private isInWater(): boolean {
+    const tile = this.tileAtWorld(this.save.x, this.save.y);
+    if (tile) return tile.terrainTag === 'water';
     if (this.save.zoneId !== 'starfell_lake') return false;
-    const normalized = ((this.save.x - 640) / 180) ** 2 + ((this.save.y - 348) / 117) ** 2;
-    const island = ((this.save.x - 640) / 65) ** 2 + ((this.save.y - 348) / 42) ** 2;
+    const centerX = this.mapPixelWidth() / 2;
+    const centerY = this.worldMapTop() + this.mapPixelHeight() / 2;
+    const normalized = ((this.save.x - centerX) / 180) ** 2 + ((this.save.y - centerY) / 117) ** 2;
+    const island = ((this.save.x - centerX) / 65) ** 2 + ((this.save.y - centerY) / 42) ** 2;
     return normalized < 1 && island > 1;
   }
 
@@ -1611,35 +1789,54 @@ export class GameScene extends Phaser.Scene {
     });
   }
 
+  private openGameMenu(): void {
+    this.openModal('menu', 'Expedition Menu', 'Choose a screen or return to the world.', ['Resume', 'World Map', 'Inventory', 'Quest Journal', 'Toggle Audio'], (index) => {
+      if (index === 1) this.openMap();
+      else if (index === 2) this.openInventory();
+      else if (index === 3) this.openQuestMenu();
+      else if (index === 4) this.toggleAudio();
+    });
+  }
+
+  private toggleAudio(): void {
+    const muted = this.audio.toggleMute();
+    this.showToast(muted ? 'Sound muted.' : 'Sound on.');
+  }
+
   private openModal(kind: ModalKind, title: string, body: string, choices: string[], callback: (index: number) => void, portraitKey?: string): void {
     this.closeModal();
+    const width = this.viewWidth();
+    const height = this.viewHeight();
+    const centerX = width / 2;
+    const centerY = height / 2;
+    const offsetX = centerX - 640;
     this.modalKind = kind;
     this.touch?.setModalOpen(true);
     this.modalChoices = choices;
     this.modalChoiceIndex = 0;
     this.modalCallback = callback;
-    const background = this.add.rectangle(640, 360, 1280, 720, 0x09151a, 0.74).setDepth(1000).setScrollFactor(0).setInteractive();
+    const background = this.add.rectangle(centerX, centerY, width, height, 0x09151a, 0.74).setDepth(1000).setScrollFactor(0).setInteractive();
     background.on('pointerdown', () => this.closeModal());
-    const box = this.add.rectangle(640, 360, 790, 510, 0x263d41, 0.98).setStrokeStyle(3, 0xc4d6b2).setDepth(1001).setScrollFactor(0);
+    const box = this.add.rectangle(centerX, centerY, 790, 510, 0x263d41, 0.98).setStrokeStyle(3, 0xc4d6b2).setDepth(1001).setScrollFactor(0);
     const candidatePortrait = this.resolvePortrait(portraitKey);
-    const textX = candidatePortrait ? 385 : 280;
+    const textX = (candidatePortrait ? 385 : 280) + offsetX;
     const heading = this.add.text(textX, 132, title, { fontFamily: 'monospace', fontSize: '21px', color: '#f5e9c8', fontStyle: 'bold' }).setDepth(1002).setScrollFactor(0);
-    const bodyText = this.add.text(280, 183, body, {
+    const bodyText = this.add.text(280 + offsetX, 183, body, {
       fontFamily: 'monospace', fontSize: kind === 'map' ? '11px' : '14px', color: '#d6e0c7',
       wordWrap: { width: 710 }, lineSpacing: 5,
     }).setDepth(1002).setScrollFactor(0);
     if (candidatePortrait) {
       bodyText.setPosition(textX, 183).setWordWrapWidth(610);
-      const portrait = this.add.image(310, 340, candidatePortrait.textureKey, candidatePortrait.frameKey).setDisplaySize(105, 105).setDepth(1002).setScrollFactor(0);
+      const portrait = this.add.image(310 + offsetX, 340, candidatePortrait.textureKey, candidatePortrait.frameKey).setDisplaySize(105, 105).setDepth(1002).setScrollFactor(0);
       this.modalObjects = [background, box, heading, bodyText, portrait];
     } else this.modalObjects = [background, box, heading, bodyText];
     if (kind === 'inventory') {
-      bodyText.setPosition(324, 183).setWordWrapWidth(650);
+      bodyText.setPosition(324 + offsetX, 183).setWordWrapWidth(650);
       const inventoryRows = Object.entries(this.save.inventory).filter(([, count]) => count > 0).slice(0, 17);
       inventoryRows.forEach(([itemId], index) => {
         const icon = this.findItemIcon(itemId);
         if (!icon) return;
-        const itemImage = this.add.image(296, 190 + index * 22, icon.textureKey, icon.frameKey)
+        const itemImage = this.add.image(296 + offsetX, 190 + index * 22, icon.textureKey, icon.frameKey)
           .setDisplaySize(20, 20).setDepth(1003).setScrollFactor(0);
         this.modalObjects.push(itemImage);
       });
@@ -1650,7 +1847,7 @@ export class GameScene extends Phaser.Scene {
       choices.forEach((choice, index) => {
         const column = index % 6;
         const row = Math.floor(index / 6);
-        const x = 300 + column * 127;
+        const x = 300 + offsetX + column * 127;
         const y = 264 + row * 47;
         const zone = this.content.zones[index];
         const allowed = Boolean(zone && (zone.zoneId === this.save.zoneId || this.currentZone.neighbors.includes(zone.zoneId) || this.save.activatedWaypoints.some((waypoint) => this.content.props.some((prop) => prop.propId === waypoint && prop.zoneId === zone.zoneId))));
@@ -1662,7 +1859,7 @@ export class GameScene extends Phaser.Scene {
         this.modalChoiceLabels.push(label);
         this.modalObjects.push(item, label);
       });
-      const instruction = this.add.text(640, 600, 'Adjacent travel and activated Waypoints are available · M / Esc closes', {
+      const instruction = this.add.text(centerX, 600, 'Adjacent travel and activated Waypoints are available · M / Esc closes', {
         fontFamily: 'monospace', fontSize: '12px', color: '#e0d3aa',
       }).setOrigin(0.5).setDepth(1003).setScrollFactor(0);
       this.modalObjects.push(instruction);
@@ -1671,7 +1868,7 @@ export class GameScene extends Phaser.Scene {
     if (choices.length) {
       choices.forEach((choice, index) => {
         const y = choiceY + index * 34;
-        const item = this.add.text(300, y, `${index === this.modalChoiceIndex ? '▶' : ' '} ${index + 1}. ${choice}`, {
+        const item = this.add.text(300 + offsetX, y, `${index === this.modalChoiceIndex ? '▶' : ' '} ${index + 1}. ${choice}`, {
           fontFamily: 'monospace', fontSize: '13px', color: index === this.modalChoiceIndex ? '#ffe1a0' : '#d6e0c7',
         }).setDepth(1002).setScrollFactor(0).setInteractive({ useHandCursor: true });
         item.on('pointerdown', () => this.selectModalChoice(index, true));
@@ -1679,7 +1876,7 @@ export class GameScene extends Phaser.Scene {
         this.modalObjects.push(item);
       });
     }
-    const instruction = this.add.text(640, 592, '↑ ↓ choose   1–4 select   E confirm   Esc close', {
+    const instruction = this.add.text(centerX, 592, '↑ ↓ choose   1–4 select   E confirm   Esc close', {
       fontFamily: 'monospace', fontSize: '12px', color: '#e0d3aa',
     }).setOrigin(0.5).setDepth(1002).setScrollFactor(0);
     this.modalObjects.push(instruction);
@@ -1746,10 +1943,12 @@ export class GameScene extends Phaser.Scene {
   private travelTo(zoneId: string, fastTravel: boolean): void {
     const target = this.content.zones.find((zone) => zone.zoneId === zoneId);
     if (!target) { this.showToast(`Unknown zone: ${zoneId}`); return; }
-    if (!fastTravel && !this.currentZone.neighbors.includes(zoneId)) { this.showToast('Follow the road to an adjacent zone.'); return; }
+    const source = this.currentZone;
+    const exitIndex = source.neighbors.indexOf(zoneId);
+    if (!fastTravel && exitIndex < 0) { this.showToast('Follow the road to an adjacent zone.'); return; }
     this.save.zoneId = zoneId;
-    this.save.x = fastTravel ? 640 : (this.currentZone.neighbors.indexOf(zoneId) === 0 ? 1130 : 150);
-    this.save.y = 420;
+    this.save.x = fastTravel ? this.mapPixelWidth() / 2 : (exitIndex === 0 ? this.mapPixelWidth() - 150 : 150);
+    this.save.y = this.worldMapTop() + this.mapPixelHeight() / 2;
     this.renderZone();
     this.audio.startRegion(target.regionId);
     const result = this.quest.progress({ type: 'GO_TO_ZONE', targetId: zoneId });
@@ -1918,12 +2117,12 @@ export class GameScene extends Phaser.Scene {
   }
 
   private showDamage(x: number, y: number, damage: number, color: string): void {
-    const text = this.add.text(x, y, String(damage), { fontFamily: 'monospace', fontSize: damage > 70 ? '20px' : '15px', color, stroke: '#473b42', strokeThickness: 3 }).setOrigin(0.5).setDepth(850).setScrollFactor(0);
+    const text = this.add.text(x, y, String(damage), { fontFamily: 'monospace', fontSize: damage > 70 ? '20px' : '15px', color, stroke: '#473b42', strokeThickness: 3 }).setOrigin(0.5).setDepth(850);
     this.tweens.add({ targets: text, y: y - 44, alpha: 0, duration: 650, ease: 'Cubic.Out', onComplete: () => text.destroy() });
   }
 
   private spawnPulse(x: number, y: number, color: number, radius: number): void {
-    const pulse = this.add.circle(x, y, 5, color, 0.45).setStrokeStyle(4, color, 0.95).setDepth(y + 40).setScrollFactor(0);
+    const pulse = this.add.circle(x, y, 5, color, 0.45).setStrokeStyle(4, color, 0.95).setDepth(y + 40);
     this.tweens.add({ targets: pulse, scale: radius / 5, alpha: 0, duration: 360, ease: 'Cubic.Out', onComplete: () => pulse.destroy() });
   }
 
@@ -1941,36 +2140,88 @@ export class GameScene extends Phaser.Scene {
     this.questDescription.setText(`${this.currentStep?.description ?? 'Explore Mondstadt and Liyue'}${this.currentStep?.requiredCount ? `  ${this.save.stepProgress}/${this.currentStep.requiredCount}` : ''}`);
     const gate = this.quest.getGateText();
     const stealthStatus = this.currentStep?.objectiveType === 'STEALTH_ZONE' ? (this.detected ? ' · DETECTED' : ` · alert ${Math.round(this.stealth.progress * 100)}%`) : '';
-    this.statusText.setText(`${gate ?? `${this.activeCharacter} · ${this.activeElement}${this.isCrouching ? ' · crouching' : ''}${this.isGliding ? ' · gliding' : ''}${this.isClimbing ? ' · climbing' : ''}${this.isInWater() ? ' · swimming' : ''}${stealthStatus}`}  ${this.usingFallback ? '· procedural fallback' : ''}`);
-    this.hpText.setText(`HP  ${Math.ceil(this.save.hp)}/${this.save.maxHp}    Mora  ${this.save.mora.toLocaleString()}`);
-    this.staminaText.setText(`Stamina  ${Math.round(this.save.stamina)}%${this.quest.escapeSeconds > 0 ? `    Escape  ${Math.ceil(this.quest.escapeSeconds)}s` : ''}`);
-    this.energyText.setText(`Burst Energy  ${Math.round(this.save.energy)}%${Date.now() < this.crystalShieldUntil ? '    ◇ shield' : ''}`);
-    this.timeText.setText(`☼ ${this.clock.label}   ${this.currentZone.regionId === 'mondstadt' ? 'M' : 'L'}`);
-    this.rankText.setText(`Adventure Rank ${this.save.adventureRank} · ${this.save.adventureXp} EXP`);
+    const compactStatus = `${this.activeCharacter.toUpperCase()} · ${this.activeElement}${this.isCrouching ? ' · sneak' : this.isGliding ? ' · glide' : this.isClimbing ? ' · climb' : this.isInWater() ? ' · swim' : ''}${stealthStatus}`;
+    this.statusText.setText(gate ?? compactStatus);
+    this.hpText.setText(`HP ${Math.ceil(this.save.hp)}/${this.save.maxHp} · Mora ${this.save.mora.toLocaleString()}`);
+    this.staminaText.setText(`STA ${Math.round(this.save.stamina)}%${this.quest.escapeSeconds > 0 ? ` · ESC ${Math.ceil(this.quest.escapeSeconds)}s` : ''}`);
+    this.energyText.setText(`BURST ${Math.round(this.save.energy)}%${Date.now() < this.crystalShieldUntil ? ' ◇' : ''}`);
+    this.timeText.setText(`☼ ${this.clock.label}`);
+    this.rankText.setText(`AR ${this.save.adventureRank} · ${this.save.adventureXp} EXP`);
     const boss = this.enemyActors.find((enemy) => enemy.phaseCount > 1);
     const mechanic = boss?.weakPointOpen ? '   · NECK EXPOSED' : boss?.definition.enemyId === 'osial' ? `   · Ballista ${this.ballistaShots.size}/3` : '';
     this.enemyHudText.setText(boss ? `${boss.definition.displayName}   Phase ${boss.phase}/${boss.phaseCount}   ${Math.ceil(boss.hp)}/${boss.maxHp}${mechanic}` : '');
+    this.enemyHudText.setVisible(Boolean(boss));
+    if (this.bossHudPanel) this.setVisible(this.bossHudPanel, Boolean(boss));
+    if (this.bossHudGraphics) {
+      this.bossHudGraphics.clear();
+      if (boss) {
+        const barWidth = this.viewWidth() <= 1280 ? 338 : 378;
+        const left = (this.viewWidth() - barWidth) / 2;
+        const y = (this.content.uiLayout?.hud?.bossBar?.offsetY ?? 16) + 30;
+        this.bossHudGraphics.fillStyle(0x251d28, 0.96).fillRoundedRect(left, y, barWidth, 7, 3);
+        this.bossHudGraphics.fillStyle(boss.phase > 1 ? 0xd08baf : 0xc46454, 0.98)
+          .fillRoundedRect(left + 1, y + 1, (barWidth - 2) * Phaser.Math.Clamp(boss.hp / boss.maxHp, 0, 1), 5, 2);
+        this.bossHudGraphics.setVisible(true);
+      } else this.bossHudGraphics.setVisible(false);
+    }
     const nearby = this.nearestProp(100);
-    this.promptText.setText(this.modalKind ? '' : nearby ? `E  ${nearby.definition.displayName}${nearby.definition.kind === 'exit' ? '  · travel' : ''}` : 'WASD move  ·  Space attack  ·  Q skill (hold)  ·  E interact  ·  M map');
+    const hideKeyboardHintOnTouch = this.content.uiLayout?.hud?.contextPrompt?.hideDefaultKeyboardHintOnTouch ?? false;
+    const touchPrompt = hideKeyboardHintOnTouch && this.sys.game.device.input.touch;
+    const prompt = this.modalKind
+      ? ''
+      : nearby
+        ? `${touchPrompt ? 'INTERACT' : 'E'}  ${nearby.definition.displayName}${nearby.definition.kind === 'exit' ? '  · travel' : ''}`
+        : touchPrompt ? '' : 'WASD move  ·  Space attack  ·  Q skill (hold)  ·  E interact  ·  M map';
+    this.promptText.setText(prompt);
+    if (this.contextHudPanel) this.setVisible(this.contextHudPanel, !this.modalKind && (!touchPrompt || Boolean(nearby)));
+    this.touch?.refreshParty();
     this.updateMinimap();
   }
 
   private updateMinimap(): void {
     const map = this.minimapGraphics;
     if (!map) return;
-    map.clear();
-    map.fillStyle(0x15262b, 0.75).fillRoundedRect(1133, 80, 140, 94, 6);
-    map.lineStyle(1, 0xc4d6b2, 0.55).strokeRoundedRect(1133, 80, 140, 94, 6);
-    const chain = this.content.zones;
-    const index = chain.findIndex((zone) => zone.zoneId === this.save.zoneId);
-    const start = Math.max(0, index - 2);
-    const nodes = chain.slice(start, start + 7);
-    map.lineStyle(2, 0x8f9d77, 0.5);
-    for (let i = 0; i < nodes.length - 1; i += 1) map.lineBetween(1148 + i * 18, 126, 1166 + i * 18, 126);
-    nodes.forEach((zone, i) => {
-      map.fillStyle(zone.zoneId === this.save.zoneId ? 0xf3d67f : zone.regionId === 'liyue' ? 0xb48b5b : 0x80a56b, 0.95).fillCircle(1148 + i * 18, 126, zone.zoneId === this.save.zoneId ? 5 : 3);
-    });
-    map.fillStyle(0xb6dca2, 0.85).fillCircle(1145, 92, 3);
+    const layout = this.content.uiLayout?.hud?.minimap;
+    const x = layout?.offsetX ?? 20;
+    const y = layout?.offsetY ?? 14;
+    const innerX = x + (layout?.mapInnerInsetPx ?? 12);
+    const innerY = y + (layout?.mapInnerInsetPx ?? 12);
+    const innerWidth = (layout?.width ?? 112) - 2 * (layout?.mapInnerInsetPx ?? 12);
+    const innerHeight = (layout?.height ?? 112) - 2 * (layout?.mapInnerInsetPx ?? 12);
+    if (this.minimapZoneId !== this.save.zoneId) {
+      map.clear();
+      map.fillStyle(0x15262b, 0.82).fillRoundedRect(innerX, innerY, innerWidth, innerHeight, 3);
+      const layers = this.getTileLayers();
+      if (layers.length && this.worldWidthTiles > 0 && this.worldHeightTiles > 0) {
+        const cellWidth = innerWidth / this.worldWidthTiles;
+        const cellHeight = innerHeight / this.worldHeightTiles;
+        const colors: Record<string, number> = {
+          water: 0x3991a2, grass: 0x74965e, sand: 0xd5ba78, dirt: 0x9e7952, stone: 0x9ca098, cliff: 0x4b5753,
+        };
+        const layer = layers.find((item) => item.visible !== false);
+        if (layer) {
+          layer.tileIds.forEach((tileId, index) => {
+            const tile = this.content.tiles.find((item) => item.tileId === tileId);
+            if (!tile) return;
+            const terrain = tile.terrainTag ?? 'grass';
+            const color = colors[terrain] ?? colors.grass ?? 0x74965e;
+            const column = index % this.worldWidthTiles;
+            const row = Math.floor(index / this.worldWidthTiles);
+            map.fillStyle(color, 0.95).fillRect(innerX + column * cellWidth, innerY + row * cellHeight, Math.ceil(cellWidth), Math.ceil(cellHeight));
+          });
+        }
+      } else {
+        map.lineStyle(2, 0x8f9d77, 0.5).strokeRoundedRect(innerX + 8, innerY + 18, innerWidth - 16, innerHeight - 34, 4);
+      }
+      this.minimapZoneId = this.save.zoneId;
+    }
+    const playerX = innerX + Phaser.Math.Clamp(this.save.x / this.mapPixelWidth(), 0, 1) * innerWidth;
+    const playerY = innerY + Phaser.Math.Clamp((this.save.y - this.worldMapTop()) / this.mapPixelHeight(), 0, 1) * innerHeight;
+    if (this.minimapMarker) this.minimapMarker.setPosition(playerX, playerY);
+    else {
+      const marker = this.children.getByName('minimap-player') as Phaser.GameObjects.Graphics | null;
+      marker?.clear().fillStyle(0xf4d482, 1).fillCircle(playerX, playerY, 3);
+    }
   }
 
   private get minimapGraphics(): Phaser.GameObjects.Graphics | undefined {
@@ -2005,6 +2256,17 @@ export class GameScene extends Phaser.Scene {
     let result = 0;
     for (let i = 0; i < value.length; i += 1) result = ((result << 5) - result + value.charCodeAt(i)) | 0;
     return Math.abs(result);
+  }
+
+  private positionObject(object: Phaser.GameObjects.GameObject | undefined, x: number, y: number): void {
+    if (!object) return;
+    const target = object as Phaser.GameObjects.GameObject & { setPosition: (x: number, y: number) => unknown };
+    target.setPosition(x, y);
+  }
+
+  private setVisible(object: Phaser.GameObjects.GameObject, visible: boolean): void {
+    const target = object as Phaser.GameObjects.GameObject & { setVisible: (value: boolean) => unknown };
+    target.setVisible(visible);
   }
 }
 

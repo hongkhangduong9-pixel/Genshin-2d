@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "owner": "AGENT_D",
+  "version": "2.0",
+  "referenceHeightPx": 720,
+  "supportedAspects": {
+    "16:9": {
+      "width": 1280,
+      "height": 720
+    },
+    "20:9": {
+      "width": 1600,
+      "height": 720,
+      "note": "Matches 50x20 Starfell Beach/Lake at 32px/tile edge-to-edge"
+    },
+    "21:9": {
+      "width": 1680,
+      "height": 720
+    }
+  },
+  "scalingRecommendation": {
+    "mode": "HEIGHT_CONTROLS_WIDTH",
+    "alternative": "Phaser.Scale.RESIZE with height-locked camera zoom (height = 720, width = clamp(round(720 * aspect), 1280, 1680))",
+    "safeAreaInsets": "Honor CSS env(safe-area-inset-*) on #game-root; compute control anchors from live scale.width / scale.height rather than fixed 1280x720",
+    "pointerSync": "Read hitbox centers from the same anchor-resolved object coordinates (displayOriginX/Y) after resize",
+    "mapScroll": "When mapPixelWidth > viewportWidth (e.g. 1600px map on 1280px 16:9 screen), enable horizontal camera follow; when equal (20:9), center horizontally with zero letterboxing"
+  },
+  "safeMargins": {
+    "x": 20,
+    "y": 14
+  },
+  "theme": {
+    "fontFamily": "monospace",
+    "textPrimary": "#f6eed6",
+    "textSecondary": "#d8e0cf",
+    "textAccent": "#f4d482",
+    "textDanger": "#f29082",
+    "minimapBackdrop": "#0c161c",
+    "glassPanelAlpha": 0.72,
+    "touchControlAlpha": 0.88
+  },
+  "hud": {
+    "minimap": {
+      "anchor": "top-left",
+      "offsetX": 20,
+      "offsetY": 14,
+      "width": 112,
+      "height": 112,
+      "frameKey": "ui_panel_minimap_frame",
+      "mapInnerInsetPx": 12,
+      "playerMarkerFrame": "ui_hud_minimap_player",
+      "clockBadgeOffset": {
+        "x": 4,
+        "y": 84,
+        "size": 24
+      }
+    },
+    "zoneStatusPill": {
+      "anchor": "top-left",
+      "offsetX": 142,
+      "offsetY": 14,
+      "width": 296,
+      "height": 38,
+      "frameKey": "ui_panel_hud_pill",
+      "shows": [
+        "zoneDisplayName",
+        "worldClock",
+        "adventureRank"
+      ],
+      "note": "Compact 2-line header widened to 296x38 so 33-char zone titles + clock/AR/status never collide; clears 16:9 bossBar at x=450 by 12px"
+    },
+    "questTracker": {
+      "anchor": "top-left",
+      "offsetX": 20,
+      "offsetY": 138,
+      "width": 236,
+      "height": 62,
+      "collapsible": true,
+      "collapseButtonFrame": "ui_button_expand_normal",
+      "collapseButtonSize": 26,
+      "frameKey": "ui_panel_quest_tracker",
+      "iconFrame": "ui_icon_quest_archon",
+      "maxLines": 2
+    },
+    "bossBar": {
+      "anchor": "top-center",
+      "offsetX": 0,
+      "offsetY": 16,
+      "width": 420,
+      "widthCompact16x9": 380,
+      "height": 42,
+      "frameKey": "ui_panel_boss_frame",
+      "fillKey": "ui_panel_bar_fill_boss_hp",
+      "armorFillKey": "ui_panel_bar_fill_boss_armor",
+      "emblemSize": 34
+    },
+    "toastBanner": {
+      "anchor": "top-center",
+      "offsetX": 0,
+      "offsetY": 66,
+      "offsetYWithoutBoss": 24,
+      "maxWidth": 420,
+      "height": 30,
+      "frameKey": "ui_panel_toast_banner"
+    },
+    "vitalsBar": {
+      "anchor": "bottom-center",
+      "offsetX": 0,
+      "offsetY": -14,
+      "origin": "bottom-center",
+      "width": 280,
+      "height": 42,
+      "frameKey": "ui_panel_hud_pill",
+      "barFrameKey": "ui_panel_bar_frame_slim",
+      "hpBar": {
+        "height": 12,
+        "fillKey": "ui_panel_bar_fill_hp",
+        "lowFillKey": "ui_panel_bar_fill_hp_low",
+        "lowThreshold": 0.3
+      },
+      "energyBar": {
+        "height": 5,
+        "fillKey": "ui_panel_bar_fill_burst"
+      },
+      "staminaBar": {
+        "height": 5,
+        "fillKey": "ui_panel_bar_fill_stamina",
+        "autoFadeWhenFull": false
+      }
+    },
+    "contextPrompt": {
+      "anchor": "bottom-center",
+      "offsetX": 0,
+      "offsetY": -66,
+      "origin": "bottom-center",
+      "height": 28,
+      "frameKey": "ui_panel_toast_banner",
+      "hideDefaultKeyboardHintOnTouch": true
+    }
+  },
+  "topUtilityStrip": {
+    "anchor": "top-right",
+    "offsetY": 35,
+    "buttonSize": 42,
+    "hitRadius": 25,
+    "gap": 10,
+    "buttons": [
+      {
+        "id": "menu",
+        "icon": "menu",
+        "offsetX": -41,
+        "action": "openMenu"
+      },
+      {
+        "id": "quest",
+        "icon": "quest",
+        "offsetX": -93,
+        "action": "quest"
+      },
+      {
+        "id": "inventory",
+        "icon": "inventory",
+        "offsetX": -145,
+        "action": "inventory"
+      },
+      {
+        "id": "map",
+        "icon": "map",
+        "offsetX": -197,
+        "action": "map"
+      },
+      {
+        "id": "time",
+        "icon": "time",
+        "offsetX": -249,
+        "action": "advanceTime"
+      }
+    ]
+  },
+  "partyColumn": {
+    "anchor": "top-right",
+    "offsetX": -20,
+    "startOffsetY": 128,
+    "cardWidth": 118,
+    "cardHeight": 44,
+    "gap": 8,
+    "slots": 4,
+    "cardFrame": "ui_panel_party_card",
+    "activeCardFrame": "ui_panel_party_card_active",
+    "activeRingFrame": "ui_hud_party_ring_active",
+    "burstReadyRingFrame": "ui_hud_party_ring_burst_ready",
+    "avatarSize": 36,
+    "miniHpBar": {
+      "width": 62,
+      "height": 6
+    },
+    "holdToPickMs": 500
+  },
+  "joystick": {
+    "anchor": "bottom-left",
+    "offsetX": 114,
+    "offsetY": -108,
+    "baseSize": 128,
+    "knobSize": 54,
+    "radius": 64,
+    "captureHitRadius": 88,
+    "deadzoneRatio": 0.2,
+    "baseNormalFrame": "ui_joystick_base_normal",
+    "baseActiveFrame": "ui_joystick_base_active",
+    "knobNormalFrame": "ui_joystick_knob_normal",
+    "knobPressedFrame": "ui_joystick_knob_pressed"
+  },
+  "actionCluster": {
+    "anchor": "bottom-right",
+    "buttons": [
+      {
+        "id": "attack",
+        "icon": "attack",
+        "offsetX": -102,
+        "offsetY": -106,
+        "displaySize": 80,
+        "hitRadius": 45,
+        "role": "primary"
+      },
+      {
+        "id": "skill",
+        "icon": "skill_hold",
+        "offsetX": -196,
+        "offsetY": -84,
+        "displaySize": 58,
+        "hitRadius": 34,
+        "role": "combat",
+        "holdRingAtlas": "ui_touch_joystick",
+        "holdRingPrefix": "ui_touch_ring_hold_"
+      },
+      {
+        "id": "burst",
+        "icon": "burst",
+        "offsetX": -180,
+        "offsetY": -178,
+        "displaySize": 58,
+        "hitRadius": 34,
+        "role": "combat",
+        "focusWhenEnergyFull": true
+      },
+      {
+        "id": "dash",
+        "icon": "dash",
+        "offsetX": -86,
+        "offsetY": -208,
+        "displaySize": 58,
+        "hitRadius": 34,
+        "role": "combat"
+      },
+      {
+        "id": "interact",
+        "icon": "interact",
+        "offsetX": -278,
+        "offsetY": -92,
+        "displaySize": 54,
+        "hitRadius": 32,
+        "role": "context",
+        "focusWhenNearProp": true
+      },
+      {
+        "id": "more",
+        "icon": "more",
+        "offsetX": -260,
+        "offsetY": -178,
+        "displaySize": 46,
+        "hitRadius": 28,
+        "role": "drawerToggle"
+      }
+    ]
+  },
+  "toolsDrawer": {
+    "anchor": "bottom-right",
+    "defaultOpen": false,
+    "panelOffsetX": -480,
+    "panelOffsetY": -336,
+    "panelWidth": 230,
+    "panelHeight": 122,
+    "panelFrameKey": "ui_panel_drawer_bg",
+    "buttonSize": 44,
+    "hitRadius": 26,
+    "gap": 10,
+    "padding": 12,
+    "columns": 4,
+    "buttons": [
+      {
+        "id": "glide",
+        "icon": "glide",
+        "label": "GLIDE"
+      },
+      {
+        "id": "climb",
+        "icon": "climb",
+        "label": "CLIMB"
+      },
+      {
+        "id": "crouch",
+        "icon": "crouch",
+        "label": "SNEAK"
+      },
+      {
+        "id": "sight",
+        "icon": "elemental_sight",
+        "label": "SIGHT"
+      },
+      {
+        "id": "sing",
+        "icon": "sing",
+        "label": "SING"
+      },
+      {
+        "id": "distract",
+        "icon": "distract",
+        "label": "BAIT"
+      },
+      {
+        "id": "time",
+        "icon": "time",
+        "label": "+6H"
+      },
+      {
+        "id": "audio",
+        "icon": "audio",
+        "label": "SFX"
+      }
+    ],
+    "contextualHighlight": {
+      "stealthZone": [
+        "crouch",
+        "distract"
+      ],
+      "nearCliff": [
+        "climb"
+      ],
+      "gliderUnlocked": [
+        "glide"
+      ],
+      "nearLyreOrCollectible": [
+        "sing"
+      ]
+    }
+  }
+}

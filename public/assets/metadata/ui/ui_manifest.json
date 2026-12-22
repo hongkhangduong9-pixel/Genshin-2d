@@ -8,11 +8,12 @@
       "imagePath": "assets/ui/ui_panels_core.png",
       "atlasPath": "assets/ui/ui_panels_core.atlas.json",
       "size": {
-        "w": 144,
+        "w": 176,
         "h": 288
       },
-      "frameCount": 32,
+      "frameCount": 40,
       "frames": [
+        "ui_panel_action_cluster_bg",
         "ui_panel_bar_fill_boss_armor",
         "ui_panel_bar_fill_boss_hp",
         "ui_panel_bar_fill_burst",
@@ -24,6 +25,7 @@
         "ui_panel_bar_fill_stealth",
         "ui_panel_bar_fill_timer",
         "ui_panel_bar_frame",
+        "ui_panel_bar_frame_slim",
         "ui_panel_boss_frame",
         "ui_panel_button_rect",
         "ui_panel_button_rect_pressed",
@@ -31,7 +33,9 @@
         "ui_panel_cutin_banner",
         "ui_panel_dialogue_liyue",
         "ui_panel_dialogue_mondstadt",
+        "ui_panel_drawer_bg",
         "ui_panel_hud_parchment",
+        "ui_panel_hud_pill",
         "ui_panel_hud_slate",
         "ui_panel_inventory_slot",
         "ui_panel_inventory_slot_rarity_1",
@@ -43,7 +47,11 @@
         "ui_panel_map_parchment",
         "ui_panel_menu_base",
         "ui_panel_minimap_frame",
+        "ui_panel_party_card",
+        "ui_panel_party_card_active",
+        "ui_panel_portrait_frame",
         "ui_panel_quest_tracker",
+        "ui_panel_toast_banner",
         "ui_panel_tooltip"
       ]
     },
@@ -141,14 +149,18 @@
       "atlasPath": "assets/ui/ui_buttons_mobile.atlas.json",
       "size": {
         "w": 416,
-        "h": 624
+        "h": 720
       },
-      "frameCount": 96,
+      "frameCount": 112,
       "frames": [
         "ui_button_attack_disabled",
         "ui_button_attack_focused",
         "ui_button_attack_normal",
         "ui_button_attack_pressed",
+        "ui_button_audio_disabled",
+        "ui_button_audio_focused",
+        "ui_button_audio_normal",
+        "ui_button_audio_pressed",
         "ui_button_burst_disabled",
         "ui_button_burst_focused",
         "ui_button_burst_normal",
@@ -189,6 +201,10 @@
         "ui_button_elemental_sight_focused",
         "ui_button_elemental_sight_normal",
         "ui_button_elemental_sight_pressed",
+        "ui_button_expand_disabled",
+        "ui_button_expand_focused",
+        "ui_button_expand_normal",
+        "ui_button_expand_pressed",
         "ui_button_glide_disabled",
         "ui_button_glide_focused",
         "ui_button_glide_normal",
@@ -213,6 +229,10 @@
         "ui_button_menu_focused",
         "ui_button_menu_normal",
         "ui_button_menu_pressed",
+        "ui_button_more_disabled",
+        "ui_button_more_focused",
+        "ui_button_more_normal",
+        "ui_button_more_pressed",
         "ui_button_party_slot_disabled",
         "ui_button_party_slot_focused",
         "ui_button_party_slot_normal",
@@ -221,18 +241,22 @@
         "ui_button_quest_focused",
         "ui_button_quest_normal",
         "ui_button_quest_pressed",
+        "ui_button_settings_disabled",
+        "ui_button_settings_focused",
+        "ui_button_settings_normal",
+        "ui_button_settings_pressed",
         "ui_button_sing_disabled",
         "ui_button_sing_focused",
         "ui_button_sing_normal",
         "ui_button_sing_pressed",
         "ui_button_skill_disabled",
         "ui_button_skill_focused",
+        "ui_button_skill_normal",
+        "ui_button_skill_pressed",
         "ui_button_skill_hold_disabled",
         "ui_button_skill_hold_focused",
         "ui_button_skill_hold_normal",
         "ui_button_skill_hold_pressed",
-        "ui_button_skill_normal",
-        "ui_button_skill_pressed",
         "ui_button_swim_disabled",
         "ui_button_swim_focused",
         "ui_button_swim_normal",
@@ -305,7 +329,9 @@
       "h": 32
     },
     "frames": [
+      "ui_panel_action_cluster_bg",
       "ui_panel_bar_frame",
+      "ui_panel_bar_frame_slim",
       "ui_panel_boss_frame",
       "ui_panel_button_rect",
       "ui_panel_button_rect_pressed",
@@ -313,7 +339,9 @@
       "ui_panel_cutin_banner",
       "ui_panel_dialogue_liyue",
       "ui_panel_dialogue_mondstadt",
+      "ui_panel_drawer_bg",
       "ui_panel_hud_parchment",
+      "ui_panel_hud_pill",
       "ui_panel_hud_slate",
       "ui_panel_inventory_slot",
       "ui_panel_inventory_slot_rarity_1",
@@ -325,12 +353,16 @@
       "ui_panel_map_parchment",
       "ui_panel_menu_base",
       "ui_panel_minimap_frame",
+      "ui_panel_party_card",
+      "ui_panel_party_card_active",
+      "ui_panel_portrait_frame",
       "ui_panel_quest_tracker",
+      "ui_panel_toast_banner",
       "ui_panel_tooltip"
     ]
   },
   "mobileControls": {
-    "landscapeSafeAreaMarginPx": 16,
+    "landscapeSafeAreaMarginPx": 20,
     "joystickAtlas": "ui_touch_joystick",
     "buttonsAtlas": "ui_buttons_mobile",
     "buttonStates": [
@@ -343,6 +375,10 @@
       "w": 48,
       "h": 48
     },
-    "recommendedDisplaySizePx": 64
-  }
+    "recommendedDisplaySizePx": 58,
+    "primaryAttackDisplaySizePx": 80,
+    "utilityButtonDisplaySizePx": 42,
+    "drawerButtonDisplaySizePx": 44
+  },
+  "layoutSpecPath": "assets/metadata/ui/ui_layout.json"
 }
