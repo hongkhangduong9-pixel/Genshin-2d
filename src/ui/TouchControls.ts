@@ -47,7 +47,10 @@ export class TouchControls {
     this.base = scene.add.circle(this.joystickCenter.x, this.joystickCenter.y, this.joystickRadius, 0x14232a, 0.55)
       .setStrokeStyle(3, 0xc4d6b2, 0.4).setDepth(900).setScrollFactor(0);
     this.controlObjects.push(this.base);
-    this.base.setInteractive(new Phaser.Geom.Circle(0, 0, this.joystickRadius + 28), Phaser.Geom.Circle.Contains);
+    this.base.setInteractive(
+      new Phaser.Geom.Circle(this.base.displayOriginX, this.base.displayOriginY, this.joystickRadius + 28),
+      Phaser.Geom.Circle.Contains,
+    );
     this.thumb = scene.add.circle(this.joystickCenter.x, this.joystickCenter.y, 22, 0xc4d6b2, 0.68)
       .setStrokeStyle(2, 0x172b32, 0.85).setDepth(901).setScrollFactor(0);
     this.controlObjects.push(this.thumb);
@@ -132,7 +135,10 @@ export class TouchControls {
         fontFamily: 'monospace', fontSize: buttonRadius > 30 ? '11px' : '9px', color: '#f5e9c8', fontStyle: 'bold',
       }).setOrigin(0.5).setDepth(911).setScrollFactor(0));
     }
-    circle.setInteractive(new Phaser.Geom.Circle(0, 0, buttonRadius + 9), Phaser.Geom.Circle.Contains);
+    circle.setInteractive(
+      new Phaser.Geom.Circle(circle.displayOriginX, circle.displayOriginY, buttonRadius + 9),
+      Phaser.Geom.Circle.Contains,
+    );
     if (art) {
       circle.on('pointerdown', () => art.setFrame(`ui_button_${button.icon}_pressed`));
       const releaseVisual = (): void => { art.setFrame(`ui_button_${button.icon}_normal`); };
@@ -154,7 +160,10 @@ export class TouchControls {
     this.controlObjects.push(circle);
     this.controlObjects.push(this.scene.add.text(x, y, String(label), { fontFamily: 'monospace', fontSize: '13px', color: '#f5e9c8' })
       .setOrigin(0.5).setDepth(911).setScrollFactor(0));
-    circle.setInteractive(new Phaser.Geom.Circle(0, 0, 27), Phaser.Geom.Circle.Contains);
+    circle.setInteractive(
+      new Phaser.Geom.Circle(circle.displayOriginX, circle.displayOriginY, 27),
+      Phaser.Geom.Circle.Contains,
+    );
     let holdTimer: ReturnType<typeof setTimeout> | undefined;
     let wasHeld = false;
     circle.on('pointerdown', () => {
