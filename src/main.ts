@@ -25,7 +25,8 @@ const game = new Phaser.Game({
   pixelArt: true,
   antialias: false,
   roundPixels: true,
-  input: { activePointers: 5 },
+  // Capacitor WebViews can report touch support late or inconsistently during Phaser boot.
+  input: { touch: { capture: true }, activePointers: 5 },
   scale: {
     mode: Phaser.Scale.FIT,
     autoCenter: Phaser.Scale.CENTER_BOTH,
