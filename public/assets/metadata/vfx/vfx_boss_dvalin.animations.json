@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "vfx_boss_dvalin",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_dvalin_breath",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_dvalin_breath_00",
+        "vfx_dvalin_breath_01",
+        "vfx_dvalin_breath_02",
+        "vfx_dvalin_breath_03"
+      ],
+      "durationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 64
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_dvalin_corrupt_breath",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_dvalin_corrupt_breath_00",
+        "vfx_dvalin_corrupt_breath_01",
+        "vfx_dvalin_corrupt_breath_02",
+        "vfx_dvalin_corrupt_breath_03"
+      ],
+      "durationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 64
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_dvalin_tainted_blood",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_dvalin_tainted_blood_00",
+        "vfx_dvalin_tainted_blood_01",
+        "vfx_dvalin_tainted_blood_02",
+        "vfx_dvalin_tainted_blood_03"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 48
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_dvalin_finale_crack",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_dvalin_finale_crack_00",
+        "vfx_dvalin_finale_crack_01",
+        "vfx_dvalin_finale_crack_02",
+        "vfx_dvalin_finale_crack_03"
+      ],
+      "durationMs": 120,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 68
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_dvalin_boost_ring",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_dvalin_boost_ring_00",
+        "vfx_dvalin_boost_ring_01",
+        "vfx_dvalin_boost_ring_02",
+        "vfx_dvalin_boost_ring_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_abyss_shield",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_abyss_shield_00",
+        "vfx_abyss_shield_01",
+        "vfx_abyss_shield_02",
+        "vfx_abyss_shield_03"
+      ],
+      "durationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_ruin_guard_eye",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_ruin_guard_eye_00",
+        "vfx_ruin_guard_eye_01",
+        "vfx_ruin_guard_eye_02",
+        "vfx_ruin_guard_eye_03"
+      ],
+      "durationMs": 95,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_eye_storm_pulse",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_eye_storm_pulse_00",
+        "vfx_eye_storm_pulse_01",
+        "vfx_eye_storm_pulse_02",
+        "vfx_eye_storm_pulse_03"
+      ],
+      "durationMs": 100,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    }
+  ]
+}

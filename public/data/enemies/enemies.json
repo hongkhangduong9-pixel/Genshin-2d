@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "enemyId": "slime",
+      "displayName": "Slime",
+      "element": "Pyro",
+      "maxHp": 42,
+      "damage": 6
+    },
+    {
+      "enemyId": "pyro_slime",
+      "displayName": "Pyro Slime",
+      "element": "Pyro",
+      "maxHp": 48,
+      "damage": 7
+    },
+    {
+      "enemyId": "hydro_slime",
+      "displayName": "Hydro Slime",
+      "element": "Hydro",
+      "maxHp": 48,
+      "damage": 7
+    },
+    {
+      "enemyId": "hilichurl",
+      "displayName": "Hilichurl",
+      "maxHp": 70,
+      "damage": 8
+    },
+    {
+      "enemyId": "hilichurl_berserker",
+      "displayName": "Hilichurl Berserker",
+      "element": "Pyro",
+      "maxHp": 110,
+      "damage": 11
+    },
+    {
+      "enemyId": "abyss_mage",
+      "displayName": "Abyss Mage",
+      "element": "Cryo",
+      "maxHp": 110,
+      "damage": 10,
+      "bossPhases": 1
+    },
+    {
+      "enemyId": "pyro_abyss_mage",
+      "displayName": "Pyro Abyss Mage",
+      "element": "Pyro",
+      "maxHp": 135,
+      "damage": 12,
+      "bossPhases": 1
+    },
+    {
+      "enemyId": "fatui_electro_cicin_mage",
+      "displayName": "Fatui Electro Cicin Mage",
+      "element": "Electro",
+      "maxHp": 145,
+      "damage": 12,
+      "bossPhases": 1
+    },
+    {
+      "enemyId": "fatui_agent_zamenhoff",
+      "displayName": "Fatui Agent Zamenhoff",
+      "element": "Pyro",
+      "maxHp": 240,
+      "damage": 15,
+      "bossPhases": 1
+    },
+    {
+      "enemyId": "eye_of_the_storm",
+      "displayName": "Eye of the Storm",
+      "element": "Anemo",
+      "maxHp": 200,
+      "damage": 12,
+      "bossPhases": 1
+    },
+    {
+      "enemyId": "ruin_guard",
+      "displayName": "Ruin Guard",
+      "element": "Geo",
+      "maxHp": 320,
+      "damage": 16,
+      "bossPhases": 1
+    },
+    {
+      "enemyId": "ruin_hunter",
+      "displayName": "Ruin Hunter",
+      "element": "Geo",
+      "maxHp": 260,
+      "damage": 15,
+      "bossPhases": 1
+    },
+    {
+      "enemyId": "treasure_hoarder",
+      "displayName": "Treasure Hoarder",
+      "maxHp": 64,
+      "damage": 8
+    },
+    {
+      "enemyId": "millelith_guard",
+      "displayName": "Millelith Guard",
+      "element": "Geo",
+      "maxHp": 82,
+      "damage": 9
+    },
+    {
+      "enemyId": "cryo_whopperflower",
+      "displayName": "Cryo Whopperflower",
+      "element": "Cryo",
+      "maxHp": 150,
+      "damage": 12,
+      "bossPhases": 1
+    },
+    {
+      "enemyId": "stormterror_dvalin",
+      "displayName": "Stormterror Dvalin",
+      "element": "Anemo",
+      "maxHp": 360,
+      "damage": 17,
+      "bossPhases": 2
+    },
+    {
+      "enemyId": "childe",
+      "displayName": "Childe",
+      "element": "Hydro",
+      "maxHp": 320,
+      "damage": 17,
+      "bossPhases": 3
+    },
+    {
+      "enemyId": "osial",
+      "displayName": "Osial",
+      "element": "Hydro",
+      "maxHp": 520,
+      "damage": 18,
+      "bossPhases": 3
+    }
+  ]
+}

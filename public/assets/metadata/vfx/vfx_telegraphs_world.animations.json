@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "vfx_telegraphs_world",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_telegraph_aoe",
+      "state": "elemental_skill",
+      "direction": "south",
+      "frames": [
+        "vfx_telegraph_aoe_00",
+        "vfx_telegraph_aoe_01",
+        "vfx_telegraph_aoe_02",
+        "vfx_telegraph_aoe_03"
+      ],
+      "durationMs": 220,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_weakpoint_reticle",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_weakpoint_reticle_00",
+        "vfx_weakpoint_reticle_01",
+        "vfx_weakpoint_reticle_02",
+        "vfx_weakpoint_reticle_03"
+      ],
+      "durationMs": 150,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 16
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_elemental_sight_pulse",
+      "state": "elemental_skill",
+      "direction": "south",
+      "frames": [
+        "vfx_elemental_sight_pulse_00",
+        "vfx_elemental_sight_pulse_01",
+        "vfx_elemental_sight_pulse_02",
+        "vfx_elemental_sight_pulse_03"
+      ],
+      "durationMs": 140,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 64
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_quest_beacon",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_quest_beacon_00",
+        "vfx_quest_beacon_01",
+        "vfx_quest_beacon_02",
+        "vfx_quest_beacon_03"
+      ],
+      "durationMs": 200,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 54
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_poison_pool",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_poison_pool_00",
+        "vfx_poison_pool_01",
+        "vfx_poison_pool_02",
+        "vfx_poison_pool_03"
+      ],
+      "durationMs": 220,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 34
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    }
+  ]
+}

@@ -1,0 +1,993 @@
+{
+  "schemaVersion": 1,
+  "owner": "AGENT_D",
+  "category": "portraits",
+  "frameSize": {
+    "w": 128,
+    "h": 128
+  },
+  "recommendedDisplaySize": {
+    "compactPx": 64,
+    "dialogueBustPx": 96
+  },
+  "pivot": {
+    "x": 64,
+    "y": 128
+  },
+  "portraits": {
+    "traveler": {
+      "npcId": "traveler",
+      "assetKey": "traveler",
+      "imagePath": "assets/portraits/traveler.png",
+      "atlasPath": "assets/portraits/traveler.atlas.json",
+      "metadataPath": "assets/metadata/portraits/traveler.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "traveler_neutral",
+      "sourceKind": "generated_image_pixelized"
+    },
+    "paimon": {
+      "npcId": "paimon",
+      "assetKey": "paimon",
+      "imagePath": "assets/portraits/paimon.png",
+      "atlasPath": "assets/portraits/paimon.atlas.json",
+      "metadataPath": "assets/metadata/portraits/paimon.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "paimon_neutral",
+      "sourceKind": "generated_image_pixelized"
+    },
+    "amber": {
+      "npcId": "amber",
+      "assetKey": "amber",
+      "imagePath": "assets/portraits/amber.png",
+      "atlasPath": "assets/portraits/amber.atlas.json",
+      "metadataPath": "assets/metadata/portraits/amber.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "amber_neutral",
+      "sourceKind": "generated_image_pixelized"
+    },
+    "venti": {
+      "npcId": "venti",
+      "assetKey": "venti",
+      "imagePath": "assets/portraits/venti.png",
+      "atlasPath": "assets/portraits/venti.atlas.json",
+      "metadataPath": "assets/metadata/portraits/venti.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "venti_neutral",
+      "sourceKind": "generated_image_pixelized"
+    },
+    "barbara": {
+      "npcId": "barbara",
+      "assetKey": "barbara",
+      "imagePath": "assets/portraits/barbara.png",
+      "atlasPath": "assets/portraits/barbara.atlas.json",
+      "metadataPath": "assets/metadata/portraits/barbara.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "barbara_neutral",
+      "sourceKind": "generated_image_pixelized"
+    },
+    "jean": {
+      "npcId": "jean",
+      "assetKey": "jean",
+      "imagePath": "assets/portraits/jean.png",
+      "atlasPath": "assets/portraits/jean.atlas.json",
+      "metadataPath": "assets/metadata/portraits/jean.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "jean_neutral",
+      "sourceKind": "generated_image_pixelized"
+    },
+    "diluc": {
+      "npcId": "diluc",
+      "assetKey": "diluc",
+      "imagePath": "assets/portraits/diluc.png",
+      "atlasPath": "assets/portraits/diluc.atlas.json",
+      "metadataPath": "assets/metadata/portraits/diluc.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "diluc_neutral",
+      "sourceKind": "generated_image_pixelized"
+    },
+    "zhongli": {
+      "npcId": "zhongli",
+      "assetKey": "zhongli",
+      "imagePath": "assets/portraits/zhongli.png",
+      "atlasPath": "assets/portraits/zhongli.atlas.json",
+      "metadataPath": "assets/metadata/portraits/zhongli.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "zhongli_neutral",
+      "sourceKind": "generated_image_pixelized"
+    },
+    "kaeya": {
+      "npcId": "kaeya",
+      "assetKey": "kaeya",
+      "imagePath": "assets/portraits/kaeya.png",
+      "atlasPath": "assets/portraits/kaeya.atlas.json",
+      "metadataPath": "assets/metadata/portraits/kaeya.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "kaeya_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "lisa": {
+      "npcId": "lisa",
+      "assetKey": "lisa",
+      "imagePath": "assets/portraits/lisa.png",
+      "atlasPath": "assets/portraits/lisa.atlas.json",
+      "metadataPath": "assets/metadata/portraits/lisa.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "lisa_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "ningguang": {
+      "npcId": "ningguang",
+      "assetKey": "ningguang",
+      "imagePath": "assets/portraits/ningguang.png",
+      "atlasPath": "assets/portraits/ningguang.atlas.json",
+      "metadataPath": "assets/metadata/portraits/ningguang.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "ningguang_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "childe": {
+      "npcId": "childe",
+      "assetKey": "childe",
+      "imagePath": "assets/portraits/childe.png",
+      "atlasPath": "assets/portraits/childe.atlas.json",
+      "metadataPath": "assets/metadata/portraits/childe.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "childe_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "keqing": {
+      "npcId": "keqing",
+      "assetKey": "keqing",
+      "imagePath": "assets/portraits/keqing.png",
+      "atlasPath": "assets/portraits/keqing.atlas.json",
+      "metadataPath": "assets/metadata/portraits/keqing.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "keqing_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "ganyu": {
+      "npcId": "ganyu",
+      "assetKey": "ganyu",
+      "imagePath": "assets/portraits/ganyu.png",
+      "atlasPath": "assets/portraits/ganyu.atlas.json",
+      "metadataPath": "assets/metadata/portraits/ganyu.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "ganyu_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "xiao": {
+      "npcId": "xiao",
+      "assetKey": "xiao",
+      "imagePath": "assets/portraits/xiao.png",
+      "atlasPath": "assets/portraits/xiao.atlas.json",
+      "metadataPath": "assets/metadata/portraits/xiao.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "xiao_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "qiqi": {
+      "npcId": "qiqi",
+      "assetKey": "qiqi",
+      "imagePath": "assets/portraits/qiqi.png",
+      "atlasPath": "assets/portraits/qiqi.atlas.json",
+      "metadataPath": "assets/metadata/portraits/qiqi.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "qiqi_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "la_signora": {
+      "npcId": "la_signora",
+      "assetKey": "la_signora",
+      "imagePath": "assets/portraits/la_signora.png",
+      "atlasPath": "assets/portraits/la_signora.atlas.json",
+      "metadataPath": "assets/metadata/portraits/la_signora.animations.json",
+      "size": {
+        "w": 144,
+        "h": 928
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "sad",
+        "surprised",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "la_signora_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "anastasia": {
+      "npcId": "anastasia",
+      "assetKey": "anastasia",
+      "imagePath": "assets/portraits/anastasia.png",
+      "atlasPath": "assets/portraits/anastasia.atlas.json",
+      "metadataPath": "assets/metadata/portraits/anastasia.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "anastasia_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "fatui_cicin_mage": {
+      "npcId": "fatui_cicin_mage",
+      "assetKey": "fatui_cicin_mage",
+      "imagePath": "assets/portraits/fatui_cicin_mage.png",
+      "atlasPath": "assets/portraits/fatui_cicin_mage.atlas.json",
+      "metadataPath": "assets/metadata/portraits/fatui_cicin_mage.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "fatui_cicin_mage_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "verr_goldet": {
+      "npcId": "verr_goldet",
+      "assetKey": "verr_goldet",
+      "imagePath": "assets/portraits/verr_goldet.png",
+      "atlasPath": "assets/portraits/verr_goldet.atlas.json",
+      "metadataPath": "assets/metadata/portraits/verr_goldet.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "verr_goldet_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "smiley_yanxiao": {
+      "npcId": "smiley_yanxiao",
+      "assetKey": "smiley_yanxiao",
+      "imagePath": "assets/portraits/smiley_yanxiao.png",
+      "atlasPath": "assets/portraits/smiley_yanxiao.atlas.json",
+      "metadataPath": "assets/metadata/portraits/smiley_yanxiao.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "smiley_yanxiao_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "dusky_ming": {
+      "npcId": "dusky_ming",
+      "assetKey": "dusky_ming",
+      "imagePath": "assets/portraits/dusky_ming.png",
+      "atlasPath": "assets/portraits/dusky_ming.atlas.json",
+      "metadataPath": "assets/metadata/portraits/dusky_ming.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "dusky_ming_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "madame_ping": {
+      "npcId": "madame_ping",
+      "assetKey": "madame_ping",
+      "imagePath": "assets/portraits/madame_ping.png",
+      "atlasPath": "assets/portraits/madame_ping.atlas.json",
+      "metadataPath": "assets/metadata/portraits/madame_ping.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "madame_ping_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "ekaterina": {
+      "npcId": "ekaterina",
+      "assetKey": "ekaterina",
+      "imagePath": "assets/portraits/ekaterina.png",
+      "atlasPath": "assets/portraits/ekaterina.atlas.json",
+      "metadataPath": "assets/metadata/portraits/ekaterina.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "ekaterina_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "bolai": {
+      "npcId": "bolai",
+      "assetKey": "bolai",
+      "imagePath": "assets/portraits/bolai.png",
+      "atlasPath": "assets/portraits/bolai.atlas.json",
+      "metadataPath": "assets/metadata/portraits/bolai.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "bolai_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "ying_er": {
+      "npcId": "ying_er",
+      "assetKey": "ying_er",
+      "imagePath": "assets/portraits/ying_er.png",
+      "atlasPath": "assets/portraits/ying_er.atlas.json",
+      "metadataPath": "assets/metadata/portraits/ying_er.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "ying_er_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "cyrus": {
+      "npcId": "cyrus",
+      "assetKey": "cyrus",
+      "imagePath": "assets/portraits/cyrus.png",
+      "atlasPath": "assets/portraits/cyrus.atlas.json",
+      "metadataPath": "assets/metadata/portraits/cyrus.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "cyrus_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "millelith_guard": {
+      "npcId": "millelith_guard",
+      "assetKey": "millelith_guard",
+      "imagePath": "assets/portraits/millelith_guard.png",
+      "atlasPath": "assets/portraits/millelith_guard.atlas.json",
+      "metadataPath": "assets/metadata/portraits/millelith_guard.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "millelith_guard_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "knights_guard": {
+      "npcId": "knights_guard",
+      "assetKey": "knights_guard",
+      "imagePath": "assets/portraits/knights_guard.png",
+      "atlasPath": "assets/portraits/knights_guard.atlas.json",
+      "metadataPath": "assets/metadata/portraits/knights_guard.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "knights_guard_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "treasure_hoarder": {
+      "npcId": "treasure_hoarder",
+      "assetKey": "treasure_hoarder",
+      "imagePath": "assets/portraits/treasure_hoarder.png",
+      "atlasPath": "assets/portraits/treasure_hoarder.atlas.json",
+      "metadataPath": "assets/metadata/portraits/treasure_hoarder.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "treasure_hoarder_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "fatui_zamenhoff": {
+      "npcId": "fatui_zamenhoff",
+      "assetKey": "fatui_zamenhoff",
+      "imagePath": "assets/portraits/fatui_zamenhoff.png",
+      "atlasPath": "assets/portraits/fatui_zamenhoff.atlas.json",
+      "metadataPath": "assets/metadata/portraits/fatui_zamenhoff.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "fatui_zamenhoff_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "moon_carver": {
+      "npcId": "moon_carver",
+      "assetKey": "moon_carver",
+      "imagePath": "assets/portraits/moon_carver.png",
+      "atlasPath": "assets/portraits/moon_carver.atlas.json",
+      "metadataPath": "assets/metadata/portraits/moon_carver.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "moon_carver_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "mountain_shaper": {
+      "npcId": "mountain_shaper",
+      "assetKey": "mountain_shaper",
+      "imagePath": "assets/portraits/mountain_shaper.png",
+      "atlasPath": "assets/portraits/mountain_shaper.atlas.json",
+      "metadataPath": "assets/metadata/portraits/mountain_shaper.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "mountain_shaper_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "cloud_retainer": {
+      "npcId": "cloud_retainer",
+      "assetKey": "cloud_retainer",
+      "imagePath": "assets/portraits/cloud_retainer.png",
+      "atlasPath": "assets/portraits/cloud_retainer.atlas.json",
+      "metadataPath": "assets/metadata/portraits/cloud_retainer.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "cloud_retainer_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "dvalin": {
+      "npcId": "dvalin",
+      "assetKey": "dvalin",
+      "imagePath": "assets/portraits/dvalin.png",
+      "atlasPath": "assets/portraits/dvalin.atlas.json",
+      "metadataPath": "assets/metadata/portraits/dvalin.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "dvalin_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "osial": {
+      "npcId": "osial",
+      "assetKey": "osial",
+      "imagePath": "assets/portraits/osial.png",
+      "atlasPath": "assets/portraits/osial.atlas.json",
+      "metadataPath": "assets/metadata/portraits/osial.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "osial_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "childe_foul_legacy": {
+      "npcId": "childe_foul_legacy",
+      "assetKey": "childe_foul_legacy",
+      "imagePath": "assets/portraits/childe_foul_legacy.png",
+      "atlasPath": "assets/portraits/childe_foul_legacy.atlas.json",
+      "metadataPath": "assets/metadata/portraits/childe_foul_legacy.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "childe_foul_legacy_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "nimrod": {
+      "npcId": "nimrod",
+      "assetKey": "nimrod",
+      "imagePath": "assets/portraits/nimrod.png",
+      "atlasPath": "assets/portraits/nimrod.atlas.json",
+      "metadataPath": "assets/metadata/portraits/nimrod.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "nimrod_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "grace": {
+      "npcId": "grace",
+      "assetKey": "grace",
+      "imagePath": "assets/portraits/grace.png",
+      "atlasPath": "assets/portraits/grace.atlas.json",
+      "metadataPath": "assets/metadata/portraits/grace.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "grace_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "li_ding": {
+      "npcId": "li_ding",
+      "assetKey": "li_ding",
+      "imagePath": "assets/portraits/li_ding.png",
+      "atlasPath": "assets/portraits/li_ding.atlas.json",
+      "metadataPath": "assets/metadata/portraits/li_ding.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "li_ding_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "li_dang": {
+      "npcId": "li_dang",
+      "assetKey": "li_dang",
+      "imagePath": "assets/portraits/li_dang.png",
+      "atlasPath": "assets/portraits/li_dang.atlas.json",
+      "metadataPath": "assets/metadata/portraits/li_dang.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "li_dang_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "lan": {
+      "npcId": "lan",
+      "assetKey": "lan",
+      "imagePath": "assets/portraits/lan.png",
+      "atlasPath": "assets/portraits/lan.atlas.json",
+      "metadataPath": "assets/metadata/portraits/lan.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "lan_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "qiming": {
+      "npcId": "qiming",
+      "assetKey": "qiming",
+      "imagePath": "assets/portraits/qiming.png",
+      "atlasPath": "assets/portraits/qiming.atlas.json",
+      "metadataPath": "assets/metadata/portraits/qiming.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "qiming_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "toe": {
+      "npcId": "toe",
+      "assetKey": "toe",
+      "imagePath": "assets/portraits/toe.png",
+      "atlasPath": "assets/portraits/toe.atlas.json",
+      "metadataPath": "assets/metadata/portraits/toe.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "toe_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "tac": {
+      "npcId": "tac",
+      "assetKey": "tac",
+      "imagePath": "assets/portraits/tac.png",
+      "atlasPath": "assets/portraits/tac.atlas.json",
+      "metadataPath": "assets/metadata/portraits/tac.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "tac_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "tic": {
+      "npcId": "tic",
+      "assetKey": "tic",
+      "imagePath": "assets/portraits/tic.png",
+      "atlasPath": "assets/portraits/tic.atlas.json",
+      "metadataPath": "assets/metadata/portraits/tic.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "tic_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    },
+    "felix": {
+      "npcId": "felix",
+      "assetKey": "felix",
+      "imagePath": "assets/portraits/felix.png",
+      "atlasPath": "assets/portraits/felix.atlas.json",
+      "metadataPath": "assets/metadata/portraits/felix.animations.json",
+      "size": {
+        "w": 656,
+        "h": 144
+      },
+      "expressions": [
+        "neutral",
+        "happy",
+        "angry",
+        "blink",
+        "talk"
+      ],
+      "defaultFrame": "felix_neutral",
+      "sourceKind": "procedural_pixel_art_64x2"
+    }
+  }
+}

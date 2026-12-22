@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "npcId": "mountain_shaper",
+  "expressions": [
+    "neutral",
+    "happy",
+    "angry",
+    "blink",
+    "talk"
+  ],
+  "dialogueLipSync": {
+    "frames": [
+      "mountain_shaper_neutral",
+      "mountain_shaper_talk"
+    ],
+    "durationMs": 120,
+    "loop": true
+  },
+  "blinkCycle": {
+    "frames": [
+      "mountain_shaper_neutral",
+      "mountain_shaper_blink"
+    ],
+    "intervalMs": 3200,
+    "blinkDurationMs": 120
+  },
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "mountain_shaper",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mountain_shaper_neutral",
+        "mountain_shaper_neutral",
+        "mountain_shaper_neutral",
+        "mountain_shaper_blink"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mountain_shaper",
+      "state": "hurt",
+      "direction": "south",
+      "frames": [
+        "mountain_shaper_talk",
+        "mountain_shaper_neutral"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

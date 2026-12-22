@@ -1,0 +1,678 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "dialogueId": "dialogue_paimon",
+      "npcId": "paimon",
+      "lines": [
+        {
+          "speaker": "Paimon",
+          "text": "Let’s head inland. Paimon will keep an eye out for a safe place to rest."
+        },
+        {
+          "speaker": "Paimon",
+          "text": "The lake is just ahead. We should check its Statue of the Seven before crossing toward town."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_traveler",
+      "npcId": "traveler",
+      "lines": [
+        {
+          "speaker": "Traveler",
+          "text": "The shore is quiet. We should look for clues about my sibling."
+        },
+        {
+          "speaker": "Traveler",
+          "text": "I will keep searching for my sibling. Every place we visit may hold a clue."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_venti",
+      "npcId": "venti",
+      "lines": [
+        {
+          "speaker": "Venti",
+          "text": "The wind remembers the dragon’s song. Listen first, then choose where to go."
+        },
+        {
+          "speaker": "Venti",
+          "text": "A tune can soothe a troubled heart, but a contract binds a city."
+        },
+        {
+          "speaker": "Venti",
+          "text": "Dvalin has carried Mondstadt’s prayers for a long time. The Abyss has twisted that bond into pain."
+        },
+        {
+          "speaker": "Venti",
+          "text": "At Windrise, let the old tree’s breeze guide you. The Lyre can help us reach him again."
+        }
+      ],
+      "choices": [
+        "Ask about Dvalin",
+        "Ask about the missing sibling"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_amber",
+      "npcId": "amber",
+      "lines": [
+        {
+          "speaker": "Amber",
+          "text": "Welcome to Mondstadt! A glider makes the descent much easier."
+        },
+        {
+          "speaker": "Amber",
+          "text": "Keep your bow ready around the Hilichurl camps."
+        },
+        {
+          "speaker": "Amber",
+          "text": "The Knights of Favonius protect the roads as well as the city. I can show you how to use the glider."
+        },
+        {
+          "speaker": "Amber",
+          "text": "A good Outrider watches the wind before taking off."
+        }
+      ],
+      "choices": [
+        "Ask about the Knights",
+        "Ask about the Wind Glider"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_jean",
+      "npcId": "jean",
+      "lines": [
+        {
+          "speaker": "Jean",
+          "text": "The storm has unsettled the whole city. We need to recover the Holy Lyre."
+        },
+        {
+          "speaker": "Jean",
+          "text": "The Holy Lyre is an important relic. We must recover it before the Fatui turn this crisis into leverage."
+        }
+      ],
+      "choices": [
+        "Ask about the Holy Lyre",
+        "Ask about the Fatui delegation"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_kaeya",
+      "npcId": "kaeya",
+      "lines": [
+        {
+          "speaker": "Kaeya",
+          "text": "A little Cryo can make shallow water safe. Do not rush into the temple traps."
+        },
+        {
+          "speaker": "Kaeya",
+          "text": "Temple of the Wolf is full of traps. Freeze the shallow water, then use Pyro where the seal asks for heat."
+        }
+      ],
+      "choices": [
+        "Ask about the Wolf Temple",
+        "Ask about Cryo"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_lisa",
+      "npcId": "lisa",
+      "lines": [
+        {
+          "speaker": "Lisa",
+          "text": "An Electro seal responds to a steady sequence. Watch the altar between strikes."
+        },
+        {
+          "speaker": "Lisa",
+          "text": "That old altar still remembers its sequence. A little Electro should wake it up."
+        }
+      ],
+      "choices": [
+        "Ask about the Lion Temple",
+        "Ask about the old book"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_diluc",
+      "npcId": "diluc",
+      "lines": [
+        {
+          "speaker": "Diluc",
+          "text": "If the guards turn, take the side route. I will handle the exit."
+        },
+        {
+          "speaker": "Diluc",
+          "text": "The Fatui hideout has several rooms and a lift. I will handle the guards while you look for the key."
+        }
+      ],
+      "choices": [
+        "Ask about the Fatui hideout",
+        "Ask about the Lyre"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_anastasia",
+      "npcId": "anastasia",
+      "lines": [
+        {
+          "speaker": "Anastasia",
+          "text": "The Fatui delegation will observe the city’s response to the dragon crisis."
+        },
+        {
+          "speaker": "Anastasia",
+          "text": "The Fatui delegation came to observe Mondstadt’s response to the dragon. Keep your questions precise."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_cyrus",
+      "npcId": "cyrus",
+      "lines": [
+        {
+          "speaker": "Cyrus",
+          "text": "The Adventurers’ Guild keeps a record of roads and dangerous commissions."
+        },
+        {
+          "speaker": "Cyrus",
+          "text": "The Guild has heard that the city is finally breathing easier. The road to Liyue is still long."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_nimrod",
+      "npcId": "nimrod",
+      "lines": [
+        {
+          "speaker": "Nimrod",
+          "text": "A quiet drink is easier to find before the tavern fills up."
+        },
+        {
+          "speaker": "Nimrod",
+          "text": "Angel’s Share was nearly empty during the storm. I hope tonight gives everyone a reason to celebrate."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_grace",
+      "npcId": "grace",
+      "lines": [
+        {
+          "speaker": "Grace",
+          "text": "Windrise has a way of making a person feel less alone."
+        },
+        {
+          "speaker": "Grace",
+          "text": "The Great Tree at Windrise has stood through many storms. It is a good place to listen before moving on."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_fatui_electro_cicin_mage",
+      "npcId": "fatui_electro_cicin_mage",
+      "lines": [
+        {
+          "speaker": "Electro Cicin Mage",
+          "text": "The Lyre belongs to the Tsaritsa’s cause."
+        },
+        {
+          "speaker": "Electro Cicin Mage",
+          "text": "The Lyre is a relic of power. The Tsaritsa’s agents will decide what to do with it."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_zhongli",
+      "npcId": "zhongli",
+      "lines": [
+        {
+          "speaker": "Zhongli",
+          "text": "A ceremony is a promise made visible. Let us gather what the Rite of Parting requires."
+        },
+        {
+          "speaker": "Zhongli",
+          "text": "A contract can end without erasing the memory of the people who made it."
+        },
+        {
+          "speaker": "Zhongli",
+          "text": "The Rite of Parting should honor the contracts that shaped this harbor. We will need jade, fragrance and a bell."
+        },
+        {
+          "speaker": "Zhongli",
+          "text": "The old order is changing. What matters now is whether Liyue can decide its future for itself."
+        }
+      ],
+      "choices": [
+        "Ask about the Rite offering",
+        "Ask about the contract"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_childe",
+      "npcId": "childe",
+      "lines": [
+        {
+          "speaker": "Childe",
+          "text": "I can offer a path into the harbor’s affairs, provided we keep the terms clear."
+        },
+        {
+          "speaker": "Childe",
+          "text": "I can arrange an introduction to Zhongli. The bank has the resources, but every arrangement has terms."
+        }
+      ],
+      "choices": [
+        "Ask about the Northland Bank",
+        "Ask about his proposal"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_ningguang",
+      "npcId": "ningguang",
+      "lines": [
+        {
+          "speaker": "Ningguang",
+          "text": "The Intel Wall rewards careful attention. Choose the paper snow clue to follow this lead."
+        },
+        {
+          "speaker": "Ningguang",
+          "text": "The Jade Chamber sees a wide part of Liyue. One detail on the Intel Wall may tell you where the next clue lies."
+        }
+      ],
+      "choices": [
+        "Choose paper snow",
+        "Ask about the Intel Wall"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_keqing",
+      "npcId": "keqing",
+      "lines": [
+        {
+          "speaker": "Keqing",
+          "text": "The Jade Chamber route is secure only after the Ballista is safe."
+        },
+        {
+          "speaker": "Keqing",
+          "text": "The floating palace is no substitute for protecting the harbor below. Secure the Ballista before you climb."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_xiao",
+      "npcId": "xiao",
+      "lines": [
+        {
+          "speaker": "Xiao",
+          "text": "The inn’s shadow is restless. Help the kitchen, then report what you find."
+        },
+        {
+          "speaker": "Xiao",
+          "text": "The kitchen’s disturbance is not an adeptal matter. Find the source and bring the meal back when you are done."
+        }
+      ],
+      "choices": [
+        "Ask about the kitchen",
+        "Ask about the inn"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_verr_goldet",
+      "npcId": "verr_goldet",
+      "lines": [
+        {
+          "speaker": "Verr Goldet",
+          "text": "A good salad will keep the staff going while we investigate."
+        },
+        {
+          "speaker": "Verr Goldet",
+          "text": "The inn is busy, and the kitchen has been unsettled. A fresh salad will help while we investigate."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_smiley_yanxiao",
+      "npcId": "smiley_yanxiao",
+      "lines": [
+        {
+          "speaker": "Smiley Yanxiao",
+          "text": "I heard footsteps in the kitchen after closing. Follow the sigil on the wall."
+        },
+        {
+          "speaker": "Smiley Yanxiao",
+          "text": "The Witness Sigil mural is a clue, not decoration. Look for the right arrangement before chasing the ghost."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_dusky_ming",
+      "npcId": "dusky_ming",
+      "lines": [
+        {
+          "speaker": "Dusky Ming",
+          "text": "The picture looks familiar, but the memory is still out of reach."
+        },
+        {
+          "speaker": "Dusky Ming",
+          "text": "I remember a kitchen and a picture. Maybe the sigil can help me understand why I am here."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_li_ding",
+      "npcId": "li_ding",
+      "lines": [
+        {
+          "speaker": "Li Ding",
+          "text": "My brother disappeared along the amber path. Please search the rocks."
+        },
+        {
+          "speaker": "Li Ding",
+          "text": "The amber on Mt. Hulao can hold a person fast. My brother was last seen on the path above."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_li_dang",
+      "npcId": "li_dang",
+      "lines": [
+        {
+          "speaker": "Li Dang",
+          "text": "The amber nearly trapped me. I can make it back down now."
+        },
+        {
+          "speaker": "Li Dang",
+          "text": "I am safe now. Please tell my brother I will meet him back at the trail."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_mountain_shaper",
+      "npcId": "mountain_shaper",
+      "lines": [
+        {
+          "speaker": "Mountain Shaper",
+          "text": "Mortals should not mistake a mountain’s silence for permission."
+        },
+        {
+          "speaker": "Mountain Shaper",
+          "text": "The mountain has tested your patience. Take the lesson back to the harbor."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_cloud_retainer",
+      "npcId": "cloud_retainer",
+      "lines": [
+        {
+          "speaker": "Cloud Retainer",
+          "text": "Three offerings, then a mechanism of patience. The sequence will reveal the path."
+        },
+        {
+          "speaker": "Cloud Retainer",
+          "text": "Three cooking marks, each with its own offering. The bridge and Pyro monuments will test your care."
+        }
+      ],
+      "choices": [
+        "Ask about the offerings",
+        "Ask about the mechanism"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_madame_ping",
+      "npcId": "madame_ping",
+      "lines": [
+        {
+          "speaker": "Madame Ping",
+          "text": "A home can be carried in a teapot. Step carefully when the stones begin to fade."
+        },
+        {
+          "speaker": "Madame Ping",
+          "text": "The teapot’s path is brief, but the stones will not wait. Keep moving when they appear."
+        }
+      ],
+      "choices": [
+        "Ask about the teapot",
+        "Ask about the fading stones"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_qiqi",
+      "npcId": "qiqi",
+      "lines": [
+        {
+          "speaker": "Qiqi",
+          "text": "Qiqi needs a list: medicine, incense, and a name to remember."
+        },
+        {
+          "speaker": "Qiqi",
+          "text": "Qiqi needs help with a list. The pharmacy remembers the medicine; the Rite needs incense."
+        }
+      ],
+      "choices": [
+        "Ask about incense",
+        "Ask for the list"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_ganyu",
+      "npcId": "ganyu",
+      "lines": [
+        {
+          "speaker": "Ganyu",
+          "text": "The Jade Chamber is ready to receive you. Please follow the invitation."
+        },
+        {
+          "speaker": "Ganyu",
+          "text": "I have an invitation for the Jade Chamber. Please come when you are ready."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_bolai",
+      "npcId": "bolai",
+      "lines": [
+        {
+          "speaker": "Bolai",
+          "text": "Silk Flowers are fresh at the lower dock. Take only what you need for the perfumes."
+        },
+        {
+          "speaker": "Bolai",
+          "text": "Fresh Silk Flowers are ready at the dock. Three will be enough to prepare the perfumes."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_lan",
+      "npcId": "lan",
+      "lines": [
+        {
+          "speaker": "Lan",
+          "text": "Ask around the terrace before the Rite begins. The city is full of small clues."
+        },
+        {
+          "speaker": "Lan",
+          "text": "The Rite draws people from every corner of Liyue. Ask around and listen before it begins."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_qiming",
+      "npcId": "qiming",
+      "lines": [
+        {
+          "speaker": "Qiming",
+          "text": "The harbor hears more than it says. Look for the person who knows the scent."
+        },
+        {
+          "speaker": "Qiming",
+          "text": "People are worried about the ceremony. The harbor has not seen a day like this in a long time."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_ying_er",
+      "npcId": "ying_er",
+      "lines": [
+        {
+          "speaker": "Ying’er",
+          "text": "Three fragrances should carry three different memories."
+        },
+        {
+          "speaker": "Ying’er",
+          "text": "Three perfumes, three memories. A little care at the Crafting Bench will make them distinct."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_ekaterina",
+      "npcId": "ekaterina",
+      "lines": [
+        {
+          "speaker": "Ekaterina",
+          "text": "The Northland Bank has received new instructions. Meet Childe and Zhongli at Liuli Pavilion."
+        },
+        {
+          "speaker": "Ekaterina",
+          "text": "The bank has received Childe’s request. Liuli Pavilion is the place to hear the full proposal."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_toe",
+      "npcId": "toe",
+      "lines": [
+        {
+          "speaker": "Toe",
+          "text": "I can help with the preparations if the payment is fair."
+        },
+        {
+          "speaker": "Toe",
+          "text": "I can take on the work if the budget is clear. The other workers have their own prices."
+        }
+      ],
+      "choices": [
+        "Hire Toe · 8,000 Mora",
+        "Hire Tac · 16,000 Mora",
+        "Hire Tic · 12,000 Mora"
+      ]
+    },
+    {
+      "dialogueId": "dialogue_tac",
+      "npcId": "tac",
+      "lines": [
+        {
+          "speaker": "Tac",
+          "text": "I can clear the terrace work once the crew is hired."
+        },
+        {
+          "speaker": "Tac",
+          "text": "The Yujing Terrace needs clearing before the ceremony. Give me a fair offer and I can start."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_tic",
+      "npcId": "tic",
+      "lines": [
+        {
+          "speaker": "Tic",
+          "text": "I can deliver lumber before the ceremony begins."
+        },
+        {
+          "speaker": "Tic",
+          "text": "I can bring the wood to the rite site. The harbor will need it before evening."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_felix",
+      "npcId": "felix",
+      "lines": [
+        {
+          "speaker": "Felix",
+          "text": "The harbor has been talking about a Glaze Lily and a traveler from the mountains."
+        },
+        {
+          "speaker": "Felix",
+          "text": "I heard talk of a Glaze Lily near Luhua Pool. Ganyu may know why it matters."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_ferrylady",
+      "npcId": "ferrylady",
+      "lines": [
+        {
+          "speaker": "Ferrylady",
+          "text": "Wangsheng is preparing the Rite of Parting. The harbor will gather at Yujing Terrace."
+        },
+        {
+          "speaker": "Ferrylady",
+          "text": "The Rite of Parting begins soon. Zhongli should be at Northland Bank before the harbor gathers."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_moon_carver",
+      "npcId": "moon_carver",
+      "lines": [
+        {
+          "speaker": "Moon Carver",
+          "text": "A traveler’s resolve is measured by the path they choose to climb."
+        },
+        {
+          "speaker": "Moon Carver",
+          "text": "You have climbed far. Keep your purpose steady, and the path will reveal what you need."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_millelith_commander",
+      "npcId": "millelith_commander",
+      "lines": [
+        {
+          "speaker": "Millelith Commander",
+          "text": "The city’s orders changed after the Rite. Keep the peace while the truth is found."
+        },
+        {
+          "speaker": "Millelith Commander",
+          "text": "The orders around Rex Lapis changed quickly. We will keep the harbor safe while the truth is found."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_signora",
+      "npcId": "signora",
+      "lines": [
+        {
+          "speaker": "La Signora",
+          "text": "The Anemo Gnosis is now in Fatui hands."
+        },
+        {
+          "speaker": "La Signora",
+          "text": "The Anemo Gnosis is claimed by the Fatui. The argument is already over."
+        }
+      ]
+    },
+    {
+      "dialogueId": "dialogue_barbara",
+      "npcId": "barbara",
+      "lines": [
+        {
+          "speaker": "Barbara",
+          "text": "You’re awake. The storm has passed."
+        },
+        {
+          "speaker": "Barbara",
+          "text": "The city will remember what you did for Dvalin."
+        },
+        {
+          "speaker": "Barbara",
+          "text": "You are awake at last. The storm has passed, and the people of Mondstadt are safe."
+        }
+      ]
+    }
+  ]
+}

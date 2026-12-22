@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "npcId": "venti",
+  "expressions": [
+    "neutral",
+    "happy",
+    "angry",
+    "sad",
+    "surprised",
+    "blink",
+    "talk"
+  ],
+  "dialogueLipSync": {
+    "frames": [
+      "venti_neutral",
+      "venti_talk"
+    ],
+    "durationMs": 120,
+    "loop": true
+  },
+  "blinkCycle": {
+    "frames": [
+      "venti_neutral",
+      "venti_blink"
+    ],
+    "intervalMs": 3200,
+    "blinkDurationMs": 120
+  },
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "venti",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "venti_neutral",
+        "venti_neutral",
+        "venti_neutral",
+        "venti_blink"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "venti",
+      "state": "sing",
+      "direction": "south",
+      "frames": [
+        "venti_talk",
+        "venti_neutral"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

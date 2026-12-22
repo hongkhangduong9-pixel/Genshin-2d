@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "npcId": "anastasia",
+  "expressions": [
+    "neutral",
+    "happy",
+    "angry",
+    "blink",
+    "talk"
+  ],
+  "dialogueLipSync": {
+    "frames": [
+      "anastasia_neutral",
+      "anastasia_talk"
+    ],
+    "durationMs": 120,
+    "loop": true
+  },
+  "blinkCycle": {
+    "frames": [
+      "anastasia_neutral",
+      "anastasia_blink"
+    ],
+    "intervalMs": 3200,
+    "blinkDurationMs": 120
+  },
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "anastasia",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "anastasia_neutral",
+        "anastasia_neutral",
+        "anastasia_neutral",
+        "anastasia_blink"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "anastasia",
+      "state": "hurt",
+      "direction": "south",
+      "frames": [
+        "anastasia_talk",
+        "anastasia_neutral"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

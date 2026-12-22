@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "recipeId": "satisfying_salad",
+      "displayName": "Delicious Satisfying Salad",
+      "kind": "cook",
+      "outputItemId": "delicious_satisfying_salad",
+      "ingredients": [
+        {
+          "itemId": "sweet_flower",
+          "count": 1
+        },
+        {
+          "itemId": "wheat",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "recipeId": "jewelry_soup",
+      "displayName": "Delicious Jewelry Soup",
+      "kind": "cook",
+      "outputItemId": "delicious_jewelry_soup",
+      "ingredients": [
+        {
+          "itemId": "mushroom",
+          "count": 1
+        },
+        {
+          "itemId": "wheat",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "recipeId": "mora_meat",
+      "displayName": "Delicious Mora Meat",
+      "kind": "cook",
+      "outputItemId": "delicious_mora_meat",
+      "ingredients": [
+        {
+          "itemId": "meat",
+          "count": 1
+        },
+        {
+          "itemId": "sweet_flower",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "recipeId": "matsutake_rolls",
+      "displayName": "Delicious Matsutake Meat Rolls",
+      "kind": "cook",
+      "outputItemId": "delicious_matsutake_meat_rolls",
+      "ingredients": [
+        {
+          "itemId": "matsutake",
+          "count": 1
+        },
+        {
+          "itemId": "meat",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "recipeId": "grilled_travelers_choice",
+      "displayName": "Grilled Traveler’s Choice",
+      "kind": "cook",
+      "outputItemId": "delicious_satisfying_salad",
+      "ingredients": [
+        {
+          "itemId": "meat",
+          "count": 1
+        },
+        {
+          "itemId": "mushroom",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "recipeId": "three_perfumes",
+      "displayName": "Three Poignant Perfumes",
+      "kind": "craft",
+      "outputItemId": "three_perfumes",
+      "ingredients": [
+        {
+          "itemId": "silk_flower",
+          "count": 3
+        }
+      ],
+      "moraCost": 300
+    },
+    {
+      "recipeId": "condensed_crystal",
+      "displayName": "Condensed Crystal",
+      "kind": "craft",
+      "outputItemId": "condensed_crystal",
+      "ingredients": [
+        {
+          "itemId": "anemo_crystal_chunk",
+          "count": 2
+        }
+      ],
+      "moraCost": 100
+    }
+  ]
+}

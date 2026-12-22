@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "world/zones.json",
+      "category": "zones"
+    },
+    {
+      "path": "world/maps.json",
+      "category": "maps"
+    },
+    {
+      "path": "world/tiles.json",
+      "category": "tiles"
+    },
+    {
+      "path": "quests/main_story.json",
+      "category": "quests"
+    },
+    {
+      "path": "characters/characters.json",
+      "category": "npcs"
+    },
+    {
+      "path": "enemies/enemies.json",
+      "category": "enemies"
+    },
+    {
+      "path": "world/props.json",
+      "category": "props"
+    },
+    {
+      "path": "items/items.json",
+      "category": "items"
+    },
+    {
+      "path": "recipes/recipes.json",
+      "category": "recipes"
+    },
+    {
+      "path": "dialogues/dialogues.json",
+      "category": "dialogues"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+name: Build Android Debug APK
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-android:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build web app
+        run: npm run build
+
+      # The native platform is generated in CI when this local-only scaffold has not been committed yet.
+      - name: Add Android platform when missing
+        run: |
+          if [ ! -d android ]; then
+            npx cap add android
+          fi
+
+      - name: Sync Capacitor Android project
+        run: npx cap sync android
+
+      - name: Enforce landscape and immersive window
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          manifest = Path('android/app/src/main/AndroidManifest.xml')
+          source = manifest.read_text(encoding='utf-8')
+          pattern = r'(<activity\b(?:(?!>).)*android:name="[.]MainActivity"(?:(?!>).)*)(>)'
+          match = re.search(pattern, source, flags=re.S)
+          if not match:
+              raise SystemExit('Could not find the Capacitor MainActivity in AndroidManifest.xml')
+          activity = match.group(1)
+          if 'android:screenOrientation=' not in activity:
+              activity += ' android:screenOrientation="landscape"'
+          source = source[:match.start()] + activity + match.group(2) + source[match.end():]
+          manifest.write_text(source, encoding='utf-8')
+
+          activity_file = Path('android/app/src/main/java/com/antigem/genshin2dpixel/MainActivity.java')
+          activity_file.write_text('''package com.antigem.genshin2dpixel;
+
+          import android.os.Bundle;
+          import android.view.View;
+          import com.getcapacitor.BridgeActivity;
+
+          public class MainActivity extends BridgeActivity {
+              @Override
+              public void onCreate(Bundle savedInstanceState) {
+                  super.onCreate(savedInstanceState);
+                  applyImmersiveMode();
+              }
+
+              @Override
+              public void onWindowFocusChanged(boolean hasFocus) {
+                  super.onWindowFocusChanged(hasFocus);
+                  if (hasFocus) applyImmersiveMode();
+              }
+
+              private void applyImmersiveMode() {
+                  getWindow().getDecorView().setSystemUiVisibility(
+                      View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
+                          | View.SYSTEM_UI_FLAG_FULLSCREEN
+                          | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
+                          | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN
+                          | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION
+                          | View.SYSTEM_UI_FLAG_LAYOUT_STABLE
+                  );
+              }
+          }
+          ''', encoding='utf-8')
+
+          styles = Path('android/app/src/main/res/values/styles.xml')
+          style_text = styles.read_text(encoding='utf-8')
+          if 'android:windowFullscreen' not in style_text:
+              style_text = re.sub(
+                  r'(<style name="AppTheme[.]NoActionBar"[^>]*>)',
+                  lambda match: match.group(1) + '\n        <item name="android:windowFullscreen">true</item>',
+                  style_text, count=1,
+              )
+              styles.write_text(style_text, encoding='utf-8')
+          PY
+
+      - name: Build debug APK
+        run: |
+          chmod +x android/gradlew
+          cd android
+          ./gradlew assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: genshin-2d-pixel-debug-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error

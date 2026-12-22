@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "npcId": "dvalin",
+  "expressions": [
+    "neutral",
+    "happy",
+    "angry",
+    "blink",
+    "talk"
+  ],
+  "dialogueLipSync": {
+    "frames": [
+      "dvalin_neutral",
+      "dvalin_talk"
+    ],
+    "durationMs": 120,
+    "loop": true
+  },
+  "blinkCycle": {
+    "frames": [
+      "dvalin_neutral",
+      "dvalin_blink"
+    ],
+    "intervalMs": 3200,
+    "blinkDurationMs": 120
+  },
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "dvalin",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "dvalin_neutral",
+        "dvalin_neutral",
+        "dvalin_neutral",
+        "dvalin_blink"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "dvalin",
+      "state": "hurt",
+      "direction": "south",
+      "frames": [
+        "dvalin_talk",
+        "dvalin_neutral"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

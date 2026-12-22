@@ -1,0 +1,1285 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "tileId": "cathedral_carpet_red",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "cathedral_carpet_red",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "cathedral_floor_checker",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "cathedral_floor_checker",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "cellar_floor_stone",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "cellar_floor_stone",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "cellar_wall_brick",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "cellar_wall_brick",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_cliff_face",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_cliff_face",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_cliff_face_b",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_cliff_face_b",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_cliff_lip_grass",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_cliff_lip_grass",
+      "solid": true,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_cliff_mossy",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_cliff_mossy",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_corner_ne",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_corner_ne",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_corner_nw",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_corner_nw",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_corner_se",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_corner_se",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_corner_sw",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_corner_sw",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_edge_e",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_edge_e",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_edge_n",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_edge_n",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_edge_s",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_edge_s",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_edge_w",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_edge_w",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_inner_ne",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_inner_ne",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_inner_nw",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_inner_nw",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_inner_se",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_inner_se",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_inner_sw",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_inner_sw",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_path",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_path",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dirt_path_b",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dirt_path_b",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_dock_plank",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_dock_plank",
+      "solid": false,
+      "terrainTag": "wood",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_fence_h",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_fence_h",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_forest_floor",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_forest_floor",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_forest_moss",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_forest_moss",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_grass",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_grass",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_grass_clover",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_grass_clover",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_grass_dandelion",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_grass_dandelion",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_grass_flowers_mix",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_grass_flowers_mix",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_grass_flowers_white",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_grass_flowers_white",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_grass_var_b",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_grass_var_b",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_grass_var_c",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_grass_var_c",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_hedge_wall",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_hedge_wall",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_highland_grass",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_highland_grass",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_highland_tuft",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_highland_tuft",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "mondstadt_plaza_flagstone",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_plaza_flagstone",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_plaza_ornate",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_plaza_ornate",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_rock_ground",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_rock_ground",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_roof_red",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_roof_red",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_roof_red_b",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_roof_red_b",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_roof_slate",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_roof_slate",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_scorched_earth",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_scorched_earth",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_stairs_stone",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_stairs_stone",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_stairs_wood",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_stairs_wood",
+      "solid": false,
+      "terrainTag": "wood",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_stone_bridge",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_stone_bridge",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_stone_mossy",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_stone_mossy",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_stone_path",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_stone_path",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_stone_path_b",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_stone_path_b",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_wall_plaster",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_wall_plaster",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_wall_timber",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_wall_timber",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_wood_bridge",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_wood_bridge",
+      "solid": false,
+      "terrainTag": "wood",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "mondstadt_wood_floor",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "mondstadt_wood_floor",
+      "solid": false,
+      "terrainTag": "wood",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "starfell_sand",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "starfell_sand",
+      "solid": false,
+      "terrainTag": "sand",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "starfell_sand_b",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "starfell_sand_b",
+      "solid": false,
+      "terrainTag": "sand",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "starfell_sand_grass_n",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "starfell_sand_grass_n",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "starfell_sand_grass_s",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "starfell_sand_grass_s",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#6ca54d"
+    },
+    {
+      "tileId": "starfell_sand_shells",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "starfell_sand_shells",
+      "solid": false,
+      "terrainTag": "sand",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "starfell_sand_wet",
+      "tilesetId": "env_mondstadt_tiles",
+      "frameKey": "starfell_sand_wet",
+      "solid": false,
+      "terrainTag": "sand",
+      "color": "#989fa6"
+    },
+    {
+      "tileId": "dvalin_platform_corrupt_00",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "dvalin_platform_corrupt_00",
+      "solid": false,
+      "terrainTag": "corrupt",
+      "color": "#546277"
+    },
+    {
+      "tileId": "dvalin_platform_corrupt_01",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "dvalin_platform_corrupt_01",
+      "solid": false,
+      "terrainTag": "corrupt",
+      "color": "#546277"
+    },
+    {
+      "tileId": "dvalin_platform_corrupt_02",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "dvalin_platform_corrupt_02",
+      "solid": false,
+      "terrainTag": "corrupt",
+      "color": "#546277"
+    },
+    {
+      "tileId": "eagles_gate_floor",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "eagles_gate_floor",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "eagles_gate_wall",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "eagles_gate_wall",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_abyss_void",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_abyss_void",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_cliff",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_cliff",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_cliff_b",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_cliff_b",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_dirt_edge",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_dirt_edge",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_flagstone",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_flagstone",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_flagstone_seal",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_flagstone_seal",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_grass",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_grass",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_grass_b",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_grass_b",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_leyline_tile",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_leyline_tile",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_lichen",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_lichen",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_moss_corner",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_moss_corner",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_parapet_e",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_parapet_e",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_parapet_n",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_parapet_n",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_parapet_s",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_parapet_s",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_parapet_w",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_parapet_w",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_stairs",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_stairs",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_stone",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_stone",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_stone_b",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_stone_b",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "stormterror_tower_wall",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "stormterror_tower_wall",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#546277"
+    },
+    {
+      "tileId": "temple_falcon_floor",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "temple_falcon_floor",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "temple_falcon_stairs",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "temple_falcon_stairs",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "temple_falcon_wall",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "temple_falcon_wall",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#546277"
+    },
+    {
+      "tileId": "temple_lion_electro",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "temple_lion_electro",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "temple_lion_floor",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "temple_lion_floor",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "temple_lion_wall",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "temple_lion_wall",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#546277"
+    },
+    {
+      "tileId": "temple_stone_bridge",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "temple_stone_bridge",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "temple_wolf_floor",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "temple_wolf_floor",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "temple_wolf_frost",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "temple_wolf_frost",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#546277"
+    },
+    {
+      "tileId": "temple_wolf_wall",
+      "tilesetId": "env_stormterror_tiles",
+      "frameKey": "temple_wolf_wall",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#546277"
+    },
+    {
+      "tileId": "cloud_peak_stone",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "cloud_peak_stone",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "dihua_marsh_mud",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "dihua_marsh_mud",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#b49842"
+    },
+    {
+      "tileId": "dihua_marsh_turf",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "dihua_marsh_turf",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#b49842"
+    },
+    {
+      "tileId": "dunyu_ruin_floor",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "dunyu_ruin_floor",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_balustrade_h",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_balustrade_h",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_dirt_corner_ne",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_dirt_corner_ne",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_dirt_corner_nw",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_dirt_corner_nw",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_dirt_corner_se",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_dirt_corner_se",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_dirt_corner_sw",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_dirt_corner_sw",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_dirt_edge_e",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_dirt_edge_e",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_dirt_edge_n",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_dirt_edge_n",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_dirt_edge_s",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_dirt_edge_s",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_dirt_edge_w",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_dirt_edge_w",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_dirt_path",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_dirt_path",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_dirt_path_b",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_dirt_path_b",
+      "solid": false,
+      "terrainTag": "dirt",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_golden_house_dark",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_golden_house_dark",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_golden_house_floor",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_golden_house_floor",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_grass",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_grass",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#b49842"
+    },
+    {
+      "tileId": "liyue_grass_flowers",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_grass_flowers",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#b49842"
+    },
+    {
+      "tileId": "liyue_grass_var_b",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_grass_var_b",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#b49842"
+    },
+    {
+      "tileId": "liyue_harbor_cobble",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_harbor_cobble",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_harbor_pier",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_harbor_pier",
+      "solid": false,
+      "terrainTag": "wood",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_harbor_slate",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_harbor_slate",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_jade_chamber_floor",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_jade_chamber_floor",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_jade_mosaic",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_jade_mosaic",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_karst_cliff",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_karst_cliff",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_karst_cliff_b",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_karst_cliff_b",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_karst_lip_grass",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_karst_lip_grass",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#b49842"
+    },
+    {
+      "tileId": "liyue_lacquer_floor",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_lacquer_floor",
+      "solid": false,
+      "terrainTag": "wood",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_lotus_rim_e",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_lotus_rim_e",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_lotus_rim_n",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_lotus_rim_n",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_lotus_rim_s",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_lotus_rim_s",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_lotus_rim_w",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_lotus_rim_w",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_market_carpet",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_market_carpet",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_rock_ground",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_rock_ground",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_roof_gold",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_roof_gold",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_roof_teal",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_roof_teal",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_roof_teal_b",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_roof_teal_b",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_stairs_gold",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_stairs_gold",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_stairs_marble",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_stairs_marble",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_stairs_stone",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_stairs_stone",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_stone_bridge",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_stone_bridge",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_wall_lattice",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_wall_lattice",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_wall_plaster",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_wall_plaster",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_wall_vermilion",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_wall_vermilion",
+      "solid": true,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_wood_bridge",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_wood_bridge",
+      "solid": false,
+      "terrainTag": "wood",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_wood_bridge_h",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_wood_bridge_h",
+      "solid": false,
+      "terrainTag": "wood",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "liyue_yujing_marble",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "liyue_yujing_marble",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "luhua_limestone_terrace",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "luhua_limestone_terrace",
+      "solid": false,
+      "terrainTag": "stone",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "mt_hulao_amber_cliff",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "mt_hulao_amber_cliff",
+      "solid": true,
+      "terrainTag": "cliff",
+      "color": "#979b98"
+    },
+    {
+      "tileId": "stone_gate_grass_blend",
+      "tilesetId": "env_liyue_tiles",
+      "frameKey": "stone_gate_grass_blend",
+      "solid": false,
+      "terrainTag": "grass",
+      "color": "#b49842"
+    },
+    {
+      "tileId": "dihua_marsh_water",
+      "tilesetId": "env_water_animated",
+      "frameKey": "dihua_marsh_water_00",
+      "solid": true,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "liyue_water",
+      "tilesetId": "env_water_animated",
+      "frameKey": "liyue_water_00",
+      "solid": true,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "liyue_waterfall_mid",
+      "tilesetId": "env_water_animated",
+      "frameKey": "liyue_waterfall_mid_00",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "liyue_waterfall_splash",
+      "tilesetId": "env_water_animated",
+      "frameKey": "liyue_waterfall_splash_00",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "luhua_pool_water",
+      "tilesetId": "env_water_animated",
+      "frameKey": "luhua_pool_water_00",
+      "solid": true,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "mondstadt_shore_foam_n",
+      "tilesetId": "env_water_animated",
+      "frameKey": "mondstadt_shore_foam_n_00",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "mondstadt_shore_foam_s",
+      "tilesetId": "env_water_animated",
+      "frameKey": "mondstadt_shore_foam_s_00",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "mondstadt_water",
+      "tilesetId": "env_water_animated",
+      "frameKey": "mondstadt_water_00",
+      "solid": true,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "mondstadt_water_shallow",
+      "tilesetId": "env_water_animated",
+      "frameKey": "mondstadt_water_shallow_00",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "mondstadt_waterfall_mid",
+      "tilesetId": "env_water_animated",
+      "frameKey": "mondstadt_waterfall_mid_00",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "mondstadt_waterfall_splash",
+      "tilesetId": "env_water_animated",
+      "frameKey": "mondstadt_waterfall_splash_00",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "mondstadt_waterfall_top",
+      "tilesetId": "env_water_animated",
+      "frameKey": "mondstadt_waterfall_top_00",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "stormterror_water",
+      "tilesetId": "env_water_animated",
+      "frameKey": "stormterror_water_00",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "water_electro",
+      "tilesetId": "env_water_animated",
+      "frameKey": "water_electro_00",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "water_frozen_ice",
+      "tilesetId": "env_water_animated",
+      "frameKey": "water_frozen_ice_00",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    },
+    {
+      "tileId": "water_frozen_ice_01",
+      "tilesetId": "env_water_animated",
+      "frameKey": "water_frozen_ice_01",
+      "solid": false,
+      "terrainTag": "water",
+      "color": "#3ea2c2"
+    }
+  ]
+}

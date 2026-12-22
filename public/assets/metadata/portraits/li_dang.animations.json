@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "npcId": "li_dang",
+  "expressions": [
+    "neutral",
+    "happy",
+    "angry",
+    "blink",
+    "talk"
+  ],
+  "dialogueLipSync": {
+    "frames": [
+      "li_dang_neutral",
+      "li_dang_talk"
+    ],
+    "durationMs": 120,
+    "loop": true
+  },
+  "blinkCycle": {
+    "frames": [
+      "li_dang_neutral",
+      "li_dang_blink"
+    ],
+    "intervalMs": 3200,
+    "blinkDurationMs": 120
+  },
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "li_dang",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "li_dang_neutral",
+        "li_dang_neutral",
+        "li_dang_neutral",
+        "li_dang_blink"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "li_dang",
+      "state": "hurt",
+      "direction": "south",
+      "frames": [
+        "li_dang_talk",
+        "li_dang_neutral"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

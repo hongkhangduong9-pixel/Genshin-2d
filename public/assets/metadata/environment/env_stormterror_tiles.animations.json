@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "env_stormterror_tiles",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "dvalin_platform_corrupt",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "dvalin_platform_corrupt_00",
+        "dvalin_platform_corrupt_01",
+        "dvalin_platform_corrupt_02"
+      ],
+      "durationMs": 320,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

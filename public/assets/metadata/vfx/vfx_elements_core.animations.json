@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "vfx_elements_core",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_pyro_burst",
+      "state": "elemental_skill",
+      "direction": "south",
+      "frames": [
+        "vfx_pyro_burst_00",
+        "vfx_pyro_burst_01",
+        "vfx_pyro_burst_02",
+        "vfx_pyro_burst_03",
+        "vfx_pyro_burst_04",
+        "vfx_pyro_burst_05"
+      ],
+      "durationMs": 65,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_pyro_mote",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_pyro_mote_00",
+        "vfx_pyro_mote_01",
+        "vfx_pyro_mote_02",
+        "vfx_pyro_mote_03"
+      ],
+      "durationMs": 110,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_pyro_aura",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_pyro_aura_00",
+        "vfx_pyro_aura_01",
+        "vfx_pyro_aura_02",
+        "vfx_pyro_aura_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 20
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_hydro_burst",
+      "state": "elemental_skill",
+      "direction": "south",
+      "frames": [
+        "vfx_hydro_burst_00",
+        "vfx_hydro_burst_01",
+        "vfx_hydro_burst_02",
+        "vfx_hydro_burst_03",
+        "vfx_hydro_burst_04",
+        "vfx_hydro_burst_05"
+      ],
+      "durationMs": 65,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_hydro_mote",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_hydro_mote_00",
+        "vfx_hydro_mote_01",
+        "vfx_hydro_mote_02",
+        "vfx_hydro_mote_03"
+      ],
+      "durationMs": 110,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_hydro_aura",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_hydro_aura_00",
+        "vfx_hydro_aura_01",
+        "vfx_hydro_aura_02",
+        "vfx_hydro_aura_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 20
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_cryo_burst",
+      "state": "elemental_skill",
+      "direction": "south",
+      "frames": [
+        "vfx_cryo_burst_00",
+        "vfx_cryo_burst_01",
+        "vfx_cryo_burst_02",
+        "vfx_cryo_burst_03",
+        "vfx_cryo_burst_04",
+        "vfx_cryo_burst_05"
+      ],
+      "durationMs": 65,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_cryo_mote",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_cryo_mote_00",
+        "vfx_cryo_mote_01",
+        "vfx_cryo_mote_02",
+        "vfx_cryo_mote_03"
+      ],
+      "durationMs": 110,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_cryo_aura",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_cryo_aura_00",
+        "vfx_cryo_aura_01",
+        "vfx_cryo_aura_02",
+        "vfx_cryo_aura_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 20
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_electro_burst",
+      "state": "elemental_skill",
+      "direction": "south",
+      "frames": [
+        "vfx_electro_burst_00",
+        "vfx_electro_burst_01",
+        "vfx_electro_burst_02",
+        "vfx_electro_burst_03",
+        "vfx_electro_burst_04",
+        "vfx_electro_burst_05"
+      ],
+      "durationMs": 65,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_electro_mote",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_electro_mote_00",
+        "vfx_electro_mote_01",
+        "vfx_electro_mote_02",
+        "vfx_electro_mote_03"
+      ],
+      "durationMs": 110,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_electro_aura",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_electro_aura_00",
+        "vfx_electro_aura_01",
+        "vfx_electro_aura_02",
+        "vfx_electro_aura_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 20
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_anemo_burst",
+      "state": "elemental_skill",
+      "direction": "south",
+      "frames": [
+        "vfx_anemo_burst_00",
+        "vfx_anemo_burst_01",
+        "vfx_anemo_burst_02",
+        "vfx_anemo_burst_03",
+        "vfx_anemo_burst_04",
+        "vfx_anemo_burst_05"
+      ],
+      "durationMs": 65,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_anemo_mote",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_anemo_mote_00",
+        "vfx_anemo_mote_01",
+        "vfx_anemo_mote_02",
+        "vfx_anemo_mote_03"
+      ],
+      "durationMs": 110,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_anemo_aura",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_anemo_aura_00",
+        "vfx_anemo_aura_01",
+        "vfx_anemo_aura_02",
+        "vfx_anemo_aura_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 20
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_geo_burst",
+      "state": "elemental_skill",
+      "direction": "south",
+      "frames": [
+        "vfx_geo_burst_00",
+        "vfx_geo_burst_01",
+        "vfx_geo_burst_02",
+        "vfx_geo_burst_03",
+        "vfx_geo_burst_04",
+        "vfx_geo_burst_05"
+      ],
+      "durationMs": 65,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_geo_mote",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_geo_mote_00",
+        "vfx_geo_mote_01",
+        "vfx_geo_mote_02",
+        "vfx_geo_mote_03"
+      ],
+      "durationMs": 110,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_geo_aura",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_geo_aura_00",
+        "vfx_geo_aura_01",
+        "vfx_geo_aura_02",
+        "vfx_geo_aura_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 20
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    }
+  ]
+}

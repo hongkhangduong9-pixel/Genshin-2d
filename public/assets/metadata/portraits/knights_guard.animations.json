@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "npcId": "knights_guard",
+  "expressions": [
+    "neutral",
+    "happy",
+    "angry",
+    "blink",
+    "talk"
+  ],
+  "dialogueLipSync": {
+    "frames": [
+      "knights_guard_neutral",
+      "knights_guard_talk"
+    ],
+    "durationMs": 120,
+    "loop": true
+  },
+  "blinkCycle": {
+    "frames": [
+      "knights_guard_neutral",
+      "knights_guard_blink"
+    ],
+    "intervalMs": 3200,
+    "blinkDurationMs": 120
+  },
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "knights_guard",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "knights_guard_neutral",
+        "knights_guard_neutral",
+        "knights_guard_neutral",
+        "knights_guard_blink"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "knights_guard",
+      "state": "hurt",
+      "direction": "south",
+      "frames": [
+        "knights_guard_talk",
+        "knights_guard_neutral"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

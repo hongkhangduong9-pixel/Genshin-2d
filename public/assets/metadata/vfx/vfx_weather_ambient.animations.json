@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "vfx_weather_ambient",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_wind_current",
+      "state": "glide",
+      "direction": "south",
+      "frames": [
+        "vfx_wind_current_00",
+        "vfx_wind_current_01",
+        "vfx_wind_current_02",
+        "vfx_wind_current_03",
+        "vfx_wind_current_04",
+        "vfx_wind_current_05"
+      ],
+      "durationMs": 90,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 56
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_anemograna",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_anemograna_00",
+        "vfx_anemograna_01",
+        "vfx_anemograna_02",
+        "vfx_anemograna_03"
+      ],
+      "durationMs": 160,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 16
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_dandelion_seed",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_dandelion_seed_00",
+        "vfx_dandelion_seed_01",
+        "vfx_dandelion_seed_02",
+        "vfx_dandelion_seed_03"
+      ],
+      "durationMs": 220,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_firefly",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_firefly_00",
+        "vfx_firefly_01",
+        "vfx_firefly_02",
+        "vfx_firefly_03"
+      ],
+      "durationMs": 260,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_sky_lantern",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_sky_lantern_00",
+        "vfx_sky_lantern_01",
+        "vfx_sky_lantern_02",
+        "vfx_sky_lantern_03"
+      ],
+      "durationMs": 240,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 16
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_rain_streak",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_rain_streak_00",
+        "vfx_rain_streak_01",
+        "vfx_rain_streak_02",
+        "vfx_rain_streak_03"
+      ],
+      "durationMs": 75,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 16
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "env_mondstadt_architecture",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_windmill_blades",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_windmill_blades_00",
+        "mond_windmill_blades_01",
+        "mond_windmill_blades_02",
+        "mond_windmill_blades_03"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 64
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_fountain",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_fountain_00",
+        "mond_fountain_01",
+        "mond_fountain_02",
+        "mond_fountain_03"
+      ],
+      "durationMs": 160,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 46
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

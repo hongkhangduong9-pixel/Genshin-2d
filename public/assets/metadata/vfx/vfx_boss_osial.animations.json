@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "vfx_boss_osial",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_osial_dragon_head",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_osial_dragon_head_00",
+        "vfx_osial_dragon_head_01",
+        "vfx_osial_dragon_head_02",
+        "vfx_osial_dragon_head_03"
+      ],
+      "durationMs": 180,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 108
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_osial_hydro_beam",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_osial_hydro_beam_00",
+        "vfx_osial_hydro_beam_01",
+        "vfx_osial_hydro_beam_02",
+        "vfx_osial_hydro_beam_03"
+      ],
+      "durationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 64
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_osial_tidal_wave",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_osial_tidal_wave_00",
+        "vfx_osial_tidal_wave_01",
+        "vfx_osial_tidal_wave_02",
+        "vfx_osial_tidal_wave_03"
+      ],
+      "durationMs": 105,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 96
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_ballista_gold_bolt",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_ballista_gold_bolt_00",
+        "vfx_ballista_gold_bolt_01",
+        "vfx_ballista_gold_bolt_02",
+        "vfx_ballista_gold_bolt_03"
+      ],
+      "durationMs": 80,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_ballista_impact",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_ballista_impact_00",
+        "vfx_ballista_impact_01",
+        "vfx_ballista_impact_02",
+        "vfx_ballista_impact_03"
+      ],
+      "durationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 64
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_adeptal_aura",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_adeptal_aura_00",
+        "vfx_adeptal_aura_01",
+        "vfx_adeptal_aura_02",
+        "vfx_adeptal_aura_03"
+      ],
+      "durationMs": 160,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 48
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_gnosis_gleam",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_gnosis_gleam_00",
+        "vfx_gnosis_gleam_01",
+        "vfx_gnosis_gleam_02",
+        "vfx_gnosis_gleam_03"
+      ],
+      "durationMs": 150,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 16
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_osial_water_column",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_osial_water_column_00",
+        "vfx_osial_water_column_01",
+        "vfx_osial_water_column_02",
+        "vfx_osial_water_column_03",
+        "vfx_osial_water_column_04",
+        "vfx_osial_water_column_05"
+      ],
+      "durationMs": 95,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 56
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    }
+  ]
+}

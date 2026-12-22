@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "npcId": "nimrod",
+  "expressions": [
+    "neutral",
+    "happy",
+    "angry",
+    "blink",
+    "talk"
+  ],
+  "dialogueLipSync": {
+    "frames": [
+      "nimrod_neutral",
+      "nimrod_talk"
+    ],
+    "durationMs": 120,
+    "loop": true
+  },
+  "blinkCycle": {
+    "frames": [
+      "nimrod_neutral",
+      "nimrod_blink"
+    ],
+    "intervalMs": 3200,
+    "blinkDurationMs": 120
+  },
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "nimrod",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "nimrod_neutral",
+        "nimrod_neutral",
+        "nimrod_neutral",
+        "nimrod_blink"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "nimrod",
+      "state": "hurt",
+      "direction": "south",
+      "frames": [
+        "nimrod_talk",
+        "nimrod_neutral"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

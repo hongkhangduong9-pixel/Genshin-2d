@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Genshin 2D Pixel</string>
+    <string name="title_activity_main">Genshin 2D Pixel</string>
+    <string name="package_name">com.antigem.genshin2dpixel</string>
+    <string name="custom_url_scheme">com.antigem.genshin2dpixel</string>
+</resources>

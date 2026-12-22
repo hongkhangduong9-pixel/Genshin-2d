@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "env_mondstadt_foliage",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_tree_oak_a",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_tree_oak_a_00",
+        "mond_tree_oak_a_01"
+      ],
+      "durationMs": 750,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 56
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_tree_oak_b",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_tree_oak_b_00",
+        "mond_tree_oak_b_01"
+      ],
+      "durationMs": 750,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 56
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_tree_pine",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_tree_pine_00",
+        "mond_tree_pine_01"
+      ],
+      "durationMs": 750,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 56
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_windrise_great_oak",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_windrise_great_oak_00",
+        "mond_windrise_great_oak_01"
+      ],
+      "durationMs": 750,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 112
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_bush_green",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_bush_green_00",
+        "mond_bush_green_01"
+      ],
+      "durationMs": 750,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 26
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_bush_berry",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_bush_berry_00",
+        "mond_bush_berry_01"
+      ],
+      "durationMs": 750,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 26
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_bush_flower",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_bush_flower_00",
+        "mond_bush_flower_01"
+      ],
+      "durationMs": 750,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 26
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_tuft_grass",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_tuft_grass_00",
+        "mond_tuft_grass_01"
+      ],
+      "durationMs": 750,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 15
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_tuft_dandelion",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_tuft_dandelion_00",
+        "mond_tuft_dandelion_01"
+      ],
+      "durationMs": 750,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 15
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mond_tuft_reed",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mond_tuft_reed_00",
+        "mond_tuft_reed_01"
+      ],
+      "durationMs": 750,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 15
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

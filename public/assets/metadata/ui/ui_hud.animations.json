@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "ui_dialogue_next",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "ui_icon_dialogue_next_00",
+        "ui_icon_dialogue_next_01"
+      ],
+      "durationMs": 320,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 16
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "ui_touch_ring_hold",
+      "state": "elemental_skill",
+      "direction": "south",
+      "frames": [
+        "ui_touch_ring_hold_00",
+        "ui_touch_ring_hold_01",
+        "ui_touch_ring_hold_02",
+        "ui_touch_ring_hold_03"
+      ],
+      "durationMs": 150,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": 3,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    }
+  ]
+}

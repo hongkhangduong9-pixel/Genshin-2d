@@ -1,0 +1,1025 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "questId": "prologue_act_i",
+      "actId": "prologue_act_i",
+      "displayName": "The Outlander Who Caught the Wind",
+      "requiredAdventureRank": 0,
+      "state": "AVAILABLE",
+      "steps": [
+        {
+          "stepId": "wanderers_trail",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Follow Paimon along the shore and activate the Starfell Beach Waypoint.",
+          "targetZoneId": "starfell_beach",
+          "targetPropId": "waypoint_starfell",
+          "completionFlag": "quest.prologue_act_i.shore_waypoint_activated"
+        },
+        {
+          "stepId": "bird_eye_view",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Cross Starfell Lake, attune at the Statue of the Seven, and receive Anemo.",
+          "targetZoneId": "starfell_lake",
+          "targetPropId": "statue_starfell",
+          "completionFlag": "quest.prologue_act_i.traveler_attuned_anemo"
+        },
+        {
+          "stepId": "unexpected_power",
+          "objectiveType": "KILL_TARGET",
+          "description": "Learn the elemental skill and burst, then defeat three Slimes.",
+          "targetZoneId": "starfell_beach",
+          "targetEnemyId": "slime",
+          "requiredCount": 3
+        },
+        {
+          "stepId": "forest_rendezvous",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Venti in Whispering Woods after seeing him calm Dvalin.",
+          "targetZoneId": "whispering_woods",
+          "targetNpcId": "venti"
+        },
+        {
+          "stepId": "crimson_crystal",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Recover the Crimson Crystal left in the forest clearing.",
+          "targetZoneId": "whispering_woods",
+          "targetItemId": "crimson_crystal",
+          "completionFlag": "quest.prologue_act_i.crimson_crystal_recovered"
+        },
+        {
+          "stepId": "wind_riding_knight",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Amber; she joins the party as the Wind-Riding Knight.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "amber",
+          "completionFlag": "quest.prologue_act_i.amber_recruited"
+        },
+        {
+          "stepId": "going_upon_the_breeze",
+          "objectiveType": "KILL_TARGET",
+          "description": "Clear the Hilichurl road camp and open its chest.",
+          "targetZoneId": "whispering_woods",
+          "targetEnemyId": "hilichurl",
+          "requiredCount": 3
+        },
+        {
+          "stepId": "city_of_freedom",
+          "objectiveType": "TALK_NPC",
+          "description": "Receive the Wind Glider from Amber, then glide down to the fountain plaza.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "amber",
+          "completionFlag": "quest.prologue_act_i.wind_glider_received"
+        },
+        {
+          "stepId": "dragon_storm",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Use the city updraft for the Stormterror aerial skirmish and fire at the purple spikes.",
+          "targetZoneId": "mondstadt_city",
+          "targetPropId": "stormterror_overflight",
+          "completionFlag": "quest.prologue_act_i.stormterror_overflight_survived"
+        },
+        {
+          "stepId": "knights_of_favonius",
+          "objectiveType": "TALK_NPC",
+          "description": "Speak with Kaeya and report to Jean at the Knights of Favonius HQ.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "jean"
+        },
+        {
+          "stepId": "winds_of_the_past",
+          "objectiveType": "PUZZLE_SEQUENCE",
+          "description": "At Temple of the Falcon use Pyro, then Anemo, to burn the brambles, raise the current and break the crystal.",
+          "targetZoneId": "temple_of_the_falcon",
+          "targetPropId": "temple_falcon_seal",
+          "sequence": [
+            "Pyro",
+            "Anemo"
+          ],
+          "completionFlag": "quest.prologue_act_i.falcon_temple_cleared"
+        },
+        {
+          "stepId": "crash_course",
+          "objectiveType": "PUZZLE_SEQUENCE",
+          "description": "At Temple of the Wolf use Cryo then Pyro to cross the traps and break the crystal; Kaeya joins the roster.",
+          "targetZoneId": "temple_of_the_wolf",
+          "targetPropId": "temple_wolf_seal",
+          "sequence": [
+            "Cryo",
+            "Pyro"
+          ],
+          "completionFlag": "quest.prologue_act_i.kaeya_unlocked"
+        },
+        {
+          "stepId": "sparks_amongst_the_pages",
+          "objectiveType": "PUZZLE_SEQUENCE",
+          "description": "At Temple of the Lion use Electro then Pyro to overload the altar and break the last crystal.",
+          "targetZoneId": "temple_of_the_lion",
+          "targetPropId": "temple_lion_seal",
+          "sequence": [
+            "Electro",
+            "Pyro"
+          ],
+          "completionFlag": "quest.prologue_act_i.lisa_unlocked"
+        },
+        {
+          "stepId": "dragon_tome",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Claim Breeze Amidst the Forest Supplement: The Dragon Tome from the Lion Temple chest.",
+          "targetZoneId": "temple_of_the_lion",
+          "targetItemId": "breeze_amidst_forest_tome"
+        }
+      ]
+    },
+    {
+      "questId": "prologue_act_ii",
+      "actId": "prologue_act_ii",
+      "displayName": "For a Tomorrow Without Tears",
+      "requiredAdventureRank": 10,
+      "state": "LOCKED",
+      "steps": [
+        {
+          "stepId": "shadow_over_mondstadt",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Jean and the Fatui diplomat Anastasia at Knights of Favonius HQ.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "jean"
+        },
+        {
+          "stepId": "anastasia_audience",
+          "objectiveType": "TALK_NPC",
+          "description": "Hear Anastasia’s account of the Fatui position.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "anastasia"
+        },
+        {
+          "stepId": "unexpected_encounter",
+          "objectiveType": "ELEMENTAL_SIGHT_TRACK",
+          "description": "Use Elemental Sight to trace the green footprints through Mondstadt.",
+          "targetZoneId": "mondstadt_city",
+          "targetPropId": "green_trace"
+        },
+        {
+          "stepId": "that_green_fellow",
+          "objectiveType": "TALK_NPC",
+          "description": "Find Venti outside the Favonius Cathedral.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "venti"
+        },
+        {
+          "stepId": "let_the_wind_lead",
+          "objectiveType": "BOSS_ENCOUNTER",
+          "description": "Meet Venti at Windrise and defeat the Eye of the Storm.",
+          "targetZoneId": "windrise",
+          "targetEnemyId": "eye_of_the_storm"
+        },
+        {
+          "stepId": "ventis_plan",
+          "objectiveType": "TALK_NPC",
+          "description": "Listen to Venti’s first plan for recovering the Holy Lyre.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "venti"
+        },
+        {
+          "stepId": "ventis_new_plan",
+          "objectiveType": "TIME_WINDOW",
+          "description": "Advance the clock to the cathedral access window, 18:00–06:00.",
+          "timeStartHour": 18,
+          "timeEndHour": 6,
+          "completionFlag": "quest.prologue_act_ii.night_access_open"
+        },
+        {
+          "stepId": "cathedral_stealth",
+          "objectiveType": "STEALTH_ZONE",
+          "description": "Crouch through the Cathedral basement, use a distraction, avoid guard vision and reach the lyre.",
+          "targetZoneId": "mondstadt_city",
+          "targetPropId": "cathedral_lyre",
+          "durationSeconds": 6,
+          "completionFlag": "quest.prologue_act_ii.cathedral_basement_cleared"
+        },
+        {
+          "stepId": "holy_lyre_stolen",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Touch the lyre; the Electro Cicin Mage interrupts and steals it.",
+          "targetZoneId": "mondstadt_city",
+          "targetPropId": "cathedral_lyre"
+        },
+        {
+          "stepId": "wild_escape",
+          "objectiveType": "ESCAPE_TIMER",
+          "description": "Escape by Wind Current to Angel’s Share and reach the second floor within 50 seconds.",
+          "targetZoneId": "mondstadt_city",
+          "targetPropId": "angel_share_exit",
+          "durationSeconds": 50
+        },
+        {
+          "stepId": "diluc_meeting",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Diluc at Angel’s Share.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "diluc"
+        },
+        {
+          "stepId": "behind_the_scenes",
+          "objectiveType": "TIME_WINDOW",
+          "description": "Advance time to 00:00–06:00 and return for the meeting with Diluc, Jean and Venti.",
+          "targetZoneId": "mondstadt_city",
+          "timeStartHour": 0,
+          "timeEndHour": 6
+        },
+        {
+          "stepId": "chasing_shadows",
+          "objectiveType": "ENTER_DOMAIN",
+          "description": "Enter the Fatui hideout near Springvale; the route includes a trial Diluc, four rooms and a lift.",
+          "targetZoneId": "springvale",
+          "targetPropId": "fatui_hideout_domain"
+        },
+        {
+          "stepId": "fatui_hidden_key",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Find the Hidden Key after crossing the floor traps and disabling the fire trap with Cryo.",
+          "targetZoneId": "springvale",
+          "targetItemId": "hidden_key_fatui"
+        },
+        {
+          "stepId": "zamenhoff_defeated",
+          "objectiveType": "BOSS_ENCOUNTER",
+          "description": "Defeat Fatui Agent Zamenhoff and recover the Holy Lyre.",
+          "targetZoneId": "springvale",
+          "targetEnemyId": "fatui_agent_zamenhoff",
+          "completionFlag": "quest.prologue_act_ii.holy_lyre_recovered"
+        },
+        {
+          "stepId": "state_of_the_holy_lyre",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Return to Angel’s Share and restore the Lyre with Anemo energy and a tear.",
+          "targetZoneId": "mondstadt_city",
+          "targetPropId": "holy_lyre"
+        },
+        {
+          "stepId": "fallen_tears",
+          "objectiveType": "BOSS_ENCOUNTER",
+          "description": "At Thousand Winds Temple defeat the Ruin Guard by striking both exposed weak points.",
+          "targetZoneId": "thousand_winds_temple",
+          "targetEnemyId": "ruin_guard"
+        },
+        {
+          "stepId": "fallen_tear_recovered",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Collect the first tear and its nearby chest reward.",
+          "targetZoneId": "thousand_winds_temple",
+          "targetItemId": "fallen_tear"
+        },
+        {
+          "stepId": "hidden_tears",
+          "objectiveType": "ENTER_DOMAIN",
+          "description": "Enter Eagle’s Gate, traverse the waterfall, moving platforms and wind current, and defeat the Pyro Abyss Mage.",
+          "targetZoneId": "eagles_gate",
+          "targetPropId": "eagles_gate_domain"
+        },
+        {
+          "stepId": "hidden_pyro_abyss_mage",
+          "objectiveType": "KILL_TARGET",
+          "description": "Defeat the Pyro Abyss Mage in Eagle’s Gate before opening the Luxurious Chest.",
+          "targetZoneId": "eagles_gate",
+          "targetEnemyId": "pyro_abyss_mage"
+        },
+        {
+          "stepId": "hidden_tear_recovered",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Open the Luxurious Chest and collect the second tear.",
+          "targetZoneId": "eagles_gate",
+          "targetItemId": "hidden_tear"
+        },
+        {
+          "stepId": "stolen_tears",
+          "objectiveType": "KILL_TARGET",
+          "description": "Defeat the Eclipse Tribe camp and climb the wooden ramp.",
+          "targetZoneId": "dadaupa_gorge",
+          "targetEnemyId": "hilichurl",
+          "requiredCount": 3
+        },
+        {
+          "stepId": "stolen_tear_recovered",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Recover the third tear from the camp chest.",
+          "targetZoneId": "dadaupa_gorge",
+          "targetItemId": "stolen_tear"
+        },
+        {
+          "stepId": "crystal_tears",
+          "objectiveType": "INTERACT_PROP",
+          "description": "At Dawn Winery, Jean, Diluc and Venti purify the three tears and repair the Lyre.",
+          "targetZoneId": "dawn_winery",
+          "targetPropId": "crystal_tears_altar",
+          "completionFlag": "quest.prologue_act_ii.lyre_repaired"
+        },
+        {
+          "stepId": "reunion_with_the_dragon",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Venti at Starsnatch Cliff to summon Dvalin.",
+          "targetZoneId": "starsnatch_cliff",
+          "targetNpcId": "venti"
+        },
+        {
+          "stepId": "abyss_ritual_interrupted",
+          "objectiveType": "KILL_TARGET",
+          "description": "Defeat the Abyss Mage that disrupts the summoning; the cutscene reveals the lost sibling.",
+          "targetZoneId": "starsnatch_cliff",
+          "targetEnemyId": "abyss_mage",
+          "requiredCount": 1,
+          "completionFlag": "quest.prologue_act_ii.lost_sibling_revealed"
+        }
+      ]
+    },
+    {
+      "questId": "prologue_act_iii",
+      "actId": "prologue_act_iii",
+      "displayName": "Song of the Dragon and Freedom",
+      "requiredAdventureRank": 18,
+      "state": "LOCKED",
+      "steps": [
+        {
+          "stepId": "abyss_mage",
+          "objectiveType": "KILL_TARGET",
+          "description": "Defeat the Abyss Mage group in Windwail Highland, then regroup with Venti, Diluc and Jean.",
+          "targetZoneId": "windwail_highland",
+          "targetEnemyId": "abyss_mage",
+          "requiredCount": 2
+        },
+        {
+          "stepId": "hurdle",
+          "objectiveType": "KILL_TARGET",
+          "description": "Clear the Abyss ambush at Stormterror’s Lair entrance so Venti can weaken the wind seal.",
+          "targetZoneId": "stormterror_lair",
+          "targetEnemyId": "abyss_mage",
+          "requiredCount": 3
+        },
+        {
+          "stepId": "empty_abode",
+          "objectiveType": "GO_TO_ZONE",
+          "description": "Ride the updraft through the ancient tower to reach the top of Stormterror’s Lair.",
+          "targetZoneId": "stormterror_lair"
+        },
+        {
+          "stepId": "light_guiding_ceremony",
+          "objectiveType": "PUZZLE_SEQUENCE",
+          "description": "Collect three Light Actuator components from the Hilichurl barrels, the broken boulder and the wind ring; install them and clear the timed guard.",
+          "targetZoneId": "stormterror_lair",
+          "targetPropId": "light_actuator",
+          "sequence": [
+            "Anemo",
+            "Geo",
+            "Anemo"
+          ],
+          "completionFlag": "quest.prologue_act_iii.three_actuators_placed"
+        },
+        {
+          "stepId": "calm_before_the_storm",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Reactivate the tower seal and climb back to the summit.",
+          "targetZoneId": "stormterror_lair",
+          "targetPropId": "stormterror_entry_seal"
+        },
+        {
+          "stepId": "a_long_shot",
+          "objectiveType": "BOSS_ENCOUNTER",
+          "description": "Defeat Dvalin in the aerial chase and on the corrupted platform; break the shield and strike both Tainted Blood weak points.",
+          "targetZoneId": "stormterror_lair",
+          "targetEnemyId": "stormterror_dvalin",
+          "completionFlag": "quest.prologue_act_iii.dvalin_defeated"
+        },
+        {
+          "stepId": "barbara_awakened",
+          "objectiveType": "TALK_NPC",
+          "description": "After the battle, Barbara helps the Traveler recover.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "barbara"
+        },
+        {
+          "stepId": "when_the_wind_dies_down",
+          "objectiveType": "TALK_NPC",
+          "description": "Speak with Amber after Dvalin’s rescue.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "amber"
+        },
+        {
+          "stepId": "ask_cyrus",
+          "objectiveType": "TALK_NPC",
+          "description": "Ask Cyrus at the Adventurers’ Guild about the city’s mood.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "cyrus"
+        },
+        {
+          "stepId": "ask_nimrod",
+          "objectiveType": "TALK_NPC",
+          "description": "Ask Nimrod at Angel’s Share about the celebration.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "nimrod"
+        },
+        {
+          "stepId": "ask_grace",
+          "objectiveType": "TALK_NPC",
+          "description": "Ask Grace near Good Hunter about the wind after the storm.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "grace"
+        },
+        {
+          "stepId": "return_lyre",
+          "objectiveType": "TALK_NPC",
+          "description": "Return the Holy Lyre to Jean at the Cathedral.",
+          "targetZoneId": "mondstadt_city",
+          "targetNpcId": "jean"
+        },
+        {
+          "stepId": "signora_ambush",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Witness La Signora’s ambush and the loss of Anemo Gnosis.",
+          "targetZoneId": "mondstadt_city",
+          "targetPropId": "signora_cutscene_marker"
+        },
+        {
+          "stepId": "ending_note",
+          "objectiveType": "TALK_NPC",
+          "description": "After Barbara wakes the Traveler, meet Venti beneath the Windrise tree and begin the journey toward Liyue.",
+          "targetZoneId": "windrise",
+          "targetNpcId": "venti",
+          "completionFlag": "quest.prologue_act_iii.mondstadt_arc_complete"
+        }
+      ]
+    },
+    {
+      "questId": "chapter_i_act_i",
+      "actId": "chapter_i_act_i",
+      "displayName": "Of the Land Amidst Monoliths",
+      "requiredAdventureRank": 23,
+      "state": "LOCKED",
+      "steps": [
+        {
+          "stepId": "rite_ask_lan",
+          "objectiveType": "TALK_NPC",
+          "description": "Ask Lan at Yujing Terrace about the Rite of Descension.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "lan"
+        },
+        {
+          "stepId": "rite_ask_qiming",
+          "objectiveType": "TALK_NPC",
+          "description": "Ask Qiming what the harbor has heard about the ceremony.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "qiming"
+        },
+        {
+          "stepId": "rite_ask_ekaterina",
+          "objectiveType": "TALK_NPC",
+          "description": "Ask Ekaterina about the Northland Bank’s presence at the ceremony.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "ekaterina"
+        },
+        {
+          "stepId": "rite_of_descension",
+          "objectiveType": "INTERACT_PROP",
+          "description": "At Yujing Terrace pray at the two statues and witness Rex Lapis fall; escape the Millelith.",
+          "targetZoneId": "liyue_harbor",
+          "targetPropId": "rite_terrace_statues",
+          "completionFlag": "quest.chapter_i_act_i.rite_interrupted"
+        },
+        {
+          "stepId": "millelith_escape",
+          "objectiveType": "KILL_TARGET",
+          "description": "Escape the pursuit by defeating the Millelith patrol.",
+          "targetZoneId": "liyue_harbor",
+          "targetEnemyId": "millelith_guard",
+          "requiredCount": 3
+        },
+        {
+          "stepId": "childe_first_meeting",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Childe and follow his lead to Northland Bank.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "childe"
+        },
+        {
+          "stepId": "an_impromptu_change_of_plan",
+          "objectiveType": "TALK_NPC",
+          "description": "Climb to Qingyun Peak and face Moon Carver’s challenge.",
+          "targetZoneId": "qingyun_peak",
+          "targetNpcId": "moon_carver"
+        },
+        {
+          "stepId": "wangshu",
+          "objectiveType": "TALK_NPC",
+          "description": "Ride the Wangshu Inn elevator to the roof and speak with Xiao.",
+          "targetZoneId": "wangshu_inn",
+          "targetNpcId": "xiao"
+        },
+        {
+          "stepId": "wangshu_kitchen_request",
+          "objectiveType": "TALK_NPC",
+          "description": "Ask Verr Goldet about the kitchen disturbance.",
+          "targetZoneId": "wangshu_inn",
+          "targetNpcId": "verr_goldet"
+        },
+        {
+          "stepId": "wangshu_salad",
+          "objectiveType": "COOK_ITEM",
+          "description": "Cook a Delicious Satisfying Salad at the Wangshu kitchen.",
+          "targetZoneId": "wangshu_inn",
+          "targetItemId": "delicious_satisfying_salad"
+        },
+        {
+          "stepId": "wangshu_smiley",
+          "objectiveType": "TALK_NPC",
+          "description": "Deliver the meal and speak with Smiley Yanxiao.",
+          "targetZoneId": "wangshu_inn",
+          "targetNpcId": "smiley_yanxiao"
+        },
+        {
+          "stepId": "witness_sigil",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Inspect the kitchen clue and align the Witness Sigil mural.",
+          "targetZoneId": "wangshu_inn",
+          "targetPropId": "witness_sigil_mural"
+        },
+        {
+          "stepId": "dusky_ming",
+          "objectiveType": "TALK_NPC",
+          "description": "Follow the ghostly child Dusky Ming through the inn.",
+          "targetZoneId": "wangshu_inn",
+          "targetNpcId": "dusky_ming"
+        },
+        {
+          "stepId": "ruin_hunter",
+          "objectiveType": "BOSS_ENCOUNTER",
+          "description": "Defeat the Ruin Hunter and recover the special Almond Tofu.",
+          "targetZoneId": "wangshu_inn",
+          "targetEnemyId": "ruin_hunter"
+        },
+        {
+          "stepId": "almond_tofu",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Pick up the Special Almond Tofu left by the kitchen.",
+          "targetZoneId": "wangshu_inn",
+          "targetItemId": "special_almond_tofu"
+        },
+        {
+          "stepId": "report_to_xiao",
+          "objectiveType": "SUBMIT_ITEM",
+          "description": "Report the result and submit the Special Almond Tofu to Xiao.",
+          "targetZoneId": "wangshu_inn",
+          "targetNpcId": "xiao",
+          "targetItemId": "special_almond_tofu"
+        },
+        {
+          "stepId": "moulder_of_mountains",
+          "objectiveType": "TALK_NPC",
+          "description": "Reach Mt. Hulao and tell Li Ding that you will search the amber path.",
+          "targetZoneId": "mt_hulao",
+          "targetNpcId": "li_ding"
+        },
+        {
+          "stepId": "li_dang_rescue",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Break the amber and rescue Li Dang from the mountain path.",
+          "targetZoneId": "mt_hulao",
+          "targetItemId": "amber_fragment"
+        },
+        {
+          "stepId": "li_ding_report",
+          "objectiveType": "TALK_NPC",
+          "description": "Report the rescue to Li Ding.",
+          "targetZoneId": "mt_hulao",
+          "targetNpcId": "li_ding"
+        },
+        {
+          "stepId": "li_dang_report",
+          "objectiveType": "TALK_NPC",
+          "description": "Check that Li Dang is safe, then follow the path to Mountain Shaper.",
+          "targetZoneId": "mt_hulao",
+          "targetNpcId": "li_dang"
+        },
+        {
+          "stepId": "meet_mountain_shaper",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Mountain Shaper after the amber rescue.",
+          "targetZoneId": "mt_hulao",
+          "targetNpcId": "mountain_shaper"
+        },
+        {
+          "stepId": "cloud_offering_west",
+          "objectiveType": "COOK_ITEM",
+          "description": "At the western cooking mark prepare Delicious Jewelry Soup.",
+          "targetZoneId": "mt_aocang",
+          "targetItemId": "delicious_jewelry_soup"
+        },
+        {
+          "stepId": "cloud_offering_southeast",
+          "objectiveType": "COOK_ITEM",
+          "description": "At the southeast cooking mark prepare Delicious Mora Meat.",
+          "targetZoneId": "mt_aocang",
+          "targetItemId": "delicious_mora_meat"
+        },
+        {
+          "stepId": "cloud_offering_northeast",
+          "objectiveType": "COOK_ITEM",
+          "description": "At the northeast cooking mark prepare Delicious Matsutake Meat Rolls.",
+          "targetZoneId": "mt_aocang",
+          "targetItemId": "delicious_matsutake_meat_rolls"
+        },
+        {
+          "stepId": "cloud_retainer_domain",
+          "objectiveType": "ENTER_DOMAIN",
+          "description": "Enter Cloud Retainer’s Abode and open the five chests along the domain route.",
+          "targetZoneId": "mt_aocang",
+          "targetPropId": "cloud_retainer_domain"
+        },
+        {
+          "stepId": "cloud_retainer_puzzle",
+          "objectiveType": "PUZZLE_SEQUENCE",
+          "description": "Rotate the bridge, solve the Pyro monument rounds and follow the wind current to Cloud Retainer.",
+          "targetZoneId": "mt_aocang",
+          "targetPropId": "cloud_retainer_puzzle",
+          "sequence": [
+            "Pyro",
+            "Pyro",
+            "Anemo",
+            "Pyro",
+            "Pyro"
+          ]
+        },
+        {
+          "stepId": "meet_cloud_retainer",
+          "objectiveType": "TALK_NPC",
+          "description": "Speak with Cloud Retainer after completing her domain.",
+          "targetZoneId": "mt_aocang",
+          "targetNpcId": "cloud_retainer"
+        },
+        {
+          "stepId": "dust_to_dust",
+          "objectiveType": "TALK_NPC",
+          "description": "Return to Northland Bank and report the three adeptal encounters to Childe.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "childe",
+          "completionFlag": "quest.chapter_i_act_i.adepti_reports_complete"
+        }
+      ]
+    },
+    {
+      "questId": "chapter_i_act_ii",
+      "actId": "chapter_i_act_ii",
+      "displayName": "Farewell, Archaic Lord",
+      "requiredAdventureRank": 25,
+      "state": "LOCKED",
+      "steps": [
+        {
+          "stepId": "new_day_at_bank",
+          "objectiveType": "TIME_WINDOW",
+          "description": "Advance the clock past midnight to begin the next day.",
+          "timeStartHour": 0,
+          "timeEndHour": 5
+        },
+        {
+          "stepId": "ekaterina_briefing",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Ekaterina at Northland Bank.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "ekaterina"
+        },
+        {
+          "stepId": "an_organization_known_as_wangsheng",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Childe and Zhongli at Liuli Pavilion and accept the Rite of Parting preparations.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "zhongli"
+        },
+        {
+          "stepId": "moonfinger_jade",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Obtain a Noctilucous Jade sample from Jade Mystery.",
+          "targetZoneId": "liyue_harbor",
+          "targetItemId": "noctilucous_jade"
+        },
+        {
+          "stepId": "moonfinger_tribute",
+          "objectiveType": "KILL_TARGET",
+          "description": "At the Hilichurl cauldron near Temple of the Lion, use Pyro and survive three waves.",
+          "targetZoneId": "temple_of_the_lion",
+          "targetEnemyId": "hilichurl",
+          "requiredCount": 3
+        },
+        {
+          "stepId": "moonfinger_offering",
+          "objectiveType": "SUBMIT_ITEM",
+          "description": "Select Noctilucous Jade 3 and place the offering with Zhongli.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "zhongli",
+          "targetItemId": "noctilucous_jade"
+        },
+        {
+          "stepId": "silk_flowers",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Buy three Silk Flowers from Bolai at the Wanyou Boutique dock.",
+          "targetZoneId": "liyue_harbor",
+          "targetItemId": "silk_flower",
+          "requiredCount": 3
+        },
+        {
+          "stepId": "three_poignant_perfumes",
+          "objectiveType": "CRAFT_ITEM",
+          "description": "Ask Lan, Qiming and Ying’er for the perfume leads, fetch water at Wanmin, then craft the three perfumes.",
+          "targetZoneId": "liyue_harbor",
+          "targetItemId": "three_perfumes"
+        },
+        {
+          "stepId": "offer_perfumes",
+          "objectiveType": "SUBMIT_ITEM",
+          "description": "Present the Three Poignant Perfumes to Zhongli at the Sea of Clouds Statue.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "zhongli",
+          "targetItemId": "three_perfumes"
+        },
+        {
+          "stepId": "the_realm_within",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Madame Ping at Yujing Terrace and receive the teapot domain route.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "madame_ping"
+        },
+        {
+          "stepId": "teapot_domain",
+          "objectiveType": "ENTER_DOMAIN",
+          "description": "Enter the Adeptal Teapot domain and clear the webbing, Slimes and two chests.",
+          "targetZoneId": "wangshu_inn",
+          "targetPropId": "teapot_domain"
+        },
+        {
+          "stepId": "disappearing_stones",
+          "objectiveType": "PUZZLE_SEQUENCE",
+          "description": "Sprint over the four stones before they vanish, then follow the transparent bridge.",
+          "targetZoneId": "wangshu_inn",
+          "targetPropId": "disappearing_stones",
+          "sequence": [
+            "Anemo"
+          ]
+        },
+        {
+          "stepId": "cleansing_bell",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Recover and place the Cleansing Bell with the perfume offerings.",
+          "targetZoneId": "liyue_harbor",
+          "targetPropId": "cleansing_bell_altar",
+          "completionFlag": "quest.chapter_i_act_ii.bell_and_perfumes_offered"
+        },
+        {
+          "stepId": "downtown",
+          "objectiveType": "NEGOTIATE_CHOICE",
+          "description": "Buy the Rite kite and negotiate the worker budget with Toe, Tac and Tic; Childe provides 36,000 Mora.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "toe",
+          "choices": [
+            "Hire Toe · 8,000 Mora",
+            "Hire Tac · 16,000 Mora",
+            "Hire Tic · 12,000 Mora"
+          ],
+          "completionFlag": "quest.chapter_i_act_ii.workers_hired"
+        },
+        {
+          "stepId": "report_downtown",
+          "objectiveType": "TALK_NPC",
+          "description": "Report the preparations to Childe beside the lotus pond.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "childe"
+        },
+        {
+          "stepId": "qiqi_at_bubu",
+          "objectiveType": "TALK_NPC",
+          "description": "Visit Bubu Pharmacy and hear Qiqi’s request.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "qiqi"
+        },
+        {
+          "stepId": "guizhong_armory",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Climb Mt. Tianheng and retrieve repair materials through the armory window.",
+          "targetZoneId": "mt_tianheng",
+          "targetPropId": "armory_window"
+        },
+        {
+          "stepId": "guizhong_defense",
+          "objectiveType": "KILL_TARGET",
+          "description": "Defend the Guizhong Ballista from Treasure Hoarders.",
+          "targetZoneId": "mt_tianheng",
+          "targetEnemyId": "treasure_hoarder",
+          "requiredCount": 3
+        },
+        {
+          "stepId": "everlasting_incense",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Take the Everlasting Incense and set it on the rite altar.",
+          "targetZoneId": "mt_tianheng",
+          "targetItemId": "everlasting_incense"
+        },
+        {
+          "stepId": "zhonglis_treat",
+          "objectiveType": "TIME_WINDOW",
+          "description": "Advance time to 18:00–23:00 and join Zhongli’s dinner conversation.",
+          "timeStartHour": 18,
+          "timeEndHour": 23
+        },
+        {
+          "stepId": "ganyu_invitation",
+          "objectiveType": "TALK_NPC",
+          "description": "Receive Ganyu’s invitation to the Jade Chamber.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "ganyu",
+          "completionFlag": "quest.chapter_i_act_ii.jade_chamber_invitation"
+        }
+      ]
+    },
+    {
+      "questId": "chapter_i_act_iii",
+      "actId": "chapter_i_act_iii",
+      "displayName": "A New Star Approaches",
+      "requiredAdventureRank": 28,
+      "state": "LOCKED",
+      "steps": [
+        {
+          "stepId": "the_floating_palace",
+          "objectiveType": "PUZZLE_SEQUENCE",
+          "description": "At Mt. Tianheng strike the Anemo Pinwheel, ride the updraft to a chest on the floating island and return to the Ballista.",
+          "targetZoneId": "mt_tianheng",
+          "targetPropId": "anemo_pinwheel",
+          "sequence": [
+            "Anemo"
+          ]
+        },
+        {
+          "stepId": "millelith_at_ballista",
+          "objectiveType": "KILL_TARGET",
+          "description": "Repel the Millelith at the Guizhong Ballista, then meet Keqing.",
+          "targetZoneId": "mt_tianheng",
+          "targetEnemyId": "millelith_guard",
+          "requiredCount": 3
+        },
+        {
+          "stepId": "keqing_briefing",
+          "objectiveType": "TALK_NPC",
+          "description": "Hear Keqing’s instructions for the Jade Chamber route.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "keqing"
+        },
+        {
+          "stepId": "equilibrium_treasure_hoarders",
+          "objectiveType": "KILL_TARGET",
+          "description": "Defeat the Treasure Hoarders guarding the northern Dunyu Ruins cage.",
+          "targetZoneId": "dunyu_ruins",
+          "targetEnemyId": "treasure_hoarder",
+          "requiredCount": 3
+        },
+        {
+          "stepId": "cage_key",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Recover the Cage Key after clearing the guards.",
+          "targetZoneId": "dunyu_ruins",
+          "targetItemId": "cage_key_dunyu"
+        },
+        {
+          "stepId": "collect_extra_sweet_flower",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Pick the Extra-Sweet Sweet Flower from the pot beside the cage.",
+          "targetZoneId": "dunyu_ruins",
+          "targetItemId": "extra_sweet_sweet_flower"
+        },
+        {
+          "stepId": "equilibrium_rescue",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Use the Cage Key and Extra-Sweet Sweet Flower to free the captive.",
+          "targetZoneId": "dunyu_ruins",
+          "targetPropId": "dunyu_cage"
+        },
+        {
+          "stepId": "hydro_slime_at_dunyu",
+          "objectiveType": "KILL_TARGET",
+          "description": "Defeat the Hydro Slime at the southern Dunyu Ruins terrace.",
+          "targetZoneId": "dunyu_ruins",
+          "targetEnemyId": "hydro_slime"
+        },
+        {
+          "stepId": "tasty_slime_condensate",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Recover the Tasty Slime Condensate from the southern terrace.",
+          "targetZoneId": "dunyu_ruins",
+          "targetItemId": "tasty_slime_condensate"
+        },
+        {
+          "stepId": "sugar_frosted_slime",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Collect Sugar-Frosted Slime from Mingxing Jewelry before following the guide to Jade Chamber.",
+          "targetZoneId": "liyue_harbor",
+          "targetItemId": "sugar_frosted_slime"
+        },
+        {
+          "stepId": "ningguang_audience",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Ningguang at the Jade Chamber and inspect the Intel Wall; choose the paper snow clue.",
+          "targetZoneId": "jade_chamber",
+          "targetNpcId": "ningguang"
+        },
+        {
+          "stepId": "solitary_fragrance_research",
+          "objectiveType": "INTERACT_PROP",
+          "description": "Inspect the Fatui research at the Sea of Clouds ruins.",
+          "targetZoneId": "sea_of_clouds",
+          "targetPropId": "fatui_research_site"
+        },
+        {
+          "stepId": "solitary_fragrance_zhongli",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Zhongli in Dihua Marsh and hear his clue about the Glaze Lily.",
+          "targetZoneId": "dihua_marsh",
+          "targetNpcId": "zhongli"
+        },
+        {
+          "stepId": "solitary_fragrance_song",
+          "objectiveType": "SING_INTERACT",
+          "description": "Sing to the Wild Glaze Lily at Luhua Pool.",
+          "targetZoneId": "luhua_pool",
+          "targetPropId": "wild_glaze_lily"
+        },
+        {
+          "stepId": "whopperflower_attack",
+          "objectiveType": "BOSS_ENCOUNTER",
+          "description": "Defeat the Cryo Whopperflower and the enemies attacking the flower.",
+          "targetZoneId": "luhua_pool",
+          "targetEnemyId": "cryo_whopperflower"
+        },
+        {
+          "stepId": "ganyu_glaze_lily",
+          "objectiveType": "TALK_NPC",
+          "description": "Meet Ganyu and receive the flower, then ask Felix and harbor residents for news.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "ganyu"
+        },
+        {
+          "stepId": "heart_of_glaze",
+          "objectiveType": "ENTER_DOMAIN",
+          "description": "Enter Golden House and inspect the Exuvia before challenging Childe.",
+          "targetZoneId": "golden_house",
+          "targetPropId": "golden_house_domain"
+        },
+        {
+          "stepId": "childe_three_phases",
+          "objectiveType": "BOSS_ENCOUNTER",
+          "description": "Defeat Childe through Hydro Vision, Electro Delusion and Foul Legacy phases.",
+          "targetZoneId": "golden_house",
+          "targetEnemyId": "childe",
+          "completionFlag": "quest.chapter_i_act_iii.childe_defeated"
+        },
+        {
+          "stepId": "turning_point",
+          "objectiveType": "BOSS_ENCOUNTER",
+          "description": "Defend the Jade Chamber with the adepti and Seven Stars; fire all three Guizhong Ballistas to interrupt Osial and defeat him.",
+          "targetZoneId": "jade_chamber",
+          "targetEnemyId": "osial",
+          "completionFlag": "quest.chapter_i_act_iii.osial_defeated"
+        },
+        {
+          "stepId": "monolith_fragment",
+          "objectiveType": "COLLECT_ITEM",
+          "description": "Collect the Monolith Fragment after the battle.",
+          "targetZoneId": "jade_chamber",
+          "targetItemId": "monolith_fragment"
+        },
+        {
+          "stepId": "ferrylady_at_wangsheng",
+          "objectiveType": "TALK_NPC",
+          "description": "Visit Wangsheng Funeral Parlor and ask Ferrylady about the Rite of Parting.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "ferrylady"
+        },
+        {
+          "stepId": "northland_bank_reveal",
+          "objectiveType": "TALK_NPC",
+          "description": "At Northland Bank witness Childe, Zhongli and La Signora reveal the exchange of Geo Gnosis.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "signora"
+        },
+        {
+          "stepId": "millelith_announcement",
+          "objectiveType": "TALK_NPC",
+          "description": "Hear the Millelith announcement and the harbor’s response at Yujing Terrace.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "millelith_commander"
+        },
+        {
+          "stepId": "the_fond_farewell",
+          "objectiveType": "TALK_NPC",
+          "description": "Attend the Rite of Parting and close the Liyue chapter with Zhongli.",
+          "targetZoneId": "liyue_harbor",
+          "targetNpcId": "zhongli",
+          "completionFlag": "quest.chapter_i_act_iii.rite_of_parting_complete"
+        }
+      ]
+    }
+  ]
+}

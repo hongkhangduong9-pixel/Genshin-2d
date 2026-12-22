@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "vfx_boss_childe",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_childe_hydro_lance",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_childe_hydro_lance_00",
+        "vfx_childe_hydro_lance_01",
+        "vfx_childe_hydro_lance_02",
+        "vfx_childe_hydro_lance_03"
+      ],
+      "durationMs": 85,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 64
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_childe_riptide",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_childe_riptide_00",
+        "vfx_childe_riptide_01",
+        "vfx_childe_riptide_02",
+        "vfx_childe_riptide_03"
+      ],
+      "durationMs": 160,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 16
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_childe_electro_dash",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_childe_electro_dash_00",
+        "vfx_childe_electro_dash_01",
+        "vfx_childe_electro_dash_02",
+        "vfx_childe_electro_dash_03"
+      ],
+      "durationMs": 70,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 64
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_childe_delusion_thrust",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_childe_delusion_thrust_00",
+        "vfx_childe_delusion_thrust_01",
+        "vfx_childe_delusion_thrust_02",
+        "vfx_childe_delusion_thrust_03"
+      ],
+      "durationMs": 75,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_childe_foul_cross",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_childe_foul_cross_00",
+        "vfx_childe_foul_cross_01",
+        "vfx_childe_foul_cross_02",
+        "vfx_childe_foul_cross_03"
+      ],
+      "durationMs": 90,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 64
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_childe_foul_transform",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_childe_foul_transform_00",
+        "vfx_childe_foul_transform_01",
+        "vfx_childe_foul_transform_02",
+        "vfx_childe_foul_transform_03"
+      ],
+      "durationMs": 110,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 64
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_childe_whale_wave",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_childe_whale_wave_00",
+        "vfx_childe_whale_wave_01",
+        "vfx_childe_whale_wave_02",
+        "vfx_childe_whale_wave_03"
+      ],
+      "durationMs": 105,
+      "loop": false,
+      "pivot": {
+        "x": 64,
+        "y": 72
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    }
+  ]
+}

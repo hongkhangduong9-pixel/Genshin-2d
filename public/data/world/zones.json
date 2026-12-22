@@ -1,0 +1,811 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "zoneId": "starfell_beach",
+      "regionId": "mondstadt",
+      "displayName": "Starfell Beach",
+      "neighbors": [
+        "starfell_lake"
+      ],
+      "landmarks": [
+        "Starfell shore",
+        "Paimon’s landing cove"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "starfell_lake",
+      "regionId": "mondstadt",
+      "displayName": "Starfell Lake",
+      "neighbors": [
+        "starfell_beach",
+        "whispering_woods"
+      ],
+      "landmarks": [
+        "Statue of the Seven",
+        "islet",
+        "shoreline"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "whispering_woods",
+      "regionId": "mondstadt",
+      "displayName": "Whispering Woods",
+      "neighbors": [
+        "starfell_lake",
+        "windrise"
+      ],
+      "landmarks": [
+        "forest path",
+        "Dvalin encounter clearing"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "windrise",
+      "regionId": "mondstadt",
+      "displayName": "Windrise",
+      "neighbors": [
+        "whispering_woods",
+        "mondstadt_city",
+        "dawn_winery"
+      ],
+      "landmarks": [
+        "Great Tree",
+        "Statue of the Seven"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "mondstadt_city",
+      "regionId": "mondstadt",
+      "displayName": "Mondstadt City",
+      "neighbors": [
+        "windrise",
+        "springvale",
+        "windwail_highland",
+        "temple_of_the_falcon",
+        "temple_of_the_wolf",
+        "temple_of_the_lion"
+      ],
+      "landmarks": [
+        "Cider Lake bridge",
+        "Fountain Plaza",
+        "Favonius Cathedral",
+        "Cathedral basement",
+        "Knights of Favonius HQ",
+        "Angel’s Share",
+        "Good Hunter",
+        "Adventurers’ Guild"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "springvale",
+      "regionId": "mondstadt",
+      "displayName": "Springvale",
+      "neighbors": [
+        "mondstadt_city",
+        "dawn_winery"
+      ],
+      "landmarks": [
+        "Springvale",
+        "Fatui hideout",
+        "lift shaft"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "dawn_winery",
+      "regionId": "mondstadt",
+      "displayName": "Dawn Winery",
+      "neighbors": [
+        "springvale",
+        "windwail_highland",
+        "windrise",
+        "stone_gate"
+      ],
+      "landmarks": [
+        "Dawn Winery",
+        "vineyard",
+        "purification clearing"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "windwail_highland",
+      "regionId": "mondstadt",
+      "displayName": "Windwail Highland",
+      "neighbors": [
+        "dawn_winery",
+        "thousand_winds_temple",
+        "mondstadt_city",
+        "stormterror_lair"
+      ],
+      "landmarks": [
+        "Windwail Highland",
+        "Abyss Mage camp",
+        "Stormterror approach"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "thousand_winds_temple",
+      "regionId": "mondstadt",
+      "displayName": "Thousand Winds Temple",
+      "neighbors": [
+        "windwail_highland",
+        "starsnatch_cliff"
+      ],
+      "landmarks": [
+        "Thousand Winds Temple",
+        "Ruin Guard arena"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "starsnatch_cliff",
+      "regionId": "mondstadt",
+      "displayName": "Starsnatch Cliff",
+      "neighbors": [
+        "thousand_winds_temple",
+        "dadaupa_gorge"
+      ],
+      "landmarks": [
+        "Starsnatch Cliff",
+        "Dvalin summoning overlook"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "dadaupa_gorge",
+      "regionId": "mondstadt",
+      "displayName": "Dadaupa Gorge",
+      "neighbors": [
+        "starsnatch_cliff",
+        "galesong_hill"
+      ],
+      "landmarks": [
+        "Eclipse Tribe camp",
+        "wooden ramp",
+        "sword cemetery"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "galesong_hill",
+      "regionId": "mondstadt",
+      "displayName": "Galesong Hill",
+      "neighbors": [
+        "dadaupa_gorge",
+        "cape_oath"
+      ],
+      "landmarks": [
+        "Galesong Hill",
+        "coastal road"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "cape_oath",
+      "regionId": "mondstadt",
+      "displayName": "Cape Oath",
+      "neighbors": [
+        "galesong_hill",
+        "eagles_gate"
+      ],
+      "landmarks": [
+        "Cape Oath",
+        "sea cliff"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "eagles_gate",
+      "regionId": "mondstadt",
+      "displayName": "Eagle’s Gate",
+      "neighbors": [
+        "cape_oath",
+        "temple_of_the_falcon"
+      ],
+      "landmarks": [
+        "Hidden Teardrop in the Heart of the Jungle",
+        "waterfall domain"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_stormterror_tiles"
+    },
+    {
+      "zoneId": "temple_of_the_falcon",
+      "regionId": "mondstadt",
+      "displayName": "Temple of the Falcon",
+      "neighbors": [
+        "eagles_gate",
+        "temple_of_the_wolf",
+        "mondstadt_city"
+      ],
+      "landmarks": [
+        "Temple of the Falcon",
+        "Pyro monument",
+        "Stormterror crystal"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "temple_of_the_wolf",
+      "regionId": "mondstadt",
+      "displayName": "Temple of the Wolf",
+      "neighbors": [
+        "temple_of_the_falcon",
+        "temple_of_the_lion",
+        "mondstadt_city"
+      ],
+      "landmarks": [
+        "Temple of the Wolf",
+        "shallow water",
+        "flame traps",
+        "Stormterror crystal"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "temple_of_the_lion",
+      "regionId": "mondstadt",
+      "displayName": "Temple of the Lion",
+      "neighbors": [
+        "temple_of_the_wolf",
+        "stormterror_lair",
+        "mondstadt_city"
+      ],
+      "landmarks": [
+        "Temple of the Lion",
+        "Electro altar",
+        "floating platforms",
+        "Stormterror crystal"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_mondstadt_tiles"
+    },
+    {
+      "zoneId": "stormterror_lair",
+      "regionId": "mondstadt",
+      "displayName": "Stormterror’s Lair",
+      "neighbors": [
+        "temple_of_the_lion",
+        "stone_gate",
+        "windwail_highland"
+      ],
+      "landmarks": [
+        "ancient tower",
+        "wind ring",
+        "three Light Actuators",
+        "Dvalin arena"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_stormterror_tiles"
+    },
+    {
+      "zoneId": "stone_gate",
+      "regionId": "liyue",
+      "displayName": "Stone Gate",
+      "neighbors": [
+        "stormterror_lair",
+        "dihua_marsh",
+        "dawn_winery"
+      ],
+      "landmarks": [
+        "Stone Gate",
+        "Mondstadt–Liyue border"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "dihua_marsh",
+      "regionId": "liyue",
+      "displayName": "Dihua Marsh",
+      "neighbors": [
+        "stone_gate",
+        "wangshu_inn",
+        "luhua_pool"
+      ],
+      "landmarks": [
+        "Dihua Marsh",
+        "roadside wetlands"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "wangshu_inn",
+      "regionId": "liyue",
+      "displayName": "Wangshu Inn",
+      "neighbors": [
+        "dihua_marsh",
+        "sea_of_clouds",
+        "jueyun_karst"
+      ],
+      "landmarks": [
+        "Wangshu Inn",
+        "elevator",
+        "rooftop",
+        "kitchen",
+        "Witness Sigil mural"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "sea_of_clouds",
+      "regionId": "liyue",
+      "displayName": "Sea of Clouds",
+      "neighbors": [
+        "wangshu_inn",
+        "luhua_pool",
+        "dunyu_ruins"
+      ],
+      "landmarks": [
+        "Statue of the Seven",
+        "Fatui research site",
+        "offering terrace"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "luhua_pool",
+      "regionId": "liyue",
+      "displayName": "Luhua Pool",
+      "neighbors": [
+        "sea_of_clouds",
+        "dunyu_ruins",
+        "dihua_marsh"
+      ],
+      "landmarks": [
+        "Luhua Pool",
+        "Wild Glaze Lily shore"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "dunyu_ruins",
+      "regionId": "liyue",
+      "displayName": "Dunyu Ruins",
+      "neighbors": [
+        "luhua_pool",
+        "jueyun_karst",
+        "sea_of_clouds",
+        "mt_tianheng"
+      ],
+      "landmarks": [
+        "Dunyu Ruins",
+        "captive cage",
+        "ruined terraces"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "jueyun_karst",
+      "regionId": "liyue",
+      "displayName": "Jueyun Karst",
+      "neighbors": [
+        "dunyu_ruins",
+        "qingyun_peak",
+        "wangshu_inn",
+        "mt_hulao",
+        "mt_aocang"
+      ],
+      "landmarks": [
+        "Jueyun Karst",
+        "mountain pass"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "qingyun_peak",
+      "regionId": "liyue",
+      "displayName": "Qingyun Peak",
+      "neighbors": [
+        "jueyun_karst",
+        "mt_hulao"
+      ],
+      "landmarks": [
+        "Qingyun Peak",
+        "Moon Carver’s abode",
+        "floating-island updraft"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "mt_hulao",
+      "regionId": "liyue",
+      "displayName": "Mt. Hulao",
+      "neighbors": [
+        "qingyun_peak",
+        "mt_aocang",
+        "jueyun_karst"
+      ],
+      "landmarks": [
+        "Mt. Hulao",
+        "amber path",
+        "Mountain Shaper’s abode"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "mt_aocang",
+      "regionId": "liyue",
+      "displayName": "Mt. Aocang",
+      "neighbors": [
+        "mt_hulao",
+        "mt_tianheng",
+        "jueyun_karst"
+      ],
+      "landmarks": [
+        "Mt. Aocang",
+        "Cloud Retainer’s Abode",
+        "three offering sites"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "mt_tianheng",
+      "regionId": "liyue",
+      "displayName": "Mt. Tianheng",
+      "neighbors": [
+        "mt_aocang",
+        "liyue_harbor",
+        "dunyu_ruins"
+      ],
+      "landmarks": [
+        "Mt. Tianheng",
+        "Guizhong Ballista",
+        "armory",
+        "Anemo pinwheel"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "liyue_harbor",
+      "regionId": "liyue",
+      "displayName": "Liyue Harbor",
+      "neighbors": [
+        "mt_tianheng",
+        "jade_chamber",
+        "golden_house"
+      ],
+      "landmarks": [
+        "Yujing Terrace",
+        "Northland Bank",
+        "Liuli Pavilion",
+        "Wangsheng Funeral Parlor",
+        "Wanmin Restaurant",
+        "Scent of Spring",
+        "Wanyou Boutique",
+        "Bolai’s dock",
+        "Mingxing Jewelry",
+        "Bubu Pharmacy",
+        "Toy Stall",
+        "Third-Round Knockout",
+        "Jade Mystery",
+        "lotus pond",
+        "Crafting Bench"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "jade_chamber",
+      "regionId": "liyue",
+      "displayName": "Jade Chamber",
+      "neighbors": [
+        "liyue_harbor",
+        "golden_house"
+      ],
+      "landmarks": [
+        "Ningguang’s palace",
+        "Intel Wall",
+        "three Guizhong Ballistas",
+        "Osial defense platform"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    },
+    {
+      "zoneId": "golden_house",
+      "regionId": "liyue",
+      "displayName": "Golden House",
+      "neighbors": [
+        "jade_chamber",
+        "liyue_harbor"
+      ],
+      "landmarks": [
+        "Golden House",
+        "Exuvia chamber",
+        "Childe arena"
+      ],
+      "widthTiles": 40,
+      "heightTiles": 20,
+      "spawnPoints": [
+        {
+          "spawnId": "main_road",
+          "x": 20,
+          "y": 10
+        }
+      ],
+      "tilesetId": "env_liyue_tiles"
+    }
+  ]
+}

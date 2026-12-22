@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 1,
+  "owner": "AGENT_D",
+  "category": "items",
+  "iconSourceSize": {
+    "w": 32,
+    "h": 32
+  },
+  "clearEdgeMarginPx": 2,
+  "atlases": {
+    "items_quest_core": {
+      "assetKey": "items_quest_core",
+      "imagePath": "assets/items/items_quest_core.png",
+      "atlasPath": "assets/items/items_quest_core.atlas.json",
+      "size": {
+        "w": 176,
+        "h": 320
+      },
+      "frameCount": 43
+    },
+    "items_ingredients_food": {
+      "assetKey": "items_ingredients_food",
+      "imagePath": "assets/items/items_ingredients_food.png",
+      "atlasPath": "assets/items/items_ingredients_food.atlas.json",
+      "size": {
+        "w": 176,
+        "h": 464
+      },
+      "frameCount": 63
+    }
+  },
+  "itemIndex": {
+    "abyss_ley_line_branch": {
+      "itemId": "abyss_ley_line_branch",
+      "atlasKey": "items_quest_core",
+      "frameKey": "abyss_ley_line_branch",
+      "category": "quest_key"
+    },
+    "amber_fragment": {
+      "itemId": "amber_fragment",
+      "atlasKey": "items_quest_core",
+      "frameKey": "amber_fragment",
+      "category": "quest_key"
+    },
+    "anemo_crystal_chunk": {
+      "itemId": "anemo_crystal_chunk",
+      "atlasKey": "items_quest_core",
+      "frameKey": "anemo_crystal_chunk",
+      "category": "quest_key"
+    },
+    "anemo_gnosis": {
+      "itemId": "anemo_gnosis",
+      "atlasKey": "items_quest_core",
+      "frameKey": "anemo_gnosis",
+      "category": "quest_key"
+    },
+    "anemograna": {
+      "itemId": "anemograna",
+      "atlasKey": "items_quest_core",
+      "frameKey": "anemograna",
+      "category": "quest_key"
+    },
+    "breeze_amidst_forest_tome": {
+      "itemId": "breeze_amidst_forest_tome",
+      "atlasKey": "items_quest_core",
+      "frameKey": "breeze_amidst_forest_tome",
+      "category": "quest_key"
+    },
+    "cage_key_dunyu": {
+      "itemId": "cage_key_dunyu",
+      "atlasKey": "items_quest_core",
+      "frameKey": "cage_key_dunyu",
+      "category": "quest_key"
+    },
+    "cleansing_bell": {
+      "itemId": "cleansing_bell",
+      "atlasKey": "items_quest_core",
+      "frameKey": "cleansing_bell",
+      "category": "quest_key"
+    },
+    "crimson_crystal": {
+      "itemId": "crimson_crystal",
+      "atlasKey": "items_quest_core",
+      "frameKey": "crimson_crystal",
+      "category": "quest_key"
+    },
+    "distraction_stone": {
+      "itemId": "distraction_stone",
+      "atlasKey": "items_quest_core",
+      "frameKey": "distraction_stone",
+      "category": "quest_key"
+    },
+    "everlasting_incense": {
+      "itemId": "everlasting_incense",
+      "atlasKey": "items_quest_core",
+      "frameKey": "everlasting_incense",
+      "category": "quest_key"
+    },
+    "fallen_tear": {
+      "itemId": "fallen_tear",
+      "atlasKey": "items_quest_core",
+      "frameKey": "fallen_tear",
+      "category": "quest_key"
+    },
+    "fatui_insignia": {
+      "itemId": "fatui_insignia",
+      "atlasKey": "items_quest_core",
+      "frameKey": "fatui_insignia",
+      "category": "quest_key"
+    },
+    "geo_gnosis": {
+      "itemId": "geo_gnosis",
+      "atlasKey": "items_quest_core",
+      "frameKey": "geo_gnosis",
+      "category": "quest_key"
+    },
+    "guizhong_ballista_parts": {
+      "itemId": "guizhong_ballista_parts",
+      "atlasKey": "items_quest_core",
+      "frameKey": "guizhong_ballista_parts",
+      "category": "quest_key"
+    },
+    "hidden_key_fatui": {
+      "itemId": "hidden_key_fatui",
+      "atlasKey": "items_quest_core",
+      "frameKey": "hidden_key_fatui",
+      "category": "quest_key"
+    },
+    "hidden_tear": {
+      "itemId": "hidden_tear",
+      "atlasKey": "items_quest_core",
+      "frameKey": "hidden_tear",
+      "category": "quest_key"
+    },
+    "hilichurl_mask": {
+      "itemId": "hilichurl_mask",
+      "atlasKey": "items_quest_core",
+      "frameKey": "hilichurl_mask",
+      "category": "quest_key"
+    },
+    "holy_lyre_broken": {
+      "itemId": "holy_lyre_broken",
+      "atlasKey": "items_quest_core",
+      "frameKey": "holy_lyre_broken",
+      "category": "quest_key"
+    },
+    "holy_lyre_der_himmel": {
+      "itemId": "holy_lyre_der_himmel",
+      "atlasKey": "items_quest_core",
+      "frameKey": "holy_lyre_der_himmel",
+      "category": "quest_key"
+    },
+    "intel_wall_paper_snow": {
+      "itemId": "intel_wall_paper_snow",
+      "atlasKey": "items_quest_core",
+      "frameKey": "intel_wall_paper_snow",
+      "category": "quest_key"
+    },
+    "jade_chamber_invitation": {
+      "itemId": "jade_chamber_invitation",
+      "atlasKey": "items_quest_core",
+      "frameKey": "jade_chamber_invitation",
+      "category": "quest_key"
+    },
+    "kite": {
+      "itemId": "kite",
+      "atlasKey": "items_quest_core",
+      "frameKey": "kite",
+      "category": "quest_key"
+    },
+    "kite_liyue": {
+      "itemId": "kite_liyue",
+      "atlasKey": "items_quest_core",
+      "frameKey": "kite_liyue",
+      "category": "quest_key"
+    },
+    "light_actuator_component": {
+      "itemId": "light_actuator_component",
+      "atlasKey": "items_quest_core",
+      "frameKey": "light_actuator_component",
+      "category": "quest_key"
+    },
+    "monolith_fragment": {
+      "itemId": "monolith_fragment",
+      "atlasKey": "items_quest_core",
+      "frameKey": "monolith_fragment",
+      "category": "quest_key"
+    },
+    "mora_pouch": {
+      "itemId": "mora_pouch",
+      "atlasKey": "items_quest_core",
+      "frameKey": "mora_pouch",
+      "category": "quest_key"
+    },
+    "perfume_fates_yearning": {
+      "itemId": "perfume_fates_yearning",
+      "atlasKey": "items_quest_core",
+      "frameKey": "perfume_fates_yearning",
+      "category": "quest_key"
+    },
+    "perfume_golden_house_maiden": {
+      "itemId": "perfume_golden_house_maiden",
+      "atlasKey": "items_quest_core",
+      "frameKey": "perfume_golden_house_maiden",
+      "category": "quest_key"
+    },
+    "perfume_valley_weaver": {
+      "itemId": "perfume_valley_weaver",
+      "atlasKey": "items_quest_core",
+      "frameKey": "perfume_valley_weaver",
+      "category": "quest_key"
+    },
+    "restored_lyre": {
+      "itemId": "restored_lyre",
+      "atlasKey": "items_quest_core",
+      "frameKey": "restored_lyre",
+      "category": "quest_key"
+    },
+    "ruin_guard_core": {
+      "itemId": "ruin_guard_core",
+      "atlasKey": "items_quest_core",
+      "frameKey": "ruin_guard_core",
+      "category": "quest_key"
+    },
+    "sigil_of_permission": {
+      "itemId": "sigil_of_permission",
+      "atlasKey": "items_quest_core",
+      "frameKey": "sigil_of_permission",
+      "category": "quest_key"
+    },
+    "stolen_tear": {
+      "itemId": "stolen_tear",
+      "atlasKey": "items_quest_core",
+      "frameKey": "stolen_tear",
+      "category": "quest_key"
+    },
+    "tainted_blood_shard": {
+      "itemId": "tainted_blood_shard",
+      "atlasKey": "items_quest_core",
+      "frameKey": "tainted_blood_shard",
+      "category": "quest_key"
+    },
+    "teardrop_crystal_corrupted": {
+      "itemId": "teardrop_crystal_corrupted",
+      "atlasKey": "items_quest_core",
+      "frameKey": "teardrop_crystal_corrupted",
+      "category": "quest_key"
+    },
+    "teardrop_crystal_purified": {
+      "itemId": "teardrop_crystal_purified",
+      "atlasKey": "items_quest_core",
+      "frameKey": "teardrop_crystal_purified",
+      "category": "quest_key"
+    },
+    "three_perfumes": {
+      "itemId": "three_perfumes",
+      "atlasKey": "items_quest_core",
+      "frameKey": "three_perfumes",
+      "category": "quest_key"
+    },
+    "traveler_memory_pendant": {
+      "itemId": "traveler_memory_pendant",
+      "atlasKey": "items_quest_core",
+      "frameKey": "traveler_memory_pendant",
+      "category": "quest_key"
+    },
+    "treasure_hoarder_insignia": {
+      "itemId": "treasure_hoarder_insignia",
+      "atlasKey": "items_quest_core",
+      "frameKey": "treasure_hoarder_insignia",
+      "category": "quest_key"
+    },
+    "wind_glider": {
+      "itemId": "wind_glider",
+      "atlasKey": "items_quest_core",
+      "frameKey": "wind_glider",
+      "category": "quest_key"
+    },
+    "witness_sigil_scroll": {
+      "itemId": "witness_sigil_scroll",
+      "atlasKey": "items_quest_core",
+      "frameKey": "witness_sigil_scroll",
+      "category": "quest_key"
+    },
+    "wood_bundle": {
+      "itemId": "wood_bundle",
+      "atlasKey": "items_quest_core",
+      "frameKey": "wood_bundle",
+      "category": "quest_key"
+    },
+    "adventure_exp_orb": {
+      "itemId": "adventure_exp_orb",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "adventure_exp_orb",
+      "category": "ingredient_food_gear"
+    },
+    "almond": {
+      "itemId": "almond",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "almond",
+      "category": "ingredient_food_gear"
+    },
+    "anemo_sigil": {
+      "itemId": "anemo_sigil",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "anemo_sigil",
+      "category": "ingredient_food_gear"
+    },
+    "apple": {
+      "itemId": "apple",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "apple",
+      "category": "ingredient_food_gear"
+    },
+    "bird_egg": {
+      "itemId": "bird_egg",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "bird_egg",
+      "category": "ingredient_food_gear"
+    },
+    "bow_hunters_bow": {
+      "itemId": "bow_hunters_bow",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "bow_hunters_bow",
+      "category": "ingredient_food_gear"
+    },
+    "cabbage": {
+      "itemId": "cabbage",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "cabbage",
+      "category": "ingredient_food_gear"
+    },
+    "carrot": {
+      "itemId": "carrot",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "carrot",
+      "category": "ingredient_food_gear"
+    },
+    "catalyst_apprentice_notes": {
+      "itemId": "catalyst_apprentice_notes",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "catalyst_apprentice_notes",
+      "category": "ingredient_food_gear"
+    },
+    "chest_common_icon": {
+      "itemId": "chest_common_icon",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "chest_common_icon",
+      "category": "ingredient_food_gear"
+    },
+    "chest_exquisite_icon": {
+      "itemId": "chest_exquisite_icon",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "chest_exquisite_icon",
+      "category": "ingredient_food_gear"
+    },
+    "chest_luxurious_icon": {
+      "itemId": "chest_luxurious_icon",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "chest_luxurious_icon",
+      "category": "ingredient_food_gear"
+    },
+    "chest_precious_icon": {
+      "itemId": "chest_precious_icon",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "chest_precious_icon",
+      "category": "ingredient_food_gear"
+    },
+    "chicken_mushroom_skewer": {
+      "itemId": "chicken_mushroom_skewer",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "chicken_mushroom_skewer",
+      "category": "ingredient_food_gear"
+    },
+    "claymore_waster_greatsword": {
+      "itemId": "claymore_waster_greatsword",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "claymore_waster_greatsword",
+      "category": "ingredient_food_gear"
+    },
+    "condensed_crystal": {
+      "itemId": "condensed_crystal",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "condensed_crystal",
+      "category": "ingredient_food_gear"
+    },
+    "cor_lapis": {
+      "itemId": "cor_lapis",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "cor_lapis",
+      "category": "ingredient_food_gear"
+    },
+    "dandelion_seed": {
+      "itemId": "dandelion_seed",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "dandelion_seed",
+      "category": "ingredient_food_gear"
+    },
+    "delicious_jewelry_soup": {
+      "itemId": "delicious_jewelry_soup",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "delicious_jewelry_soup",
+      "category": "ingredient_food_gear"
+    },
+    "delicious_matsutake_meat_rolls": {
+      "itemId": "delicious_matsutake_meat_rolls",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "delicious_matsutake_meat_rolls",
+      "category": "ingredient_food_gear"
+    },
+    "delicious_mora_meat": {
+      "itemId": "delicious_mora_meat",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "delicious_mora_meat",
+      "category": "ingredient_food_gear"
+    },
+    "delicious_satisfying_salad": {
+      "itemId": "delicious_satisfying_salad",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "delicious_satisfying_salad",
+      "category": "ingredient_food_gear"
+    },
+    "extra_sweet_sweet_flower": {
+      "itemId": "extra_sweet_sweet_flower",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "extra_sweet_sweet_flower",
+      "category": "ingredient_food_gear"
+    },
+    "fishermans_toast": {
+      "itemId": "fishermans_toast",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "fishermans_toast",
+      "category": "ingredient_food_gear"
+    },
+    "flour": {
+      "itemId": "flour",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "flour",
+      "category": "ingredient_food_gear"
+    },
+    "fowl": {
+      "itemId": "fowl",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "fowl",
+      "category": "ingredient_food_gear"
+    },
+    "geo_crystalfly": {
+      "itemId": "geo_crystalfly",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "geo_crystalfly",
+      "category": "ingredient_food_gear"
+    },
+    "geo_sigil": {
+      "itemId": "geo_sigil",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "geo_sigil",
+      "category": "ingredient_food_gear"
+    },
+    "glaze_lily": {
+      "itemId": "glaze_lily",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "glaze_lily",
+      "category": "ingredient_food_gear"
+    },
+    "healing_potion_red": {
+      "itemId": "healing_potion_red",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "healing_potion_red",
+      "category": "ingredient_food_gear"
+    },
+    "hydro_amber_shard": {
+      "itemId": "hydro_amber_shard",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "hydro_amber_shard",
+      "category": "ingredient_food_gear"
+    },
+    "lotus_head": {
+      "itemId": "lotus_head",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "lotus_head",
+      "category": "ingredient_food_gear"
+    },
+    "matsutake": {
+      "itemId": "matsutake",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "matsutake",
+      "category": "ingredient_food_gear"
+    },
+    "meat": {
+      "itemId": "meat",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "meat",
+      "category": "ingredient_food_gear"
+    },
+    "mondstadt_hash_brown": {
+      "itemId": "mondstadt_hash_brown",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "mondstadt_hash_brown",
+      "category": "ingredient_food_gear"
+    },
+    "mora": {
+      "itemId": "mora",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "mora",
+      "category": "ingredient_food_gear"
+    },
+    "mushroom": {
+      "itemId": "mushroom",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "mushroom",
+      "category": "ingredient_food_gear"
+    },
+    "noctilucous_jade": {
+      "itemId": "noctilucous_jade",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "noctilucous_jade",
+      "category": "ingredient_food_gear"
+    },
+    "polearm_beginners_protector": {
+      "itemId": "polearm_beginners_protector",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "polearm_beginners_protector",
+      "category": "ingredient_food_gear"
+    },
+    "potato": {
+      "itemId": "potato",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "potato",
+      "category": "ingredient_food_gear"
+    },
+    "pyro_barrel_icon": {
+      "itemId": "pyro_barrel_icon",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "pyro_barrel_icon",
+      "category": "ingredient_food_gear"
+    },
+    "radish": {
+      "itemId": "radish",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "radish",
+      "category": "ingredient_food_gear"
+    },
+    "raw_meat": {
+      "itemId": "raw_meat",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "raw_meat",
+      "category": "ingredient_food_gear"
+    },
+    "recipe_scroll": {
+      "itemId": "recipe_scroll",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "recipe_scroll",
+      "category": "ingredient_food_gear"
+    },
+    "silk_flower": {
+      "itemId": "silk_flower",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "silk_flower",
+      "category": "ingredient_food_gear"
+    },
+    "slime_condensate": {
+      "itemId": "slime_condensate",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "slime_condensate",
+      "category": "ingredient_food_gear"
+    },
+    "small_lamp_grass": {
+      "itemId": "small_lamp_grass",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "small_lamp_grass",
+      "category": "ingredient_food_gear"
+    },
+    "snapdragon": {
+      "itemId": "snapdragon",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "snapdragon",
+      "category": "ingredient_food_gear"
+    },
+    "special_almond_tofu": {
+      "itemId": "special_almond_tofu",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "special_almond_tofu",
+      "category": "ingredient_food_gear"
+    },
+    "spring_water": {
+      "itemId": "spring_water",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "spring_water",
+      "category": "ingredient_food_gear"
+    },
+    "stamina_potion_yellow": {
+      "itemId": "stamina_potion_yellow",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "stamina_potion_yellow",
+      "category": "ingredient_food_gear"
+    },
+    "sugar": {
+      "itemId": "sugar",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "sugar",
+      "category": "ingredient_food_gear"
+    },
+    "sugar_frosted_slime": {
+      "itemId": "sugar_frosted_slime",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "sugar_frosted_slime",
+      "category": "ingredient_food_gear"
+    },
+    "sunsettia": {
+      "itemId": "sunsettia",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "sunsettia",
+      "category": "ingredient_food_gear"
+    },
+    "sweet_flower": {
+      "itemId": "sweet_flower",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "sweet_flower",
+      "category": "ingredient_food_gear"
+    },
+    "sweet_madame": {
+      "itemId": "sweet_madame",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "sweet_madame",
+      "category": "ingredient_food_gear"
+    },
+    "sword_dull_blade": {
+      "itemId": "sword_dull_blade",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "sword_dull_blade",
+      "category": "ingredient_food_gear"
+    },
+    "tasty_slime_condensate": {
+      "itemId": "tasty_slime_condensate",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "tasty_slime_condensate",
+      "category": "ingredient_food_gear"
+    },
+    "tea_break_pancake": {
+      "itemId": "tea_break_pancake",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "tea_break_pancake",
+      "category": "ingredient_food_gear"
+    },
+    "tofu": {
+      "itemId": "tofu",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "tofu",
+      "category": "ingredient_food_gear"
+    },
+    "valberry": {
+      "itemId": "valberry",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "valberry",
+      "category": "ingredient_food_gear"
+    },
+    "wheat": {
+      "itemId": "wheat",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "wheat",
+      "category": "ingredient_food_gear"
+    },
+    "wild_glaze_lily": {
+      "itemId": "wild_glaze_lily",
+      "atlasKey": "items_ingredients_food",
+      "frameKey": "wild_glaze_lily",
+      "category": "ingredient_food_gear"
+    }
+  }
+}

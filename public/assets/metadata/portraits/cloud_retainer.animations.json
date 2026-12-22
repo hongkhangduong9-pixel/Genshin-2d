@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "npcId": "cloud_retainer",
+  "expressions": [
+    "neutral",
+    "happy",
+    "angry",
+    "blink",
+    "talk"
+  ],
+  "dialogueLipSync": {
+    "frames": [
+      "cloud_retainer_neutral",
+      "cloud_retainer_talk"
+    ],
+    "durationMs": 120,
+    "loop": true
+  },
+  "blinkCycle": {
+    "frames": [
+      "cloud_retainer_neutral",
+      "cloud_retainer_blink"
+    ],
+    "intervalMs": 3200,
+    "blinkDurationMs": 120
+  },
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "cloud_retainer",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "cloud_retainer_neutral",
+        "cloud_retainer_neutral",
+        "cloud_retainer_neutral",
+        "cloud_retainer_blink"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "cloud_retainer",
+      "state": "hurt",
+      "direction": "south",
+      "frames": [
+        "cloud_retainer_talk",
+        "cloud_retainer_neutral"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

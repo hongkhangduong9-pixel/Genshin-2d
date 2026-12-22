@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "npcId": "fatui_zamenhoff",
+  "expressions": [
+    "neutral",
+    "happy",
+    "angry",
+    "blink",
+    "talk"
+  ],
+  "dialogueLipSync": {
+    "frames": [
+      "fatui_zamenhoff_neutral",
+      "fatui_zamenhoff_talk"
+    ],
+    "durationMs": 120,
+    "loop": true
+  },
+  "blinkCycle": {
+    "frames": [
+      "fatui_zamenhoff_neutral",
+      "fatui_zamenhoff_blink"
+    ],
+    "intervalMs": 3200,
+    "blinkDurationMs": 120
+  },
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "fatui_zamenhoff",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "fatui_zamenhoff_neutral",
+        "fatui_zamenhoff_neutral",
+        "fatui_zamenhoff_neutral",
+        "fatui_zamenhoff_blink"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "fatui_zamenhoff",
+      "state": "hurt",
+      "direction": "south",
+      "frames": [
+        "fatui_zamenhoff_talk",
+        "fatui_zamenhoff_neutral"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "env_liyue_architecture",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_harbor_boat",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "liyue_harbor_boat_00",
+        "liyue_harbor_boat_01"
+      ],
+      "durationMs": 650,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 46
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

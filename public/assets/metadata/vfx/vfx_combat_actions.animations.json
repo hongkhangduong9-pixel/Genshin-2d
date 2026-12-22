@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "vfx_combat_actions",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_slash_white",
+      "state": "attack_combo",
+      "direction": "south",
+      "frames": [
+        "vfx_slash_white_00",
+        "vfx_slash_white_01",
+        "vfx_slash_white_02",
+        "vfx_slash_white_03"
+      ],
+      "durationMs": 55,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_slash_anemo",
+      "state": "attack_combo",
+      "direction": "south",
+      "frames": [
+        "vfx_slash_anemo_00",
+        "vfx_slash_anemo_01",
+        "vfx_slash_anemo_02",
+        "vfx_slash_anemo_03"
+      ],
+      "durationMs": 55,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_slash_pyro",
+      "state": "attack_combo",
+      "direction": "south",
+      "frames": [
+        "vfx_slash_pyro_00",
+        "vfx_slash_pyro_01",
+        "vfx_slash_pyro_02",
+        "vfx_slash_pyro_03"
+      ],
+      "durationMs": 55,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_hit_spark",
+      "state": "attack_combo",
+      "direction": "south",
+      "frames": [
+        "vfx_hit_spark_00",
+        "vfx_hit_spark_01",
+        "vfx_hit_spark_02",
+        "vfx_hit_spark_03"
+      ],
+      "durationMs": 55,
+      "loop": false,
+      "pivot": {
+        "x": 16,
+        "y": 16
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_crit_burst",
+      "state": "attack_combo",
+      "direction": "south",
+      "frames": [
+        "vfx_crit_burst_00",
+        "vfx_crit_burst_01",
+        "vfx_crit_burst_02",
+        "vfx_crit_burst_03"
+      ],
+      "durationMs": 65,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_dash_streak",
+      "state": "dash",
+      "direction": "south",
+      "frames": [
+        "vfx_dash_streak_00",
+        "vfx_dash_streak_01",
+        "vfx_dash_streak_02",
+        "vfx_dash_streak_03"
+      ],
+      "durationMs": 65,
+      "loop": false,
+      "pivot": {
+        "x": 16,
+        "y": 16
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_shield_break",
+      "state": "hurt",
+      "direction": "south",
+      "frames": [
+        "vfx_shield_break_00",
+        "vfx_shield_break_01",
+        "vfx_shield_break_02",
+        "vfx_shield_break_03"
+      ],
+      "durationMs": 80,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_heal_sparkle",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "vfx_heal_sparkle_00",
+        "vfx_heal_sparkle_01",
+        "vfx_heal_sparkle_02",
+        "vfx_heal_sparkle_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 24
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_music_note",
+      "state": "sing",
+      "direction": "south",
+      "frames": [
+        "vfx_music_note_00",
+        "vfx_music_note_01",
+        "vfx_music_note_02",
+        "vfx_music_note_03"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    }
+  ]
+}

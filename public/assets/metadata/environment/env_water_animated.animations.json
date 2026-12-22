@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "env_water_animated",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "dihua_marsh_water",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "dihua_marsh_water_00",
+        "dihua_marsh_water_01",
+        "dihua_marsh_water_02",
+        "dihua_marsh_water_03"
+      ],
+      "durationMs": 210,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_water",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "liyue_water_00",
+        "liyue_water_01",
+        "liyue_water_02",
+        "liyue_water_03",
+        "liyue_water_04",
+        "liyue_water_05"
+      ],
+      "durationMs": 210,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_waterfall_mid",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "liyue_waterfall_mid_00",
+        "liyue_waterfall_mid_01",
+        "liyue_waterfall_mid_02",
+        "liyue_waterfall_mid_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_waterfall_splash",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "liyue_waterfall_splash_00",
+        "liyue_waterfall_splash_01",
+        "liyue_waterfall_splash_02",
+        "liyue_waterfall_splash_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "luhua_pool_water",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "luhua_pool_water_00",
+        "luhua_pool_water_01",
+        "luhua_pool_water_02",
+        "luhua_pool_water_03"
+      ],
+      "durationMs": 210,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mondstadt_shore_foam_n",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mondstadt_shore_foam_n_00",
+        "mondstadt_shore_foam_n_01",
+        "mondstadt_shore_foam_n_02",
+        "mondstadt_shore_foam_n_03"
+      ],
+      "durationMs": 210,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mondstadt_shore_foam_s",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mondstadt_shore_foam_s_00",
+        "mondstadt_shore_foam_s_01",
+        "mondstadt_shore_foam_s_02",
+        "mondstadt_shore_foam_s_03"
+      ],
+      "durationMs": 210,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mondstadt_water",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mondstadt_water_00",
+        "mondstadt_water_01",
+        "mondstadt_water_02",
+        "mondstadt_water_03",
+        "mondstadt_water_04",
+        "mondstadt_water_05"
+      ],
+      "durationMs": 210,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mondstadt_water_shallow",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mondstadt_water_shallow_00",
+        "mondstadt_water_shallow_01",
+        "mondstadt_water_shallow_02",
+        "mondstadt_water_shallow_03"
+      ],
+      "durationMs": 210,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mondstadt_waterfall_mid",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mondstadt_waterfall_mid_00",
+        "mondstadt_waterfall_mid_01",
+        "mondstadt_waterfall_mid_02",
+        "mondstadt_waterfall_mid_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mondstadt_waterfall_splash",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mondstadt_waterfall_splash_00",
+        "mondstadt_waterfall_splash_01",
+        "mondstadt_waterfall_splash_02",
+        "mondstadt_waterfall_splash_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "mondstadt_waterfall_top",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "mondstadt_waterfall_top_00",
+        "mondstadt_waterfall_top_01",
+        "mondstadt_waterfall_top_02",
+        "mondstadt_waterfall_top_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "stormterror_water",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "stormterror_water_00",
+        "stormterror_water_01",
+        "stormterror_water_02",
+        "stormterror_water_03"
+      ],
+      "durationMs": 210,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "water_electro",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "water_electro_00",
+        "water_electro_01",
+        "water_electro_02",
+        "water_electro_03"
+      ],
+      "durationMs": 140,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "water_frozen_ice",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "water_frozen_ice_00",
+        "water_frozen_ice_01"
+      ],
+      "durationMs": 210,
+      "loop": true,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "water_ripple_ring",
+      "state": "swim",
+      "direction": "south",
+      "frames": [
+        "water_ripple_ring_00",
+        "water_ripple_ring_01",
+        "water_ripple_ring_02",
+        "water_ripple_ring_03"
+      ],
+      "durationMs": 130,
+      "loop": false,
+      "pivot": {
+        "x": 8,
+        "y": 8
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

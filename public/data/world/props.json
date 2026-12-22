@@ -1,0 +1,1204 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "propId": "waypoint_starfell",
+      "zoneId": "starfell_beach",
+      "displayName": "Teleport Waypoint · Starfell Beach",
+      "kind": "waypoint",
+      "x": 10,
+      "y": 9
+    },
+    {
+      "propId": "statue_starfell",
+      "zoneId": "starfell_lake",
+      "displayName": "Statue of the Seven · Starfell Lake",
+      "kind": "statue",
+      "x": 20,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_windrise",
+      "zoneId": "windrise",
+      "displayName": "Teleport Waypoint · Windrise",
+      "kind": "waypoint",
+      "x": 19,
+      "y": 10
+    },
+    {
+      "propId": "statue_windrise",
+      "zoneId": "windrise",
+      "displayName": "Statue of the Seven · Windrise",
+      "kind": "statue",
+      "x": 23,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_city",
+      "zoneId": "mondstadt_city",
+      "displayName": "Teleport Waypoint · Mondstadt",
+      "kind": "waypoint",
+      "x": 7,
+      "y": 9
+    },
+    {
+      "propId": "cathedral_basement_lyre",
+      "zoneId": "mondstadt_city",
+      "displayName": "Holy Lyre · Cathedral Basement",
+      "kind": "lyre",
+      "x": 18,
+      "y": 6
+    },
+    {
+      "propId": "cathedral_distraction",
+      "zoneId": "mondstadt_city",
+      "displayName": "Thrown distraction route",
+      "kind": "generic",
+      "x": 14,
+      "y": 6
+    },
+    {
+      "propId": "angel_share_exit",
+      "zoneId": "mondstadt_city",
+      "displayName": "Angel’s Share · Second-floor exit",
+      "kind": "generic",
+      "x": 31,
+      "y": 10
+    },
+    {
+      "propId": "city_wind_current",
+      "zoneId": "mondstadt_city",
+      "displayName": "Wind Current · Fountain Plaza",
+      "kind": "generic",
+      "x": 18,
+      "y": 12
+    },
+    {
+      "propId": "stormterror_overflight",
+      "zoneId": "mondstadt_city",
+      "displayName": "Stormterror aerial skirmish route",
+      "kind": "generic",
+      "x": 17,
+      "y": 13
+    },
+    {
+      "propId": "green_trace",
+      "zoneId": "mondstadt_city",
+      "displayName": "Elemental Sight trace · green footprints",
+      "kind": "generic",
+      "x": 11,
+      "y": 8
+    },
+    {
+      "propId": "holy_lyre",
+      "zoneId": "mondstadt_city",
+      "displayName": "Holy Lyre der Himmel",
+      "kind": "lyre",
+      "x": 19,
+      "y": 6
+    },
+    {
+      "propId": "cathedral_lyre",
+      "zoneId": "mondstadt_city",
+      "displayName": "Cathedral Lyre alcove",
+      "kind": "lyre",
+      "x": 16,
+      "y": 6
+    },
+    {
+      "propId": "signora_cutscene_marker",
+      "zoneId": "mondstadt_city",
+      "displayName": "Fatui ambush outside the Cathedral",
+      "kind": "generic",
+      "x": 33,
+      "y": 5
+    },
+    {
+      "propId": "fatui_hideout_domain",
+      "zoneId": "springvale",
+      "displayName": "Fatui Hideout · lower entrance",
+      "kind": "domain",
+      "x": 19,
+      "y": 11
+    },
+    {
+      "propId": "fatui_hidden_key",
+      "zoneId": "springvale",
+      "displayName": "Hidden Key · lift control",
+      "kind": "generic",
+      "x": 30,
+      "y": 7
+    },
+    {
+      "propId": "crystal_tears_altar",
+      "zoneId": "dawn_winery",
+      "displayName": "Purification altar · Dawn Winery",
+      "kind": "generic",
+      "x": 22,
+      "y": 9
+    },
+    {
+      "propId": "eagles_gate_domain",
+      "zoneId": "eagles_gate",
+      "displayName": "Hidden Teardrop in the Heart of the Jungle",
+      "kind": "domain",
+      "x": 20,
+      "y": 10
+    },
+    {
+      "propId": "temple_falcon_seal",
+      "zoneId": "temple_of_the_falcon",
+      "displayName": "Falcon Temple seal",
+      "kind": "puzzle",
+      "x": 20,
+      "y": 10
+    },
+    {
+      "propId": "temple_wolf_seal",
+      "zoneId": "temple_of_the_wolf",
+      "displayName": "Wolf Temple seal",
+      "kind": "puzzle",
+      "x": 20,
+      "y": 10
+    },
+    {
+      "propId": "temple_lion_seal",
+      "zoneId": "temple_of_the_lion",
+      "displayName": "Lion Temple seal",
+      "kind": "puzzle",
+      "x": 20,
+      "y": 10
+    },
+    {
+      "propId": "light_actuator",
+      "zoneId": "stormterror_lair",
+      "displayName": "Light Actuator control",
+      "kind": "puzzle",
+      "x": 20,
+      "y": 9
+    },
+    {
+      "propId": "stormterror_entry_seal",
+      "zoneId": "stormterror_lair",
+      "displayName": "Stormterror tower seal",
+      "kind": "puzzle",
+      "x": 19,
+      "y": 11
+    },
+    {
+      "propId": "waypoint_stone_gate",
+      "zoneId": "stone_gate",
+      "displayName": "Teleport Waypoint · Stone Gate",
+      "kind": "waypoint",
+      "x": 20,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_wangshu",
+      "zoneId": "wangshu_inn",
+      "displayName": "Teleport Waypoint · Wangshu Inn",
+      "kind": "waypoint",
+      "x": 32,
+      "y": 9
+    },
+    {
+      "propId": "witness_sigil_mural",
+      "zoneId": "wangshu_inn",
+      "displayName": "Witness Sigil mural",
+      "kind": "generic",
+      "x": 21,
+      "y": 5
+    },
+    {
+      "propId": "wangshu_ghost_clue",
+      "zoneId": "wangshu_inn",
+      "displayName": "Kitchen ghost clue",
+      "kind": "generic",
+      "x": 28,
+      "y": 12
+    },
+    {
+      "propId": "statue_sea_of_clouds",
+      "zoneId": "sea_of_clouds",
+      "displayName": "Statue of the Seven · Sea of Clouds",
+      "kind": "statue",
+      "x": 23,
+      "y": 9
+    },
+    {
+      "propId": "fatui_research_site",
+      "zoneId": "sea_of_clouds",
+      "displayName": "Fatui research notes",
+      "kind": "generic",
+      "x": 30,
+      "y": 7
+    },
+    {
+      "propId": "wild_glaze_lily",
+      "zoneId": "luhua_pool",
+      "displayName": "Wild Glaze Lily",
+      "kind": "collectible",
+      "x": 29,
+      "y": 14,
+      "itemId": "wild_glaze_lily"
+    },
+    {
+      "propId": "dunyu_cage",
+      "zoneId": "dunyu_ruins",
+      "displayName": "Captive’s cage",
+      "kind": "generic",
+      "x": 11,
+      "y": 8
+    },
+    {
+      "propId": "cloud_retainer_domain",
+      "zoneId": "mt_aocang",
+      "displayName": "Cloud Retainer’s Abode",
+      "kind": "domain",
+      "x": 22,
+      "y": 8
+    },
+    {
+      "propId": "cloud_retainer_puzzle",
+      "zoneId": "mt_aocang",
+      "displayName": "Cloud Retainer’s rotating bridge and Pyro monuments",
+      "kind": "puzzle",
+      "x": 20,
+      "y": 11
+    },
+    {
+      "propId": "disappearing_stones",
+      "zoneId": "wangshu_inn",
+      "displayName": "Four disappearing stones · teapot route",
+      "kind": "puzzle",
+      "x": 30,
+      "y": 8
+    },
+    {
+      "propId": "teapot_domain",
+      "zoneId": "wangshu_inn",
+      "displayName": "Adeptal Teapot Domain",
+      "kind": "domain",
+      "x": 26,
+      "y": 6
+    },
+    {
+      "propId": "cleansing_bell_altar",
+      "zoneId": "liyue_harbor",
+      "displayName": "Cleansing Bell offering altar",
+      "kind": "generic",
+      "x": 18,
+      "y": 7
+    },
+    {
+      "propId": "anemo_pinwheel",
+      "zoneId": "mt_tianheng",
+      "displayName": "Anemo Pinwheel",
+      "kind": "puzzle",
+      "x": 25,
+      "y": 7
+    },
+    {
+      "propId": "guizhong_ballista_west",
+      "zoneId": "mt_tianheng",
+      "displayName": "Guizhong Ballista · West",
+      "kind": "ballista",
+      "x": 12,
+      "y": 12
+    },
+    {
+      "propId": "guizhong_ballista_center",
+      "zoneId": "mt_tianheng",
+      "displayName": "Guizhong Ballista · Center",
+      "kind": "ballista",
+      "x": 20,
+      "y": 12
+    },
+    {
+      "propId": "guizhong_ballista_east",
+      "zoneId": "mt_tianheng",
+      "displayName": "Guizhong Ballista · East",
+      "kind": "ballista",
+      "x": 28,
+      "y": 12
+    },
+    {
+      "propId": "armory_window",
+      "zoneId": "mt_tianheng",
+      "displayName": "Armory window",
+      "kind": "generic",
+      "x": 16,
+      "y": 5
+    },
+    {
+      "propId": "northland_bank",
+      "zoneId": "liyue_harbor",
+      "displayName": "Northland Bank",
+      "kind": "generic",
+      "x": 28,
+      "y": 7
+    },
+    {
+      "propId": "liuli_pavilion",
+      "zoneId": "liyue_harbor",
+      "displayName": "Liuli Pavilion",
+      "kind": "generic",
+      "x": 22,
+      "y": 6
+    },
+    {
+      "propId": "bolai_dock",
+      "zoneId": "liyue_harbor",
+      "displayName": "Bolai’s dock · Wanyou Boutique",
+      "kind": "generic",
+      "x": 5,
+      "y": 15
+    },
+    {
+      "propId": "toy_stall",
+      "zoneId": "liyue_harbor",
+      "displayName": "Toy Stall",
+      "kind": "generic",
+      "x": 11,
+      "y": 11
+    },
+    {
+      "propId": "wangsheng_parlor",
+      "zoneId": "liyue_harbor",
+      "displayName": "Wangsheng Funeral Parlor",
+      "kind": "generic",
+      "x": 32,
+      "y": 10
+    },
+    {
+      "propId": "mingxing_jewelry",
+      "zoneId": "liyue_harbor",
+      "displayName": "Mingxing Jewelry",
+      "kind": "shop",
+      "x": 10,
+      "y": 6
+    },
+    {
+      "propId": "bubu_pharmacy",
+      "zoneId": "liyue_harbor",
+      "displayName": "Bubu Pharmacy",
+      "kind": "generic",
+      "x": 30,
+      "y": 13
+    },
+    {
+      "propId": "scent_of_spring",
+      "zoneId": "liyue_harbor",
+      "displayName": "Scent of Spring",
+      "kind": "generic",
+      "x": 13,
+      "y": 6
+    },
+    {
+      "propId": "third_round_knockout",
+      "zoneId": "liyue_harbor",
+      "displayName": "Third-Round Knockout",
+      "kind": "generic",
+      "x": 34,
+      "y": 6
+    },
+    {
+      "propId": "jade_chamber_lift",
+      "zoneId": "liyue_harbor",
+      "displayName": "Jade Chamber lift",
+      "kind": "generic",
+      "x": 20,
+      "y": 5
+    },
+    {
+      "propId": "liyue_lotus_pond",
+      "zoneId": "liyue_harbor",
+      "displayName": "Lotus Pond",
+      "kind": "generic",
+      "x": 18,
+      "y": 14
+    },
+    {
+      "propId": "jade_chamber_intel_wall",
+      "zoneId": "jade_chamber",
+      "displayName": "Intel Wall · paper snow clue",
+      "kind": "generic",
+      "x": 23,
+      "y": 7
+    },
+    {
+      "propId": "golden_house_domain",
+      "zoneId": "golden_house",
+      "displayName": "Golden House Domain",
+      "kind": "domain",
+      "x": 20,
+      "y": 10
+    },
+    {
+      "propId": "golden_house_exuvia",
+      "zoneId": "golden_house",
+      "displayName": "Exuvia chamber",
+      "kind": "generic",
+      "x": 20,
+      "y": 7
+    },
+    {
+      "propId": "chest_whispering_woods_1",
+      "zoneId": "whispering_woods",
+      "displayName": "Common Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_whispering_woods_2",
+      "zoneId": "whispering_woods",
+      "displayName": "Common Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 7
+    },
+    {
+      "propId": "chest_mondstadt_city_1",
+      "zoneId": "mondstadt_city",
+      "displayName": "Common Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_mondstadt_city_2",
+      "zoneId": "mondstadt_city",
+      "displayName": "Common Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 7
+    },
+    {
+      "propId": "chest_springvale_1",
+      "zoneId": "springvale",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_springvale_2",
+      "zoneId": "springvale",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 7
+    },
+    {
+      "propId": "chest_springvale_3",
+      "zoneId": "springvale",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "propId": "chest_springvale_4",
+      "zoneId": "springvale",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 13,
+      "y": 5
+    },
+    {
+      "propId": "chest_dawn_winery_1",
+      "zoneId": "dawn_winery",
+      "displayName": "Common Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_thousand_winds_temple_1",
+      "zoneId": "thousand_winds_temple",
+      "displayName": "Precious Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_thousand_winds_temple_2",
+      "zoneId": "thousand_winds_temple",
+      "displayName": "Precious Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 7
+    },
+    {
+      "propId": "chest_eagles_gate_1",
+      "zoneId": "eagles_gate",
+      "displayName": "Luxurious Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_dadaupa_gorge_1",
+      "zoneId": "dadaupa_gorge",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_dadaupa_gorge_2",
+      "zoneId": "dadaupa_gorge",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 7
+    },
+    {
+      "propId": "chest_temple_of_the_falcon_1",
+      "zoneId": "temple_of_the_falcon",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_temple_of_the_wolf_1",
+      "zoneId": "temple_of_the_wolf",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_temple_of_the_lion_1",
+      "zoneId": "temple_of_the_lion",
+      "displayName": "Precious Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_stormterror_lair_1",
+      "zoneId": "stormterror_lair",
+      "displayName": "Luxurious Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_wangshu_inn_1",
+      "zoneId": "wangshu_inn",
+      "displayName": "Precious Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_wangshu_inn_2",
+      "zoneId": "wangshu_inn",
+      "displayName": "Precious Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 7
+    },
+    {
+      "propId": "chest_sea_of_clouds_1",
+      "zoneId": "sea_of_clouds",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_sea_of_clouds_2",
+      "zoneId": "sea_of_clouds",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 7
+    },
+    {
+      "propId": "chest_mt_hulao_1",
+      "zoneId": "mt_hulao",
+      "displayName": "Precious Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_mt_aocang_1",
+      "zoneId": "mt_aocang",
+      "displayName": "Luxurious Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_liyue_harbor_1",
+      "zoneId": "liyue_harbor",
+      "displayName": "Common Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_liyue_harbor_2",
+      "zoneId": "liyue_harbor",
+      "displayName": "Common Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 7
+    },
+    {
+      "propId": "chest_liyue_harbor_3",
+      "zoneId": "liyue_harbor",
+      "displayName": "Common Chest",
+      "kind": "chest",
+      "x": 6,
+      "y": 12
+    },
+    {
+      "propId": "chest_jade_chamber_1",
+      "zoneId": "jade_chamber",
+      "displayName": "Precious Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 14
+    },
+    {
+      "propId": "chest_jade_chamber_2",
+      "zoneId": "jade_chamber",
+      "displayName": "Precious Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 7
+    },
+    {
+      "propId": "collect_crimson_crystal",
+      "zoneId": "whispering_woods",
+      "displayName": "Crimson Crystal",
+      "kind": "collectible",
+      "x": 29,
+      "y": 9,
+      "itemId": "crimson_crystal"
+    },
+    {
+      "propId": "collect_fallen_tear",
+      "zoneId": "thousand_winds_temple",
+      "displayName": "Fallen Tear",
+      "kind": "collectible",
+      "x": 20,
+      "y": 10,
+      "itemId": "fallen_tear"
+    },
+    {
+      "propId": "collect_hidden_tear",
+      "zoneId": "eagles_gate",
+      "displayName": "Hidden Tear",
+      "kind": "collectible",
+      "x": 22,
+      "y": 11,
+      "itemId": "hidden_tear"
+    },
+    {
+      "propId": "collect_stolen_tear",
+      "zoneId": "dadaupa_gorge",
+      "displayName": "Stolen Tear",
+      "kind": "collectible",
+      "x": 30,
+      "y": 12,
+      "itemId": "stolen_tear"
+    },
+    {
+      "propId": "collect_hidden_key",
+      "zoneId": "springvale",
+      "displayName": "Hidden Key",
+      "kind": "collectible",
+      "x": 30,
+      "y": 7,
+      "itemId": "hidden_key_fatui"
+    },
+    {
+      "propId": "collect_almond_tofu",
+      "zoneId": "wangshu_inn",
+      "displayName": "Special Almond Tofu",
+      "kind": "collectible",
+      "x": 14,
+      "y": 12,
+      "itemId": "special_almond_tofu"
+    },
+    {
+      "propId": "collect_noctilucous_jade",
+      "zoneId": "liyue_harbor",
+      "displayName": "Noctilucous Jade sample",
+      "kind": "collectible",
+      "x": 8,
+      "y": 8,
+      "itemId": "noctilucous_jade"
+    },
+    {
+      "propId": "collect_silk_flower",
+      "zoneId": "liyue_harbor",
+      "displayName": "Silk Flower ×3",
+      "kind": "collectible",
+      "x": 6,
+      "y": 14,
+      "itemId": "silk_flower"
+    },
+    {
+      "propId": "collect_everlasting_incense",
+      "zoneId": "mt_tianheng",
+      "displayName": "Everlasting Incense",
+      "kind": "collectible",
+      "x": 16,
+      "y": 6,
+      "itemId": "everlasting_incense"
+    },
+    {
+      "propId": "collect_cage_key",
+      "zoneId": "dunyu_ruins",
+      "displayName": "Cage Key",
+      "kind": "collectible",
+      "x": 10,
+      "y": 8,
+      "itemId": "cage_key_dunyu"
+    },
+    {
+      "propId": "collect_extra_sweet_flower",
+      "zoneId": "dunyu_ruins",
+      "displayName": "Extra-Sweet Sweet Flower",
+      "kind": "collectible",
+      "x": 12,
+      "y": 8,
+      "itemId": "extra_sweet_sweet_flower"
+    },
+    {
+      "propId": "collect_slime_condensate",
+      "zoneId": "dunyu_ruins",
+      "displayName": "Tasty Slime Condensate",
+      "kind": "collectible",
+      "x": 27,
+      "y": 13,
+      "itemId": "tasty_slime_condensate"
+    },
+    {
+      "propId": "collect_sugar_slime",
+      "zoneId": "liyue_harbor",
+      "displayName": "Sugar-Frosted Slime",
+      "kind": "collectible",
+      "x": 10,
+      "y": 6,
+      "itemId": "sugar_frosted_slime"
+    },
+    {
+      "propId": "collect_monolith_fragment",
+      "zoneId": "jade_chamber",
+      "displayName": "Monolith Fragment",
+      "kind": "collectible",
+      "x": 20,
+      "y": 14,
+      "itemId": "monolith_fragment"
+    },
+    {
+      "propId": "waypoint_whispering",
+      "zoneId": "whispering_woods",
+      "displayName": "Teleport Waypoint · Whispering Woods",
+      "kind": "waypoint",
+      "x": 8,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_springvale",
+      "zoneId": "springvale",
+      "displayName": "Teleport Waypoint · Springvale",
+      "kind": "waypoint",
+      "x": 18,
+      "y": 10
+    },
+    {
+      "propId": "waypoint_dawn_winery",
+      "zoneId": "dawn_winery",
+      "displayName": "Teleport Waypoint · Dawn Winery",
+      "kind": "waypoint",
+      "x": 24,
+      "y": 10
+    },
+    {
+      "propId": "waypoint_windwail",
+      "zoneId": "windwail_highland",
+      "displayName": "Teleport Waypoint · Windwail Highland",
+      "kind": "waypoint",
+      "x": 18,
+      "y": 10
+    },
+    {
+      "propId": "waypoint_thousand_winds",
+      "zoneId": "thousand_winds_temple",
+      "displayName": "Teleport Waypoint · Thousand Winds Temple",
+      "kind": "waypoint",
+      "x": 10,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_starsnatch",
+      "zoneId": "starsnatch_cliff",
+      "displayName": "Teleport Waypoint · Starsnatch Cliff",
+      "kind": "waypoint",
+      "x": 22,
+      "y": 8
+    },
+    {
+      "propId": "waypoint_dadaupa",
+      "zoneId": "dadaupa_gorge",
+      "displayName": "Teleport Waypoint · Dadaupa Gorge",
+      "kind": "waypoint",
+      "x": 12,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_cape_oath",
+      "zoneId": "cape_oath",
+      "displayName": "Teleport Waypoint · Cape Oath",
+      "kind": "waypoint",
+      "x": 22,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_stone_gate_dihua",
+      "zoneId": "dihua_marsh",
+      "displayName": "Teleport Waypoint · Dihua Marsh",
+      "kind": "waypoint",
+      "x": 20,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_luhua",
+      "zoneId": "luhua_pool",
+      "displayName": "Teleport Waypoint · Luhua Pool",
+      "kind": "waypoint",
+      "x": 11,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_dunyu",
+      "zoneId": "dunyu_ruins",
+      "displayName": "Teleport Waypoint · Dunyu Ruins",
+      "kind": "waypoint",
+      "x": 24,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_jueyun",
+      "zoneId": "jueyun_karst",
+      "displayName": "Teleport Waypoint · Jueyun Karst",
+      "kind": "waypoint",
+      "x": 20,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_qingyun",
+      "zoneId": "qingyun_peak",
+      "displayName": "Teleport Waypoint · Qingyun Peak",
+      "kind": "waypoint",
+      "x": 20,
+      "y": 10
+    },
+    {
+      "propId": "waypoint_hulao",
+      "zoneId": "mt_hulao",
+      "displayName": "Teleport Waypoint · Mt. Hulao",
+      "kind": "waypoint",
+      "x": 30,
+      "y": 9
+    },
+    {
+      "propId": "waypoint_aocang",
+      "zoneId": "mt_aocang",
+      "displayName": "Teleport Waypoint · Mt. Aocang",
+      "kind": "waypoint",
+      "x": 11,
+      "y": 10
+    },
+    {
+      "propId": "waypoint_tianheng",
+      "zoneId": "mt_tianheng",
+      "displayName": "Teleport Waypoint · Mt. Tianheng",
+      "kind": "waypoint",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "propId": "waypoint_jade_chamber",
+      "zoneId": "jade_chamber",
+      "displayName": "Teleport Waypoint · Jade Chamber",
+      "kind": "waypoint",
+      "x": 20,
+      "y": 15
+    },
+    {
+      "propId": "waypoint_golden_house",
+      "zoneId": "golden_house",
+      "displayName": "Teleport Waypoint · Golden House",
+      "kind": "waypoint",
+      "x": 29,
+      "y": 14
+    },
+    {
+      "propId": "forage_sweet_flower",
+      "zoneId": "whispering_woods",
+      "displayName": "Sweet Flower",
+      "kind": "collectible",
+      "x": 10,
+      "y": 12,
+      "itemId": "sweet_flower"
+    },
+    {
+      "propId": "forage_mushroom",
+      "zoneId": "windrise",
+      "displayName": "Mushroom",
+      "kind": "collectible",
+      "x": 10,
+      "y": 12,
+      "itemId": "mushroom"
+    },
+    {
+      "propId": "forage_wheat",
+      "zoneId": "mondstadt_city",
+      "displayName": "Wheat sack",
+      "kind": "collectible",
+      "x": 10,
+      "y": 14,
+      "itemId": "wheat"
+    },
+    {
+      "propId": "forage_meat",
+      "zoneId": "springvale",
+      "displayName": "Raw Meat provisions",
+      "kind": "collectible",
+      "x": 12,
+      "y": 13,
+      "itemId": "meat"
+    },
+    {
+      "propId": "forage_matsutake",
+      "zoneId": "mt_aocang",
+      "displayName": "Matsutake",
+      "kind": "collectible",
+      "x": 16,
+      "y": 13,
+      "itemId": "matsutake"
+    },
+    {
+      "propId": "forage_potato",
+      "zoneId": "liyue_harbor",
+      "displayName": "Potato basket",
+      "kind": "collectible",
+      "x": 12,
+      "y": 10,
+      "itemId": "potato"
+    },
+    {
+      "propId": "forage_lotus_head",
+      "zoneId": "sea_of_clouds",
+      "displayName": "Lotus Head",
+      "kind": "collectible",
+      "x": 22,
+      "y": 14,
+      "itemId": "lotus_head"
+    },
+    {
+      "propId": "forage_crystal_chunk",
+      "zoneId": "mt_tianheng",
+      "displayName": "Crystal Chunk",
+      "kind": "collectible",
+      "x": 14,
+      "y": 13,
+      "itemId": "anemo_crystal_chunk"
+    },
+    {
+      "propId": "offering_cookpot_west",
+      "zoneId": "mt_aocang",
+      "displayName": "Western offering cookpot",
+      "kind": "cookpot",
+      "x": 8,
+      "y": 11
+    },
+    {
+      "propId": "offering_cookpot_southeast",
+      "zoneId": "mt_aocang",
+      "displayName": "Southeast offering cookpot",
+      "kind": "cookpot",
+      "x": 29,
+      "y": 13
+    },
+    {
+      "propId": "offering_cookpot_northeast",
+      "zoneId": "mt_aocang",
+      "displayName": "Northeast offering cookpot",
+      "kind": "cookpot",
+      "x": 28,
+      "y": 7
+    },
+    {
+      "propId": "chest_mondstadt_city_3",
+      "zoneId": "mondstadt_city",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 30,
+      "y": 10
+    },
+    {
+      "propId": "chest_mondstadt_city_4",
+      "zoneId": "mondstadt_city",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 9,
+      "y": 15
+    },
+    {
+      "propId": "chest_mondstadt_city_5",
+      "zoneId": "mondstadt_city",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 16,
+      "y": 8
+    },
+    {
+      "propId": "chest_mondstadt_city_6",
+      "zoneId": "mondstadt_city",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 23,
+      "y": 13
+    },
+    {
+      "propId": "chest_mondstadt_city_7",
+      "zoneId": "mondstadt_city",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 30,
+      "y": 6
+    },
+    {
+      "propId": "chest_mondstadt_city_8",
+      "zoneId": "mondstadt_city",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 9,
+      "y": 11
+    },
+    {
+      "propId": "chest_eagles_gate_2",
+      "zoneId": "eagles_gate",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 4
+    },
+    {
+      "propId": "chest_eagles_gate_3",
+      "zoneId": "eagles_gate",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 9
+    },
+    {
+      "propId": "chest_eagles_gate_4",
+      "zoneId": "eagles_gate",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 8,
+      "y": 14
+    },
+    {
+      "propId": "chest_eagles_gate_5",
+      "zoneId": "eagles_gate",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 15,
+      "y": 7
+    },
+    {
+      "propId": "chest_eagles_gate_6",
+      "zoneId": "eagles_gate",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 12
+    },
+    {
+      "propId": "chest_eagles_gate_7",
+      "zoneId": "eagles_gate",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 5
+    },
+    {
+      "propId": "chest_eagles_gate_8",
+      "zoneId": "eagles_gate",
+      "displayName": "Luxurious Chest",
+      "kind": "chest",
+      "x": 8,
+      "y": 10
+    },
+    {
+      "propId": "chest_mt_aocang_2",
+      "zoneId": "mt_aocang",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 22,
+      "y": 4
+    },
+    {
+      "propId": "chest_mt_aocang_3",
+      "zoneId": "mt_aocang",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 29,
+      "y": 9
+    },
+    {
+      "propId": "chest_mt_aocang_4",
+      "zoneId": "mt_aocang",
+      "displayName": "Exquisite Chest",
+      "kind": "chest",
+      "x": 8,
+      "y": 14
+    },
+    {
+      "propId": "chest_mt_aocang_5",
+      "zoneId": "mt_aocang",
+      "displayName": "Luxurious Chest",
+      "kind": "chest",
+      "x": 15,
+      "y": 7
+    },
+    {
+      "propId": "rite_terrace_statues",
+      "zoneId": "liyue_harbor",
+      "displayName": "Two Rite of Descension statues",
+      "kind": "statue",
+      "x": 20,
+      "y": 5
+    },
+    {
+      "propId": "bolai_silk_shop",
+      "zoneId": "liyue_harbor",
+      "displayName": "Bolai · Silk Flower Stall",
+      "kind": "shop",
+      "x": 5,
+      "y": 15
+    },
+    {
+      "propId": "chest_mt_tianheng_1",
+      "zoneId": "mt_tianheng",
+      "displayName": "Exquisite Chest · Floating Palace Island",
+      "kind": "chest",
+      "x": 29,
+      "y": 5
+    }
+  ]
+}

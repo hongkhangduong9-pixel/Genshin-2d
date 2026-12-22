@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "env_liyue_foliage",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_tree_ginkgo",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "liyue_tree_ginkgo_00",
+        "liyue_tree_ginkgo_01"
+      ],
+      "durationMs": 700,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 56
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_tree_maple",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "liyue_tree_maple_00",
+        "liyue_tree_maple_01"
+      ],
+      "durationMs": 700,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 56
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_tree_pine",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "liyue_tree_pine_00",
+        "liyue_tree_pine_01"
+      ],
+      "durationMs": 700,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 56
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_bamboo_clump",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "liyue_bamboo_clump_00",
+        "liyue_bamboo_clump_01"
+      ],
+      "durationMs": 700,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 56
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_silk_flower",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "liyue_silk_flower_00",
+        "liyue_silk_flower_01"
+      ],
+      "durationMs": 700,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 26
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_marsh_reeds",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "liyue_marsh_reeds_00",
+        "liyue_marsh_reeds_01"
+      ],
+      "durationMs": 700,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 29
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_noctilucous_jade",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "liyue_noctilucous_jade_00",
+        "liyue_noctilucous_jade_01"
+      ],
+      "durationMs": 700,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 25
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "liyue_glaze_lily",
+      "state": "sing",
+      "direction": "south",
+      "frames": [
+        "liyue_glaze_lily_00",
+        "liyue_glaze_lily_01",
+        "liyue_glaze_lily_02",
+        "liyue_glaze_lily_03",
+        "liyue_glaze_lily_04",
+        "liyue_glaze_lily_05"
+      ],
+      "durationMs": 220,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 26
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

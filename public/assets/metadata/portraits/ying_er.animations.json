@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "npcId": "ying_er",
+  "expressions": [
+    "neutral",
+    "happy",
+    "angry",
+    "blink",
+    "talk"
+  ],
+  "dialogueLipSync": {
+    "frames": [
+      "ying_er_neutral",
+      "ying_er_talk"
+    ],
+    "durationMs": 120,
+    "loop": true
+  },
+  "blinkCycle": {
+    "frames": [
+      "ying_er_neutral",
+      "ying_er_blink"
+    ],
+    "intervalMs": 3200,
+    "blinkDurationMs": 120
+  },
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "ying_er",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "ying_er_neutral",
+        "ying_er_neutral",
+        "ying_er_neutral",
+        "ying_er_blink"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "ying_er",
+      "state": "hurt",
+      "direction": "south",
+      "frames": [
+        "ying_er_talk",
+        "ying_er_neutral"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

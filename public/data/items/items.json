@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "itemId": "crimson_crystal",
+      "displayName": "Crimson Crystal",
+      "kind": "quest"
+    },
+    {
+      "itemId": "wind_glider",
+      "displayName": "Wind Glider",
+      "kind": "quest"
+    },
+    {
+      "itemId": "holy_lyre_der_himmel",
+      "displayName": "Holy Lyre der Himmel",
+      "kind": "quest"
+    },
+    {
+      "itemId": "hidden_key_fatui",
+      "displayName": "Hidden Key",
+      "kind": "key"
+    },
+    {
+      "itemId": "fallen_tear",
+      "displayName": "Fallen Tear",
+      "kind": "quest"
+    },
+    {
+      "itemId": "hidden_tear",
+      "displayName": "Hidden Tear",
+      "kind": "quest"
+    },
+    {
+      "itemId": "stolen_tear",
+      "displayName": "Stolen Tear",
+      "kind": "quest"
+    },
+    {
+      "itemId": "restored_lyre",
+      "displayName": "Restored Holy Lyre",
+      "kind": "quest"
+    },
+    {
+      "itemId": "breeze_amidst_forest_tome",
+      "displayName": "Breeze Amidst the Forest Supplement: The Dragon Tome",
+      "kind": "quest"
+    },
+    {
+      "itemId": "anemograna",
+      "displayName": "Anemograna",
+      "kind": "material"
+    },
+    {
+      "itemId": "sweet_flower",
+      "displayName": "Sweet Flower",
+      "kind": "material",
+      "shopPrice": 20
+    },
+    {
+      "itemId": "mushroom",
+      "displayName": "Mushroom",
+      "kind": "material",
+      "shopPrice": 30
+    },
+    {
+      "itemId": "wheat",
+      "displayName": "Wheat",
+      "kind": "material",
+      "shopPrice": 25
+    },
+    {
+      "itemId": "meat",
+      "displayName": "Raw Meat",
+      "kind": "material",
+      "shopPrice": 40
+    },
+    {
+      "itemId": "matsutake",
+      "displayName": "Matsutake",
+      "kind": "material",
+      "shopPrice": 50
+    },
+    {
+      "itemId": "lotus_head",
+      "displayName": "Lotus Head",
+      "kind": "material",
+      "shopPrice": 50
+    },
+    {
+      "itemId": "snapdragon",
+      "displayName": "Snapdragon",
+      "kind": "material",
+      "shopPrice": 40
+    },
+    {
+      "itemId": "potato",
+      "displayName": "Potato",
+      "kind": "material",
+      "shopPrice": 35
+    },
+    {
+      "itemId": "delicious_satisfying_salad",
+      "displayName": "Delicious Satisfying Salad",
+      "kind": "food"
+    },
+    {
+      "itemId": "delicious_jewelry_soup",
+      "displayName": "Delicious Jewelry Soup",
+      "kind": "food"
+    },
+    {
+      "itemId": "delicious_mora_meat",
+      "displayName": "Delicious Mora Meat",
+      "kind": "food"
+    },
+    {
+      "itemId": "delicious_matsutake_meat_rolls",
+      "displayName": "Delicious Matsutake Meat Rolls",
+      "kind": "food"
+    },
+    {
+      "itemId": "special_almond_tofu",
+      "displayName": "Special Almond Tofu",
+      "kind": "food"
+    },
+    {
+      "itemId": "noctilucous_jade",
+      "displayName": "Noctilucous Jade",
+      "kind": "material",
+      "shopPrice": 300
+    },
+    {
+      "itemId": "silk_flower",
+      "displayName": "Silk Flower",
+      "kind": "material",
+      "shopPrice": 200
+    },
+    {
+      "itemId": "three_perfumes",
+      "displayName": "Three Poignant Perfumes",
+      "kind": "quest"
+    },
+    {
+      "itemId": "perfume_golden_house_maiden",
+      "displayName": "Golden House Maiden",
+      "kind": "quest"
+    },
+    {
+      "itemId": "perfume_valley_weaver",
+      "displayName": "Valley Weaver",
+      "kind": "quest"
+    },
+    {
+      "itemId": "perfume_fates_yearning",
+      "displayName": "Fate’s Yearning",
+      "kind": "quest"
+    },
+    {
+      "itemId": "cleansing_bell",
+      "displayName": "Cleansing Bell",
+      "kind": "quest"
+    },
+    {
+      "itemId": "kite",
+      "displayName": "Rite of Parting Kite",
+      "kind": "quest"
+    },
+    {
+      "itemId": "cage_key_dunyu",
+      "displayName": "Cage Key",
+      "kind": "key"
+    },
+    {
+      "itemId": "extra_sweet_sweet_flower",
+      "displayName": "Extra-Sweet Sweet Flower",
+      "kind": "quest"
+    },
+    {
+      "itemId": "tasty_slime_condensate",
+      "displayName": "Tasty Slime Condensate",
+      "kind": "quest"
+    },
+    {
+      "itemId": "sugar_frosted_slime",
+      "displayName": "Sugar-Frosted Slime",
+      "kind": "quest"
+    },
+    {
+      "itemId": "wild_glaze_lily",
+      "displayName": "Wild Glaze Lily",
+      "kind": "material"
+    },
+    {
+      "itemId": "everlasting_incense",
+      "displayName": "Everlasting Incense",
+      "kind": "quest"
+    },
+    {
+      "itemId": "monolith_fragment",
+      "displayName": "Monolith Fragment",
+      "kind": "quest"
+    },
+    {
+      "itemId": "anemo_crystal_chunk",
+      "displayName": "Anemo Crystal Chunk",
+      "kind": "material"
+    },
+    {
+      "itemId": "condensed_crystal",
+      "displayName": "Condensed Crystal",
+      "kind": "material"
+    },
+    {
+      "itemId": "amber_fragment",
+      "displayName": "Amber Fragment",
+      "kind": "quest"
+    }
+  ]
+}

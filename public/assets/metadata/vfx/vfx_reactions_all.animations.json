@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "vfx_reactions_all",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_reaction_melt",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_reaction_melt_00",
+        "vfx_reaction_melt_01",
+        "vfx_reaction_melt_02",
+        "vfx_reaction_melt_03",
+        "vfx_reaction_melt_04",
+        "vfx_reaction_melt_05"
+      ],
+      "durationMs": 70,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_reaction_vaporize",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_reaction_vaporize_00",
+        "vfx_reaction_vaporize_01",
+        "vfx_reaction_vaporize_02",
+        "vfx_reaction_vaporize_03",
+        "vfx_reaction_vaporize_04",
+        "vfx_reaction_vaporize_05"
+      ],
+      "durationMs": 70,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_reaction_freeze",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_reaction_freeze_00",
+        "vfx_reaction_freeze_01",
+        "vfx_reaction_freeze_02",
+        "vfx_reaction_freeze_03",
+        "vfx_reaction_freeze_04",
+        "vfx_reaction_freeze_05"
+      ],
+      "durationMs": 70,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_reaction_overload",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_reaction_overload_00",
+        "vfx_reaction_overload_01",
+        "vfx_reaction_overload_02",
+        "vfx_reaction_overload_03",
+        "vfx_reaction_overload_04",
+        "vfx_reaction_overload_05"
+      ],
+      "durationMs": 70,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_reaction_electro_charged",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_reaction_electro_charged_00",
+        "vfx_reaction_electro_charged_01",
+        "vfx_reaction_electro_charged_02",
+        "vfx_reaction_electro_charged_03",
+        "vfx_reaction_electro_charged_04",
+        "vfx_reaction_electro_charged_05"
+      ],
+      "durationMs": 70,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_reaction_superconduct",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_reaction_superconduct_00",
+        "vfx_reaction_superconduct_01",
+        "vfx_reaction_superconduct_02",
+        "vfx_reaction_superconduct_03",
+        "vfx_reaction_superconduct_04",
+        "vfx_reaction_superconduct_05"
+      ],
+      "durationMs": 70,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_reaction_swirl",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_reaction_swirl_00",
+        "vfx_reaction_swirl_01",
+        "vfx_reaction_swirl_02",
+        "vfx_reaction_swirl_03",
+        "vfx_reaction_swirl_04",
+        "vfx_reaction_swirl_05"
+      ],
+      "durationMs": 70,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "vfx_reaction_crystallize",
+      "state": "elemental_burst",
+      "direction": "south",
+      "frames": [
+        "vfx_reaction_crystallize_00",
+        "vfx_reaction_crystallize_01",
+        "vfx_reaction_crystallize_02",
+        "vfx_reaction_crystallize_03",
+        "vfx_reaction_crystallize_04",
+        "vfx_reaction_crystallize_05"
+      ],
+      "durationMs": 70,
+      "loop": false,
+      "pivot": {
+        "x": 32,
+        "y": 32
+      },
+      "hitboxFrame": 1,
+      "vfxSpawnFrame": 0,
+      "sfxTriggerFrame": 0,
+      "nextState": null
+    }
+  ]
+}

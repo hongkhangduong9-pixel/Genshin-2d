@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "atlasKey": "env_props_shared",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "prop_statue_anemo",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "prop_statue_anemo_00",
+        "prop_statue_anemo_01",
+        "prop_statue_anemo_02"
+      ],
+      "durationMs": 420,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 54
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "prop_statue_geo",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "prop_statue_geo_00",
+        "prop_statue_geo_01",
+        "prop_statue_geo_02"
+      ],
+      "durationMs": 420,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 54
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "prop_waypoint",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "prop_waypoint_00",
+        "prop_waypoint_01",
+        "prop_waypoint_02"
+      ],
+      "durationMs": 380,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 26
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "prop_anemo_pinwheel",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "prop_anemo_pinwheel_00",
+        "prop_anemo_pinwheel_01",
+        "prop_anemo_pinwheel_02",
+        "prop_anemo_pinwheel_03"
+      ],
+      "durationMs": 120,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 28
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "prop_cookpot",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "prop_cookpot_00",
+        "prop_cookpot_01",
+        "prop_cookpot_02",
+        "prop_cookpot_03"
+      ],
+      "durationMs": 150,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 26
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "prop_crafting_bench",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "prop_crafting_bench_00",
+        "prop_crafting_bench_01"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 26
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "prop_domain_mond",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "prop_domain_mond_00",
+        "prop_domain_mond_01"
+      ],
+      "durationMs": 350,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 56
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "prop_domain_liyue",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "prop_domain_liyue_00",
+        "prop_domain_liyue_01"
+      ],
+      "durationMs": 350,
+      "loop": true,
+      "pivot": {
+        "x": 32,
+        "y": 56
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "prop_liyue_lantern_red",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "prop_liyue_lantern_red_00",
+        "prop_liyue_lantern_red_01"
+      ],
+      "durationMs": 520,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 28
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "prop_incense_burner",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "prop_incense_burner_00",
+        "prop_incense_burner_01"
+      ],
+      "durationMs": 480,
+      "loop": true,
+      "pivot": {
+        "x": 16,
+        "y": 26
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}

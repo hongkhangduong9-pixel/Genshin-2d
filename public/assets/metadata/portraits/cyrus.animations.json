@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "npcId": "cyrus",
+  "expressions": [
+    "neutral",
+    "happy",
+    "angry",
+    "blink",
+    "talk"
+  ],
+  "dialogueLipSync": {
+    "frames": [
+      "cyrus_neutral",
+      "cyrus_talk"
+    ],
+    "durationMs": 120,
+    "loop": true
+  },
+  "blinkCycle": {
+    "frames": [
+      "cyrus_neutral",
+      "cyrus_blink"
+    ],
+    "intervalMs": 3200,
+    "blinkDurationMs": 120
+  },
+  "records": [
+    {
+      "schemaVersion": 1,
+      "entityId": "cyrus",
+      "state": "idle",
+      "direction": "south",
+      "frames": [
+        "cyrus_neutral",
+        "cyrus_neutral",
+        "cyrus_neutral",
+        "cyrus_blink"
+      ],
+      "durationMs": 450,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    },
+    {
+      "schemaVersion": 1,
+      "entityId": "cyrus",
+      "state": "hurt",
+      "direction": "south",
+      "frames": [
+        "cyrus_talk",
+        "cyrus_neutral"
+      ],
+      "durationMs": 180,
+      "loop": true,
+      "pivot": {
+        "x": 64,
+        "y": 128
+      },
+      "hitboxFrame": null,
+      "vfxSpawnFrame": null,
+      "sfxTriggerFrame": null,
+      "nextState": null
+    }
+  ]
+}
